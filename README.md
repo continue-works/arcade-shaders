@@ -51,7 +51,7 @@ CI 使用 `families` 从 `registry/*.toml` 发现家族。新增家族只增加�
 ```toml
 [[carts]]
 cart_id = "org.continue.shaders.zfast-crt"
-github_repo = "continue-arcade/shaders"
+github_repo = "continue-works/arcade-shaders"
 tag_prefix = "zfast-crt/"
 include_prereleases = true
 readme_path = "docs/carts/zfast-crt.md"
