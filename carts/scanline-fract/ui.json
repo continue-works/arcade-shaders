@@ -1,0 +1,88 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Simple scanlines for integer-scaled pixel games.",
+    "zh-CN": "为画面添加简单扫描线，适合整数倍放大的像素画面。"
+  },
+  "groups": {
+    "advanced": {
+      "description": {
+        "en": "CRT structure, filtering and advanced adjustments.",
+        "zh-CN": "显像管结构、滤波及高级调整。"
+      },
+      "label": {
+        "en": "Advanced",
+        "zh-CN": "高级"
+      }
+    },
+    "basic": {
+      "description": {
+        "en": "Common image adjustments.",
+        "zh-CN": "常用画面调整。"
+      },
+      "label": {
+        "en": "Basic",
+        "zh-CN": "基础"
+      }
+    }
+  },
+  "label": {
+    "en": "Scanline Fract",
+    "zh-CN": "纯扫描线"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "BRIGHTBOOST": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Boost Bright. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整亮度提升；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Scanline Boost Bright",
+        "zh-CN": "亮度提升"
+      }
+    },
+    "DARKNESS": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Darkness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线暗度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Scanline Darkness",
+        "zh-CN": "扫描线暗度"
+      }
+    },
+    "THICKNESS": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Thickness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线厚度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Scanline Thickness",
+        "zh-CN": "扫描线厚度"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准预设。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

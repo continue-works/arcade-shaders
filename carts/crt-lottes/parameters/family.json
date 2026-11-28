@@ -1,0 +1,253 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "bloomAmount": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "bloomAmount",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 0.15000000596046448,
+          "source_line": 31,
+          "step": 0.05000000074505806,
+          "upstream_description": "bloom ammount",
+          "variant_default": 0.15000000596046448
+        }
+      }
+    },
+    "brightBoost": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "brightBoost",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 1.0,
+          "source_line": 28,
+          "step": 0.05000000074505806,
+          "upstream_description": "brightness boost",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "hardBloomPix": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "hardBloomPix",
+          "max": -0.5,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": -1.5,
+          "source_line": 29,
+          "step": 0.10000000149011612,
+          "upstream_description": "bloom-x soft",
+          "variant_default": -1.5
+        }
+      }
+    },
+    "hardBloomScan": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "hardBloomScan",
+          "max": -1.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": -2.0,
+          "source_line": 30,
+          "step": 0.10000000149011612,
+          "upstream_description": "bloom-y soft",
+          "variant_default": -2.0
+        }
+      }
+    },
+    "hardPix": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "hardPix",
+          "max": 0.0,
+          "min": -20.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": -3.0,
+          "source_line": 21,
+          "step": 1.0,
+          "upstream_description": "hardPix",
+          "variant_default": -3.0
+        }
+      }
+    },
+    "hardScan": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "hardScan",
+          "max": 0.0,
+          "min": -20.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": -8.0,
+          "source_line": 20,
+          "step": 1.0,
+          "upstream_description": "hardScan",
+          "variant_default": -8.0
+        }
+      }
+    },
+    "maskDark": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "maskDark",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 0.5,
+          "source_line": 24,
+          "step": 0.10000000149011612,
+          "upstream_description": "maskDark",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "maskLight": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "maskLight",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 1.5,
+          "source_line": 25,
+          "step": 0.10000000149011612,
+          "upstream_description": "maskLight",
+          "variant_default": 1.5
+        }
+      }
+    },
+    "scaleInLinearGamma": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "scaleInLinearGamma",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 1.0,
+          "source_line": 26,
+          "step": 1.0,
+          "upstream_description": "scaleInLinearGamma",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "shadowMask": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "shadowMask",
+          "max": 4.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 3.0,
+          "source_line": 27,
+          "step": 1.0,
+          "upstream_description": "shadowMask",
+          "variant_default": 3.0
+        }
+      }
+    },
+    "shape": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "shape",
+          "max": 10.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 2.0,
+          "source_line": 32,
+          "step": 0.05000000074505806,
+          "upstream_description": "filter kernel shape",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "warpX": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "warpX",
+          "max": 0.125,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 0.03099999949336052,
+          "source_line": 22,
+          "step": 0.009999999776482582,
+          "upstream_description": "warpX",
+          "variant_default": 0.03099999949336052
+        }
+      }
+    },
+    "warpY": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "warpY",
+          "max": 0.125,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-lottes.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-lottes.slang",
+          "source_initial": 0.04100000113248825,
+          "source_line": 23,
+          "step": 0.009999999776482582,
+          "upstream_description": "warpY",
+          "variant_default": 0.04100000113248825
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

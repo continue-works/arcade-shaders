@@ -1,0 +1,329 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "BRIGHT_BOOST": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "BRIGHT_BOOST",
+          "max": 2.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.2000000476837158,
+          "source_line": 39,
+          "step": 0.009999999776482582,
+          "upstream_description": "Brightness Boost",
+          "variant_default": 1.2000000476837158
+        }
+      }
+    },
+    "DILATION": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "DILATION",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.0,
+          "source_line": 40,
+          "step": 1.0,
+          "upstream_description": "Dilation",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "GAMMA_INPUT": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "GAMMA_INPUT",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 2.0,
+          "source_line": 37,
+          "step": 0.10000000149011612,
+          "upstream_description": "Gamma Input",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "GAMMA_OUTPUT": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "GAMMA_OUTPUT",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.7999999523162842,
+          "source_line": 38,
+          "step": 0.10000000149011612,
+          "upstream_description": "Gamma Output",
+          "variant_default": 1.7999999523162842
+        }
+      }
+    },
+    "MASK_DOT_HEIGHT": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "MASK_DOT_HEIGHT",
+          "max": 100.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.0,
+          "source_line": 28,
+          "step": 1.0,
+          "upstream_description": "Mask Dot Height",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "MASK_DOT_WIDTH": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "MASK_DOT_WIDTH",
+          "max": 100.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.0,
+          "source_line": 27,
+          "step": 1.0,
+          "upstream_description": "Mask Dot Width",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "MASK_SIZE": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "MASK_SIZE",
+          "max": 100.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.0,
+          "source_line": 30,
+          "step": 1.0,
+          "upstream_description": "Mask Size",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "MASK_STAGGER": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "MASK_STAGGER",
+          "max": 100.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 0.0,
+          "source_line": 29,
+          "step": 1.0,
+          "upstream_description": "Mask Stagger",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "MASK_STRENGTH": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "MASK_STRENGTH",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 26,
+          "step": 0.009999999776482582,
+          "upstream_description": "Mask Strength",
+          "variant_default": 0.30000001192092896
+        }
+      }
+    },
+    "SCANLINE_BEAM_WIDTH_MAX": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SCANLINE_BEAM_WIDTH_MAX",
+          "max": 5.0,
+          "min": 0.5,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.5,
+          "source_line": 33,
+          "step": 0.5,
+          "upstream_description": "Scanline Beam Width Max.",
+          "variant_default": 1.5
+        }
+      }
+    },
+    "SCANLINE_BEAM_WIDTH_MIN": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SCANLINE_BEAM_WIDTH_MIN",
+          "max": 5.0,
+          "min": 0.5,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.5,
+          "source_line": 32,
+          "step": 0.5,
+          "upstream_description": "Scanline Beam Width Min.",
+          "variant_default": 1.5
+        }
+      }
+    },
+    "SCANLINE_BRIGHT_MAX": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SCANLINE_BRIGHT_MAX",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 0.6499999761581421,
+          "source_line": 35,
+          "step": 0.05000000074505806,
+          "upstream_description": "Scanline Brightness Max.",
+          "variant_default": 0.6499999761581421
+        }
+      }
+    },
+    "SCANLINE_BRIGHT_MIN": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SCANLINE_BRIGHT_MIN",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 0.3499999940395355,
+          "source_line": 34,
+          "step": 0.05000000074505806,
+          "upstream_description": "Scanline Brightness Min.",
+          "variant_default": 0.3499999940395355
+        }
+      }
+    },
+    "SCANLINE_CUTOFF": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SCANLINE_CUTOFF",
+          "max": 1000.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 400.0,
+          "source_line": 36,
+          "step": 1.0,
+          "upstream_description": "Scanline Cutoff",
+          "variant_default": 400.0
+        }
+      }
+    },
+    "SCANLINE_STRENGTH": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SCANLINE_STRENGTH",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.0,
+          "source_line": 31,
+          "step": 0.05000000074505806,
+          "upstream_description": "Scanline Strength",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "SHARPNESS_H": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SHARPNESS_H",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 0.5,
+          "source_line": 24,
+          "step": 0.05000000074505806,
+          "upstream_description": "Sharpness Horizontal",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "SHARPNESS_V": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SHARPNESS_V",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-easymode.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-easymode.slang",
+          "source_initial": 1.0,
+          "source_line": 25,
+          "step": 0.05000000074505806,
+          "upstream_description": "Sharpness Vertical",
+          "variant_default": 1.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

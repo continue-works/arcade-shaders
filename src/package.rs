@@ -1,9 +1,86 @@
-use crate::{Registry, Result, json_bytes, sources::sha256};
+use crate::{Registry, Result, invalid, json_bytes, sources, sources::sha256};
+use serde::Deserialize;
 use serde_json::json;
 use std::{
     collections::BTreeMap,
     io::{Cursor, Write},
+    path::Path,
 };
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct CartMetadata {
+    name: BTreeMap<String, String>,
+    summary: BTreeMap<String, String>,
+    tags: Vec<String>,
+    readme: String,
+}
+
+/// 新候选显式登记 v2 展示资料；历史冒烟不重写，保留其已发布字节。
+pub(crate) fn add_documents(
+    root: &Path,
+    registry: &Registry,
+    payload: &mut BTreeMap<String, Vec<u8>>,
+) -> Result<()> {
+    let Some(input) = &registry.packaging.metadata_file else {
+        return Ok(());
+    };
+    let bytes = sources::checked_read(root, &input.path)?;
+    if sha256(&bytes) != input.sha256 {
+        return Err(invalid("卡带展示资料摘要不符"));
+    }
+    let metadata: CartMetadata = serde_json::from_slice(&bytes)?;
+    for map in [&metadata.name, &metadata.summary] {
+        if !map.contains_key("zh-CN")
+            || !map.contains_key("en")
+            || map
+                .values()
+                .any(|text| text.trim().is_empty() || text.contains(['\n', '\r']))
+        {
+            return Err(invalid("卡带名称和简介必须提供非空中英文单行文案"));
+        }
+    }
+    if metadata.readme.trim().is_empty() {
+        return Err(invalid("卡带使用说明不能为空"));
+    }
+    let mut manifest: toml::Value = toml::from_str(&cart_manifest(registry))?;
+    manifest["schema"] = "continue.cartfile.v2".into();
+    manifest["name"] = toml::Value::try_from(&metadata.name).map_err(|e| invalid(e.to_string()))?;
+    let table = manifest
+        .as_table_mut()
+        .ok_or_else(|| invalid("卡带清单必须是对象"))?;
+    table.insert(
+        "summary".into(),
+        toml::Value::try_from(&metadata.summary).map_err(|e| invalid(e.to_string()))?,
+    );
+    table.insert("default_locale".into(), "zh-CN".into());
+    table.insert(
+        "description".into(),
+        metadata.summary["zh-CN"].clone().into(),
+    );
+    table.insert(
+        "tags".into(),
+        toml::Value::try_from(&metadata.tags).map_err(|e| invalid(e.to_string()))?,
+    );
+    manifest["artifact"]["target"] = toml::Value::Table(Default::default());
+    let paths = manifest["include"]["paths"]
+        .as_array_mut()
+        .ok_or_else(|| invalid("卡带 include.paths 缺失"))?;
+    paths.extend(["README.md", "CREDITS.md"].map(|name| toml::Value::String(name.into())));
+    payload.insert(
+        "cartfile.toml".into(),
+        toml::to_string(&manifest)
+            .map_err(|e| invalid(e.to_string()))?
+            .into_bytes(),
+    );
+    payload.insert("README.md".into(), metadata.readme.into_bytes());
+    payload.insert("CREDITS.md".into(), format!(
+        "# 署名与来源\n\n{}\n\n上游：{}\n\n固定版本：`{}`\n\n{}\n\n许可：`{}`，完整原文见 `LICENSES/` 与源码中的声明。\n\nContinue 负责来源固定、参数整理与卡带封装；不表示上游作者为 Continue 背书。\n",
+        registry.copyright, registry.repository, registry.commit,
+        registry.license_scope, registry.license,
+    ).into_bytes());
+    Ok(())
+}
 use zip::{ZipWriter, write::SimpleFileOptions};
 
 pub(crate) fn cart_manifest(r: &Registry) -> String {
@@ -100,7 +177,7 @@ pub(crate) fn add_provenance(
         .iter()
         .map(|(name, bytes)| (name, json!({"sha256": sha256(bytes), "size": bytes.len()})))
         .collect();
-    let provenance = json!({
+    let mut provenance = json!({
         "schema": "continue.shader-provenance.v1",
         "family": registry.family,
         "repository": registry.repository,
@@ -117,6 +194,9 @@ pub(crate) fn add_provenance(
         "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
         "validation": {"preset_parse": true, "include_preprocess": true, "gpu_render": false}
     });
+    if let Some(metadata) = &registry.packaging.metadata_file {
+        provenance["metadata_inputs"]["cart"] = serde_json::to_value(metadata)?;
+    }
     payload.insert("provenance.json".into(), json_bytes(&provenance)?);
     Ok(())
 }

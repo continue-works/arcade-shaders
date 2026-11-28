@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.fsr"
+name = "FSR"
+version = "0.1.0"
+author = "AMD; Hans-Kristian Arntzen"
+license = "Unlicense AND MIT"
+description = "放大低分辨率画面并调整锐度。"
+entrypoint = "edge-smoothing/fsr/fsr.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "edge-smoothing/fsr/fsr.slangp"
+parameters = "parameters/standard.json"

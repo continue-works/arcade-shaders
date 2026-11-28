@@ -1,0 +1,31 @@
+{
+  "kind": "source-locked-shader-family-release",
+  "source_commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "source_candidate_version": "0.1.0-preview.1",
+  "source_candidate_sha256": "sha256:7bb5f8e0a24a964901c629a17b0d79179c133ed7b3469057b78920c63471b347",
+  "release_version": "0.1.0",
+  "render": {
+    "renderer": "Continue Dash Metal static preview",
+    "family": "crt-easymode",
+    "variant": "standard",
+    "preset": "crt/crt-easymode.slangp",
+    "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+    "render_sha256": "bed124280b8a8f1c412a279366bfedf1bc97a15ba4c37b1029ddc45a15374aa8",
+    "composition": "Original and real GPU readback are resized and framed; shader pixels are not simulated or painted.",
+    "files": {
+      "cover.webp": "5d4edfde3d184384cc406730430ca55bc09941e19f3a4738481d055013d02362",
+      "icon.png": "1cdc65e53eeb151f708e92cc1bf5ac110b9f0316a40029b2de6bd5c538b2a9f4",
+      "label.webp": "5a9465745ae781876868e77384acb0d286bb06109a83145feebc3b8b181de80f",
+      "original.png": "a09487b96510b47110cfde4df420cefb111152e2a532e8b83c7b6895dac35f88",
+      "effect.png": "8412cdfcc15cd7bdaaed395710e128903daddcb8e5887ebbbe8439d8c164dc43",
+      "comparison.png": "330c65a9a4ef31f7c4276c6029d8ab4ca30b71640b40fd302e4d90fb3302d29d",
+      "input.png": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render.png": "bed124280b8a8f1c412a279366bfedf1bc97a15ba4c37b1029ddc45a15374aa8"
+    }
+  },
+  "variants": [
+    "standard"
+  ],
+  "excluded_variants": [],
+  "excluded_reason": null
+}

@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.crt-easymode"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "EasyMode"
+publisher = "Continue"
+description = "清爽的扫描线和荫罩效果，适合初次尝试显像管画面的玩家。"
+tags = ["shader", "crt", "slang"]
+
+[name]
+"zh-CN" = "简易显像管"
+"en" = "CRT EasyMode"
+
+[summary]
+"zh-CN" = "清爽的扫描线和荫罩效果，适合初次尝试显像管画面的玩家。"
+"en" = "Clean scanlines and a CRT mask for pixel games."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#73B8A5"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "crt/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

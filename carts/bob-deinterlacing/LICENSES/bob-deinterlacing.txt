@@ -1,0 +1,17 @@
+bob-deinterlacing — 发行许可与署名
+
+固定上游：https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35
+
+
+--- deinterlacing/shaders/bob-deinterlacing.slang ---
+/*
+   Bob-Deinterlacing
+   Author: hunterk
+   License: Public domain
+   
+   Note: This shader is designed to work with the typical interlaced output from
+   an emulator, which displays both even and odd fields twice.
+   
+   As such, it is inappropriate for general video use unless the video has
+   already been similarly woven beforehand.
+*/

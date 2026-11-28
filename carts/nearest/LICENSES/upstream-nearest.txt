@@ -1,0 +1,5 @@
+固定上游 https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35
+
+## stock.slang
+#version 450
+

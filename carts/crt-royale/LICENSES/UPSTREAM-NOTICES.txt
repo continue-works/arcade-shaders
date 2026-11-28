@@ -1,0 +1,6 @@
+TroggleMonkey; cgwg; Themaister; DOLLS
+
+采用家族范围证据：crt-royale/LICENSE.TXT 是家族级 GPL 文本，src 内声明明确将整个 crt-royale program 置于GPLv2+；同目录README介绍 included mask textures，并由作者称为 textures I have made。MIT数学辅助保留原许可。该结论是基于项目范围声明的合理范围判读，不是每张PNG都有独立头。
+
+来源：https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35
+原始版权、许可与免责声明仍原样保留在对应源码中。

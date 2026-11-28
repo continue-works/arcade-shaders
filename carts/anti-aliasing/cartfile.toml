@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.anti-aliasing"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "NVIDIA; SMAA contributors; Hans-Kristian Arntzen"
+publisher = "Continue"
+description = "通过边缘识别和多阶段混合，平滑三维游戏画面中的锯齿。"
+tags = ["shader", "anti-aliasing", "slang"]
+
+[name]
+"zh-CN" = "SMAA 边缘平滑"
+"en" = "SMAA"
+
+[summary]
+"zh-CN" = "通过边缘识别和多阶段混合，平滑三维游戏画面中的锯齿。"
+"en" = "Smooths jagged edges in 3D game images using edge detection and multi-pass blending."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#B6A871"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "anti-aliasing/", "stock.slang", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

@@ -1,0 +1,315 @@
+{
+  "schema": "continue.curated-shader-release.v1",
+  "version": "0.1.0",
+  "source_commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "pack_format": "cart.zip.v1",
+  "recipe": "Use the formal continue-cart CLI to inspect, pack and verify each carts/<family> source tree.",
+  "carts": [
+    {
+      "family": "anti-aliasing",
+      "cart_id": "org.continue.shaders.anti-aliasing",
+      "version": "0.1.0",
+      "tag": "anti-aliasing/v0.1.0",
+      "source": "carts/anti-aliasing",
+      "media": "media/releases/0.1.0/anti-aliasing",
+      "variants": [
+        "smaa"
+      ],
+      "artifact": "anti-aliasing-0.1.0.cart",
+      "sha256": "07b76f03d1f2009b9883e81c41652c3b86bf6bee3b926505cf21dbf259ca384d",
+      "byte_size": 260001,
+      "license": "MIT AND Unlicense",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#B6A871",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "3b0a5146f2006a4a202e3bc9fe16cefcb97ee36ef0c1052d7bb39fa51581ffa3"
+    },
+    {
+      "family": "bob-deinterlacing",
+      "cart_id": "org.continue.shaders.bob-deinterlacing",
+      "version": "0.1.0",
+      "tag": "bob-deinterlacing/v0.1.0",
+      "source": "carts/bob-deinterlacing",
+      "media": "media/releases/0.1.0/bob-deinterlacing",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "bob-deinterlacing-0.1.0.cart",
+      "sha256": "4e277b1e3e473f0adb7d05beb53ac091e2bd23fbb9e22a7c81fc5a18503e03b4",
+      "byte_size": 211306,
+      "license": "LicenseRef-Public-Domain",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#86A8CB",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "0569094bce22ac3f2945f629f1967e54bb8db2ac58f0cead302637c743064391"
+    },
+    {
+      "family": "crt-easymode",
+      "cart_id": "org.continue.shaders.crt-easymode",
+      "version": "0.1.0",
+      "tag": "crt-easymode/v0.1.0",
+      "source": "carts/crt-easymode",
+      "media": "media/releases/0.1.0/crt-easymode",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "crt-easymode-0.1.0.cart",
+      "sha256": "f2fb292a88330f08feb60bc87f76708eaa5e567df7d4102f8ac1e4d72592af3d",
+      "byte_size": 594368,
+      "license": "GPL-2.0-only",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#73B8A5",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "bed124280b8a8f1c412a279366bfedf1bc97a15ba4c37b1029ddc45a15374aa8"
+    },
+    {
+      "family": "crt-geom",
+      "cart_id": "org.continue.shaders.crt-geom",
+      "version": "0.1.0",
+      "tag": "crt-geom/v0.1.0",
+      "source": "carts/crt-geom",
+      "media": "media/releases/0.1.0/crt-geom",
+      "variants": [
+        "standard",
+        "tate"
+      ],
+      "artifact": "crt-geom-0.1.0.cart",
+      "sha256": "f36cb4c40c980dea67f2c74876b143b6c15bb846c6acd48121fb33abd0952e56",
+      "byte_size": 3059808,
+      "license": "GPL-2.0-or-later",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#73B8A5",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "2f2e62d33b236587550c4d6c6032c8eaf6aa611798e3e4aafff0f22c95a24ccf"
+    },
+    {
+      "family": "crt-lottes",
+      "cart_id": "org.continue.shaders.crt-lottes",
+      "version": "0.1.0",
+      "tag": "crt-lottes/v0.1.0",
+      "source": "carts/crt-lottes",
+      "media": "media/releases/0.1.0/crt-lottes",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "crt-lottes-0.1.0.cart",
+      "sha256": "4c7f9554fb112eb5abd2ddddb621551c014b5de245c6976b7107732f5fcbe77e",
+      "byte_size": 3283624,
+      "license": "LicenseRef-Public-Domain",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#B6A871",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "2207ccccb17537cd249aff8f320edd1f16cad562b1b2eba6091c066f8154af1c"
+    },
+    {
+      "family": "crt-royale",
+      "cart_id": "org.continue.shaders.crt-royale",
+      "version": "0.1.0",
+      "tag": "crt-royale/v0.1.0",
+      "source": "carts/crt-royale",
+      "media": "media/releases/0.1.0/crt-royale",
+      "variants": [
+        "standard",
+        "fast"
+      ],
+      "artifact": "crt-royale-0.1.0.cart",
+      "sha256": "525628973fc3e59b5feac2e32d3cb7d7ce8100affdc6e40e449cca671c14cea2",
+      "byte_size": 3732562,
+      "license": "GPL-2.0-or-later AND MIT",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#B6A871",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "3d12037d706e11b81f1a4c3ffae83d982437bc7ac45fd689ebc7408334878655"
+    },
+    {
+      "family": "fsr",
+      "cart_id": "org.continue.shaders.fsr",
+      "version": "0.1.0",
+      "tag": "fsr/v0.1.0",
+      "source": "carts/fsr",
+      "media": "media/releases/0.1.0/fsr",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "fsr-0.1.0.cart",
+      "sha256": "e7c87ae2f97ca5ac967385d5fd4c3ba4f552105cefd7cb7ebc25301f75f5ea09",
+      "byte_size": 3532095,
+      "license": "Unlicense AND MIT",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#73B8A5",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "6d1a57b1d87cb5cab548e289b07b663c119da9f3b5730eb87c55f64f49043e85"
+    },
+    {
+      "family": "image-adjustment",
+      "cart_id": "org.continue.shaders.image-adjustment",
+      "version": "0.1.0",
+      "tag": "image-adjustment/v0.1.0",
+      "source": "carts/image-adjustment",
+      "media": "media/releases/0.1.0/image-adjustment",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "image-adjustment-0.1.0.cart",
+      "sha256": "f8e3f19d686a864f42d4ac8b1945197bab65b075f481298490454dfe68250c5f",
+      "byte_size": 204884,
+      "license": "GPL-2.0-or-later AND LicenseRef-Public-Domain",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#73B8A5",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "family": "nearest",
+      "cart_id": "org.continue.shaders.nearest",
+      "version": "0.1.0",
+      "tag": "nearest/v0.1.0",
+      "source": "carts/nearest",
+      "media": "media/releases/0.1.0/nearest",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "nearest-0.1.0.cart",
+      "sha256": "5fdce16b9824fb448f472e2465e707603ded983cf3da6a3eb2e7638dea87b912",
+      "byte_size": 190249,
+      "license": "MIT",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#B6A871",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "family": "scalefx",
+      "cart_id": "org.continue.shaders.scalefx",
+      "version": "0.1.0",
+      "tag": "scalefx/v0.1.0",
+      "source": "carts/scalefx",
+      "media": "media/releases/0.1.0/scalefx",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "scalefx-0.1.0.cart",
+      "sha256": "b3232491282e004e25287161f3b07d8980806a11328d80ec51525b61d309f1ad",
+      "byte_size": 236193,
+      "license": "MIT",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#B6A871",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "b353f26f7f99603745e2cd6d418c496699a6d46ba20a6fcffcdaf60e9f79f89d"
+    },
+    {
+      "family": "scanline-fract",
+      "cart_id": "org.continue.shaders.scanline-fract",
+      "version": "0.1.0",
+      "tag": "scanline-fract/v0.1.0",
+      "source": "carts/scanline-fract",
+      "media": "media/releases/0.1.0/scanline-fract",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "scanline-fract-0.1.0.cart",
+      "sha256": "0dcd35fb17522c44dcfa043b19120a0c15e20efca3bfc68fb84924fd395c7602",
+      "byte_size": 329033,
+      "license": "LicenseRef-Public-Domain",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#73B8A5",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "87001835b724ba6aba2b61c060129e2cfbaa4dfed1ff5ff8cd72ea3cbc4bab6b"
+    },
+    {
+      "family": "sharp-shimmerless",
+      "cart_id": "org.continue.shaders.sharp-shimmerless",
+      "version": "0.1.0",
+      "tag": "sharp-shimmerless/v0.1.0",
+      "source": "carts/sharp-shimmerless",
+      "media": "media/releases/0.1.0/sharp-shimmerless",
+      "variants": [
+        "standard"
+      ],
+      "artifact": "sharp-shimmerless-0.1.0.cart",
+      "sha256": "e91cda51529d15d399c5a1d476e59f91965655ada09817aa1c6e9c5892f404de",
+      "byte_size": 193579,
+      "license": "LicenseRef-Public-Domain",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#86A8CB",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "family": "xbr",
+      "cart_id": "org.continue.shaders.xbr",
+      "version": "0.1.0",
+      "tag": "xbr/v0.1.0",
+      "source": "carts/xbr",
+      "media": "media/releases/0.1.0/xbr",
+      "variants": [
+        "lv2",
+        "super"
+      ],
+      "artifact": "xbr-0.1.0.cart",
+      "sha256": "ac99106b905dfe1d4f780b409ae96104c1d46e131e146c0e23f1ea6146c4b0e3",
+      "byte_size": 284130,
+      "license": "GPL-2.0-or-later AND MIT",
+      "appearance": {
+        "shell_resource": "org.continue.content.cart-shells",
+        "shell_model": "CONTINUE-CART-013",
+        "shell": "#86A8CB",
+        "inscription": "official-keep-playing"
+      },
+      "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "render_sha256": "b3f1f5bde38de3403fd7305982577cd598f069917b7a15033051dec60cb1690c"
+    }
+  ],
+  "excluded": {
+    "motion-clarity": "Subframe presentation not accepted.",
+    "sony-megatron": "Main shader redistribution authorization unresolved; HDR output also remains unaccepted."
+  }
+}

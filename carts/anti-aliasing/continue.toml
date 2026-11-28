@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.anti-aliasing"
+name = "SMAA"
+version = "0.1.0"
+author = "NVIDIA; SMAA contributors; Hans-Kristian Arntzen"
+license = "MIT AND Unlicense"
+description = "通过边缘识别和多阶段混合，平滑三维游戏画面中的锯齿。"
+entrypoint = "anti-aliasing/smaa.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.smaa]
+entrypoint = "anti-aliasing/smaa.slangp"
+parameters = "parameters/smaa.json"

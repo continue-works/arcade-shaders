@@ -1,0 +1,16 @@
+sharp-shimmerless — 发行许可与署名
+
+固定上游：https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35
+
+
+--- pixel-art-scaling/shaders/sharp-shimmerless.slang ---
+/*
+ * sharp-shimmerless
+ * Author: zadpos
+ * License: Public domain
+ * 
+ * A retro gaming shader for sharpest pixels with no aliasing/shimmering.
+ * Instead of pixels as point samples, this shader considers pixels as
+ * ideal rectangles forming a grid, and interpolates pixel by calculating
+ * the surface area an input pixel would occupy on an output pixel.
+ */

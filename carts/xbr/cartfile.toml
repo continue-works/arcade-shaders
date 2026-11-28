@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.xbr"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "Hyllian; guest(r)"
+publisher = "Continue"
+description = "平滑像素边缘，适合卡通风格游戏。"
+tags = ["shader", "upscaling", "slang"]
+
+[name]
+"zh-CN" = "平滑像素放大"
+"en" = "xBR"
+
+[summary]
+"zh-CN" = "平滑像素边缘，适合卡通风格游戏。"
+"en" = "Smooths pixel edges for cartoon-style games."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#86A8CB"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "edge-smoothing/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

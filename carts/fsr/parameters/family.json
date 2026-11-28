@@ -1,0 +1,82 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "FSR_FILMGRAIN": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "FSR_FILMGRAIN",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/fsr/fsr.slangp",
+          "preset_override": 0.30000001192092896,
+          "source": "edge-smoothing/fsr/shaders/fsr-pass1.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 12,
+          "step": 0.019999999552965164,
+          "upstream_description": "FSR LFGA Film Grain Intensity",
+          "variant_default": 0.30000001192092896
+        }
+      }
+    },
+    "FSR_GRAINCOLOR": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "FSR_GRAINCOLOR",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/fsr/fsr.slangp",
+          "preset_override": 1.0,
+          "source": "edge-smoothing/fsr/shaders/fsr-pass1.slang",
+          "source_initial": 1.0,
+          "source_line": 13,
+          "step": 1.0,
+          "upstream_description": "FSR LFGA Film Grain Color: Gray | RGB",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "FSR_GRAINPDF": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "FSR_GRAINPDF",
+          "max": 0.5,
+          "min": 0.10000000149011612,
+          "pass": 1,
+          "preset": "edge-smoothing/fsr/fsr.slangp",
+          "preset_override": 0.30000001192092896,
+          "source": "edge-smoothing/fsr/shaders/fsr-pass1.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 14,
+          "step": 0.05000000074505806,
+          "upstream_description": "FSR LFGA Grain PDF Curve (0.5 = Triangular, Lower = Gaussian)",
+          "variant_default": 0.30000001192092896
+        }
+      }
+    },
+    "FSR_SHARPENING": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "FSR_SHARPENING",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/fsr/fsr.slangp",
+          "preset_override": 0.30000001192092896,
+          "source": "edge-smoothing/fsr/shaders/fsr-pass1.slang",
+          "source_initial": 0.20000000298023224,
+          "source_line": 11,
+          "step": 0.10000000149011612,
+          "upstream_description": "FSR RCAS Sharpening Amount (Lower = Sharper)",
+          "variant_default": 0.30000001192092896
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

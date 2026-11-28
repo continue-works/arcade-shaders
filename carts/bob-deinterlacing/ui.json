@@ -1,0 +1,66 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Processes interlaced frames with Bob deinterlacing.",
+    "zh-CN": "使用 Bob 方式处理隔行画面的梳齿。"
+  },
+  "groups": {
+    "basic": {
+      "description": {
+        "en": "Controls from the original shader.",
+        "zh-CN": "上游原始着色器参数。"
+      },
+      "label": {
+        "en": "Parameters",
+        "zh-CN": "参数"
+      }
+    }
+  },
+  "label": {
+    "en": "Bob Deinterlacing",
+    "zh-CN": "隔行画面修复"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "ghost": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Blend Frames to Hide Bobbing",
+        "zh-CN": "调整混合相邻帧以减轻上下跳动。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Blend Frames to Hide Bobbing",
+        "zh-CN": "混合相邻帧以减轻上下跳动"
+      }
+    },
+    "scale": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Deinterlacing Scale",
+        "zh-CN": "调整去隔行缩放。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Deinterlacing Scale",
+        "zh-CN": "去隔行缩放"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准 效果。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

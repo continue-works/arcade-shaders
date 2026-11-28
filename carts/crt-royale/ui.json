@@ -1,0 +1,758 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Multi-pass CRT phosphor masks and bloom, with a fast preset.",
+    "zh-CN": "通过多阶段荧光点和光晕处理模拟专业显像管监视器，包含快速入口。"
+  },
+  "groups": {
+    "advanced": {
+      "description": {
+        "en": "CRT structure, filtering and advanced adjustments.",
+        "zh-CN": "显像管结构、滤波及高级调整。"
+      },
+      "label": {
+        "en": "Advanced",
+        "zh-CN": "高级"
+      }
+    },
+    "basic": {
+      "description": {
+        "en": "Common image adjustments.",
+        "zh-CN": "常用画面调整。"
+      },
+      "label": {
+        "en": "Basic",
+        "zh-CN": "基础"
+      }
+    }
+  },
+  "label": {
+    "en": "CRT Royale",
+    "zh-CN": "专业监视器"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "aa_cubic_c": {
+      "control": "number",
+      "description": {
+        "en": "AA - Cubic Sharpness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整三次插值锐度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "AA - Cubic Sharpness",
+        "zh-CN": "三次插值锐度"
+      }
+    },
+    "aa_gauss_sigma": {
+      "control": "number",
+      "description": {
+        "en": "AA - Gaussian Sigma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整抗锯齿高斯标准差；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "AA - Gaussian Sigma",
+        "zh-CN": "抗锯齿高斯标准差"
+      }
+    },
+    "aa_subpixel_r_offset_x_runtime": {
+      "control": "number",
+      "description": {
+        "en": "AA - Subpixel R Offset X. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整抗锯齿红色子像素水平偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "AA - Subpixel R Offset X",
+        "zh-CN": "抗锯齿红色子像素水平偏移"
+      }
+    },
+    "aa_subpixel_r_offset_y_runtime": {
+      "control": "number",
+      "description": {
+        "en": "AA - Subpixel R Offset Y. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整抗锯齿红色子像素垂直偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "AA - Subpixel R Offset Y",
+        "zh-CN": "抗锯齿红色子像素垂直偏移"
+      }
+    },
+    "beam_horiz_filter": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Horiz Filter. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束水平滤波；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Horiz Filter",
+        "zh-CN": "光束水平滤波"
+      }
+    },
+    "beam_horiz_linear_rgb_weight": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Horiz Linear RGB Weight. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束水平线性 RGB 权重；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Horiz Linear RGB Weight",
+        "zh-CN": "光束水平线性 RGB 权重"
+      }
+    },
+    "beam_horiz_sigma": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Horiz Sigma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束水平标准差；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Horiz Sigma",
+        "zh-CN": "光束水平标准差"
+      }
+    },
+    "beam_max_shape": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Max Shape. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束最大形状；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Max Shape",
+        "zh-CN": "光束最大形状"
+      }
+    },
+    "beam_max_sigma": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Max Sigma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束最大标准差；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Max Sigma",
+        "zh-CN": "光束最大标准差"
+      }
+    },
+    "beam_min_shape": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Min Shape. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束最小形状；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Min Shape",
+        "zh-CN": "光束最小形状"
+      }
+    },
+    "beam_min_sigma": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Min Sigma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束最小标准差；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Min Sigma",
+        "zh-CN": "光束最小标准差"
+      }
+    },
+    "beam_shape_power": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Shape Power. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束形状指数；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Shape Power",
+        "zh-CN": "光束形状指数"
+      }
+    },
+    "beam_spot_power": {
+      "control": "number",
+      "description": {
+        "en": "Beam - Spot Power. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光束光点指数；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Beam - Spot Power",
+        "zh-CN": "光束光点指数"
+      }
+    },
+    "bloom_excess": {
+      "control": "number",
+      "description": {
+        "en": "Bloom - Excess. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整额外光晕；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Bloom - Excess",
+        "zh-CN": "额外光晕"
+      }
+    },
+    "bloom_underestimate_levels": {
+      "control": "number",
+      "description": {
+        "en": "Bloom - Underestimate Levels. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光晕亮度低估系数；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Bloom - Underestimate Levels",
+        "zh-CN": "光晕亮度低估系数"
+      }
+    },
+    "border_compress": {
+      "control": "number",
+      "description": {
+        "en": "Border - Compression. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整边框压缩；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Border - Compression",
+        "zh-CN": "边框压缩"
+      }
+    },
+    "border_darkness": {
+      "control": "number",
+      "description": {
+        "en": "Border - Darkness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整边框暗度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Border - Darkness",
+        "zh-CN": "边框暗度"
+      }
+    },
+    "border_size": {
+      "control": "number",
+      "description": {
+        "en": "Border - Size. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整边框尺寸；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Border - Size",
+        "zh-CN": "边框尺寸"
+      }
+    },
+    "convergence_offset_x_b": {
+      "control": "number",
+      "description": {
+        "en": "Convergence - Offset X Blue. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整蓝色水平会聚偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Convergence - Offset X Blue",
+        "zh-CN": "蓝色水平会聚偏移"
+      }
+    },
+    "convergence_offset_x_g": {
+      "control": "number",
+      "description": {
+        "en": "Convergence - Offset X Green. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整绿色水平会聚偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Convergence - Offset X Green",
+        "zh-CN": "绿色水平会聚偏移"
+      }
+    },
+    "convergence_offset_x_r": {
+      "control": "number",
+      "description": {
+        "en": "Convergence - Offset X Red. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整红色水平会聚偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Convergence - Offset X Red",
+        "zh-CN": "红色水平会聚偏移"
+      }
+    },
+    "convergence_offset_y_b": {
+      "control": "number",
+      "description": {
+        "en": "Convergence - Offset Y Blue. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整蓝色垂直会聚偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Convergence - Offset Y Blue",
+        "zh-CN": "蓝色垂直会聚偏移"
+      }
+    },
+    "convergence_offset_y_g": {
+      "control": "number",
+      "description": {
+        "en": "Convergence - Offset Y Green. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整绿色垂直会聚偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Convergence - Offset Y Green",
+        "zh-CN": "绿色垂直会聚偏移"
+      }
+    },
+    "convergence_offset_y_r": {
+      "control": "number",
+      "description": {
+        "en": "Convergence - Offset Y Red. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整红色垂直会聚偏移；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Convergence - Offset Y Red",
+        "zh-CN": "红色垂直会聚偏移"
+      }
+    },
+    "crt_gamma": {
+      "control": "number",
+      "description": {
+        "en": "Simulated CRT Gamma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整模拟显像管伽马；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Simulated CRT Gamma",
+        "zh-CN": "模拟显像管伽马"
+      }
+    },
+    "diffusion_weight": {
+      "control": "number",
+      "description": {
+        "en": "Diffusion Weight. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扩散权重；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Diffusion Weight",
+        "zh-CN": "扩散权重"
+      }
+    },
+    "geom_R": {
+      "control": "number",
+      "description": {
+        "en": "Geom Curvature Radius. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面半径；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Curvature Radius",
+        "zh-CN": "曲面半径"
+      }
+    },
+    "geom_aspect_ratio_x": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Aspect Ratio X. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平宽高比；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Aspect Ratio X",
+        "zh-CN": "水平宽高比"
+      }
+    },
+    "geom_aspect_ratio_y": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Aspect Ratio Y. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直宽高比；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Aspect Ratio Y",
+        "zh-CN": "垂直宽高比"
+      }
+    },
+    "geom_center_x": {
+      "control": "number",
+      "description": {
+        "en": "Geom Center X. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平中心；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Center X",
+        "zh-CN": "水平中心"
+      }
+    },
+    "geom_center_y": {
+      "control": "number",
+      "description": {
+        "en": "Geom Center Y. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直中心；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Center Y",
+        "zh-CN": "垂直中心"
+      }
+    },
+    "geom_cornersize": {
+      "control": "number",
+      "description": {
+        "en": "Geom Corner Size. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整圆角尺寸；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Corner Size",
+        "zh-CN": "圆角尺寸"
+      }
+    },
+    "geom_cornersmooth": {
+      "control": "number",
+      "description": {
+        "en": "Geom Corner Smoothness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整圆角平滑度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Corner Smoothness",
+        "zh-CN": "圆角平滑度"
+      }
+    },
+    "geom_curvature": {
+      "control": "number",
+      "description": {
+        "en": "Geom Curvature Toggle. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面开关；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Curvature Toggle",
+        "zh-CN": "曲面开关"
+      }
+    },
+    "geom_d": {
+      "control": "number",
+      "description": {
+        "en": "Geom Distance. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整观看距离；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Distance",
+        "zh-CN": "观看距离"
+      }
+    },
+    "geom_invert_aspect": {
+      "control": "number",
+      "description": {
+        "en": "Geom Curvature Aspect Inversion. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面比例反转；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Curvature Aspect Inversion",
+        "zh-CN": "曲面比例反转"
+      }
+    },
+    "geom_mode_runtime": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Mode. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整几何模式；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Mode",
+        "zh-CN": "几何模式"
+      }
+    },
+    "geom_overscan_x": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Overscan X. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平过扫描；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Overscan X",
+        "zh-CN": "水平过扫描"
+      }
+    },
+    "geom_overscan_y": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Overscan Y. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直过扫描；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Overscan Y",
+        "zh-CN": "垂直过扫描"
+      }
+    },
+    "geom_overscanx": {
+      "control": "number",
+      "description": {
+        "en": "Geom Horiz. Overscan %. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平过扫描百分比；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Horiz. Overscan %",
+        "zh-CN": "水平过扫描百分比"
+      }
+    },
+    "geom_overscany": {
+      "control": "number",
+      "description": {
+        "en": "Geom Vert. Overscan %. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直过扫描百分比；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Vert. Overscan %",
+        "zh-CN": "垂直过扫描百分比"
+      }
+    },
+    "geom_radius": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Radius. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面半径；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Radius",
+        "zh-CN": "曲面半径"
+      }
+    },
+    "geom_tilt_angle_x": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Tilt Angle X. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平倾斜角；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Tilt Angle X",
+        "zh-CN": "水平倾斜角"
+      }
+    },
+    "geom_tilt_angle_y": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - Tilt Angle Y. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直倾斜角；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - Tilt Angle Y",
+        "zh-CN": "垂直倾斜角"
+      }
+    },
+    "geom_view_dist": {
+      "control": "number",
+      "description": {
+        "en": "Geometry - View Distance. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整观看距离；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geometry - View Distance",
+        "zh-CN": "观看距离"
+      }
+    },
+    "geom_x_tilt": {
+      "control": "number",
+      "description": {
+        "en": "Geom Horizontal Tilt. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平倾斜；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Horizontal Tilt",
+        "zh-CN": "水平倾斜"
+      }
+    },
+    "geom_y_tilt": {
+      "control": "number",
+      "description": {
+        "en": "Geom Vertical Tilt. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直倾斜；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Geom Vertical Tilt",
+        "zh-CN": "垂直倾斜"
+      }
+    },
+    "halation_weight": {
+      "control": "number",
+      "description": {
+        "en": "Halation Weight. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整散射权重；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Halation Weight",
+        "zh-CN": "散射权重"
+      }
+    },
+    "interlace_1080i": {
+      "control": "number",
+      "description": {
+        "en": "Interlace - Detect 1080i. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整1080i 隔行检测；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Interlace - Detect 1080i",
+        "zh-CN": "1080i 隔行检测"
+      }
+    },
+    "interlace_bff": {
+      "control": "number",
+      "description": {
+        "en": "Interlacing - Bottom Field First. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整底场优先；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Interlacing - Bottom Field First",
+        "zh-CN": "底场优先"
+      }
+    },
+    "interlace_detect_toggle": {
+      "control": "number",
+      "description": {
+        "en": "Interlacing - Toggle. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整隔行检测开关；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Interlacing - Toggle",
+        "zh-CN": "隔行检测开关"
+      }
+    },
+    "lcd_gamma": {
+      "control": "number",
+      "description": {
+        "en": "Your Display Gamma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整当前显示器伽马；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Your Display Gamma",
+        "zh-CN": "当前显示器伽马"
+      }
+    },
+    "levels_contrast": {
+      "control": "number",
+      "description": {
+        "en": "Contrast. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整对比度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Contrast",
+        "zh-CN": "对比度"
+      }
+    },
+    "mask_num_triads_desired": {
+      "control": "number",
+      "description": {
+        "en": "Mask - Number of Triads Desired. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整目标三色组数量；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask - Number of Triads Desired",
+        "zh-CN": "目标三色组数量"
+      }
+    },
+    "mask_sample_mode_desired": {
+      "control": "number",
+      "description": {
+        "en": "Mask - Sample Mode. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩采样模式；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask - Sample Mode",
+        "zh-CN": "荫罩采样模式"
+      }
+    },
+    "mask_specify_num_triads": {
+      "control": "number",
+      "description": {
+        "en": "Mask - Specify Number of Triads. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整以三色组数量指定荫罩；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask - Specify Number of Triads",
+        "zh-CN": "以三色组数量指定荫罩"
+      }
+    },
+    "mask_triad_size_desired": {
+      "control": "number",
+      "description": {
+        "en": "Mask - Triad Size Desired. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整目标三色组尺寸；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask - Triad Size Desired",
+        "zh-CN": "目标三色组尺寸"
+      }
+    },
+    "mask_type": {
+      "control": "number",
+      "description": {
+        "en": "Mask - Type. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩类型；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask - Type",
+        "zh-CN": "荫罩类型"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "fast": {
+      "description": {
+        "en": "Fast preset.",
+        "zh-CN": "快速预设。"
+      },
+      "label": {
+        "en": "Fast",
+        "zh-CN": "快速"
+      }
+    },
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准预设。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

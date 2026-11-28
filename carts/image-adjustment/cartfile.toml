@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.image-adjustment"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "upstream contributors"
+publisher = "Continue"
+description = "调整画面的亮度、对比度、饱和度与色彩。"
+tags = ["shader", "color-correction", "slang"]
+
+[name]
+"zh-CN" = "画面调节"
+"en" = "Image Adjustment"
+
+[summary]
+"zh-CN" = "调整画面的亮度、对比度、饱和度与色彩。"
+"en" = "Adjusts image brightness, contrast, saturation, and color."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#73B8A5"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "include/", "misc/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Continue contributors
+# Continue 自有最近邻直通预设。
+shaders = 1
+shader0 = stock.slang
+filter_linear0 = false

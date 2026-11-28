@@ -1,0 +1,44 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "ghost": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ghost",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "deinterlacing/bob-deinterlacing.slangp",
+          "preset_override": null,
+          "source": "deinterlacing/shaders/bob-deinterlacing.slang",
+          "source_initial": 0.0,
+          "source_line": 32,
+          "step": 1.0,
+          "upstream_description": "Blend Frames to Hide Bobbing",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "scale": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "scale",
+          "max": 16.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "deinterlacing/bob-deinterlacing.slangp",
+          "preset_override": null,
+          "source": "deinterlacing/shaders/bob-deinterlacing.slang",
+          "source_initial": 1.0,
+          "source_line": 30,
+          "step": 1.0,
+          "upstream_description": "Deinterlacing Scale",
+          "variant_default": 1.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

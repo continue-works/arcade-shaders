@@ -66,6 +66,8 @@ struct Packaging {
     author: String,
     cart_description: String,
     resource_description: String,
+    #[serde(default)]
+    metadata_file: Option<SourceFile>,
 }
 #[derive(Debug, Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
@@ -161,6 +163,7 @@ pub fn build_family(root: &Path, family: &str, out: &Path) -> Result<BuildReport
         "cartfile.toml".into(),
         package::cart_manifest(&registry).into_bytes(),
     );
+    package::add_documents(root, &registry, &mut payload)?;
     package::add_provenance(&mut payload, &registry)?;
     // 输出前已完成来源校验与解析；所有输出名均来自固定生成路径或验证过的登记。
     fs::create_dir(&tree)?;

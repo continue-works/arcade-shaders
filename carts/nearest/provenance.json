@@ -1,0 +1,151 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "Upstream libretro contributors",
+  "family": "nearest",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "bda23d7edbfa9cf24ef834ee76c5bafca126bc0fd82a4a7527817e956627cbac",
+      "size": 807
+    },
+    "LICENSES/Continue-MIT.txt": {
+      "sha256": "43aa4f78cdbee98c8c7ddd1c515d98936804a0d0a6947ac6a1f38a4aab8fb6ab",
+      "size": 1078
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "1dab8e559ed025590e85b1b8a4c824713f561038d556412cfb9d22cbb90cf74e",
+      "size": 320
+    },
+    "LICENSES/continue-shader-MIT.txt": {
+      "sha256": "43aa4f78cdbee98c8c7ddd1c515d98936804a0d0a6947ac6a1f38a4aab8fb6ab",
+      "size": 1078
+    },
+    "LICENSES/upstream-nearest.txt": {
+      "sha256": "f1f9db3c3f60f009a89f8af83470e87d26a42ec75a1bf4fca734c7be36408240",
+      "size": 131
+    },
+    "README.md": {
+      "sha256": "5a5dd06c31ffa3912d4e6de5f701ae48a7b7e5ebc6b699fe885e602c9ec4edea",
+      "size": 567
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "f22758aa321492cacf95863570f2bd1ff3e19ddd1082212f1b1351b531ce1324",
+      "size": 309
+    },
+    "cartfile.toml": {
+      "sha256": "727172800929cdfeeb07f0facef952acdcb4483c4d74ec96258bb01385d56e24",
+      "size": 1169
+    },
+    "continue.toml": {
+      "sha256": "7e0a0e913953179ea6deeb003b4eae97b03de72887f7234ef992b3ef677a64b1",
+      "size": 445
+    },
+    "nearest.slangp": {
+      "sha256": "61a189ab11843e727d823191d40c4261d35ed440b525f4d5563f8ba2071b8a71",
+      "size": 173
+    },
+    "parameters/family.json": {
+      "sha256": "a31080f0f731078820906c1255096711c1185edc2012012f11c19958f06561b5",
+      "size": 203
+    },
+    "parameters/standard.json": {
+      "sha256": "a0a7baaecc503e06fef529155c56e5577baa12259002cf7918cba9c8b20e05e1",
+      "size": 199
+    },
+    "presentation/comparison.png": {
+      "sha256": "81e4f8f07629d474463247a69d9bbdbf6962d4b4c39cd4cf97e6945ac73420c8",
+      "size": 43744
+    },
+    "presentation/cover.webp": {
+      "sha256": "9032bfde26cd40799501f983b1c169bee4ee9b0e4679bab0e5da413d21bbcd59",
+      "size": 38392
+    },
+    "presentation/effect.png": {
+      "sha256": "e7c00ccd5ebd59697d12f8c3d35d6295a70ba360aeb18a6c0360b6bab3714d68",
+      "size": 38687
+    },
+    "presentation/icon.png": {
+      "sha256": "fbb4dcc600e959b9ef108688f0a0e4be3ee61c8e8a33bef9e329f76f221475ab",
+      "size": 20631
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "112492e5bf2615eb451a4f17e19bf6be2cabe33c7c8e6c70316532d2300b8863",
+      "size": 27834
+    },
+    "presentation/media-origin.json": {
+      "sha256": "a572a18f77047a90c5436798ec52d4fea9c090bac44150bd050f6b22e41f9d48",
+      "size": 1133
+    },
+    "presentation/original.png": {
+      "sha256": "f9880f0f90a474262498182f45f5ffd849b7d1d4926084992a690998980a3383",
+      "size": 24881
+    },
+    "presentation/render.png": {
+      "sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "size": 28374
+    },
+    "release-origin.json": {
+      "sha256": "4e86012b50c44daaadff984a76bf30ed67103b3d68cbd62f91acb862f0d3333d",
+      "size": 1570
+    },
+    "stock.slang": {
+      "sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
+      "size": 746
+    },
+    "ui.json": {
+      "sha256": "e4c815d5eb6dfbddda34865d33f6e612df428976409d310365eee3cc412633ed",
+      "size": 893
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "MIT",
+  "license_file": {
+    "path": "LICENSES/nearest.txt",
+    "sha256": "f1f9db3c3f60f009a89f8af83470e87d26a42ec75a1bf4fca734c7be36408240",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "直通预设与pass由Continue独立编写，采用MIT许可；不将上游缺少许可声明的stock带入发行包。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/nearest.metadata.json",
+      "sha256": "c3d225eba4b78906b8b81bf3f62355fda7952e002644e9ed00f31b2a6381ca82"
+    },
+    "ui": {
+      "path": "registry/nearest.ui.json",
+      "sha256": "389d32f448e4801c41b6230e5a2735d84d521a7bf637028da847665f7d37e98a"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "nearest.slangp",
+      "sha256": "61a189ab11843e727d823191d40c4261d35ed440b525f4d5563f8ba2071b8a71",
+      "origin": "Continue original implementation",
+      "license": "MIT",
+      "replaced_upstream_sha256": "5727c0782c26126c3477841c5d816e388c6434fa87e4302e1f7bef32bb95c8b2"
+    },
+    {
+      "path": "stock.slang",
+      "sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
+      "origin": "Continue original implementation",
+      "license": "MIT",
+      "replaced_upstream_sha256": "fa7d346e3706a351aa77dc8e77bd049b8bfde635baf4376fedcf81f38d9a4008"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

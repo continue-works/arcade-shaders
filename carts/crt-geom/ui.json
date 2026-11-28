@@ -1,0 +1,326 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Curved CRT corners and scanlines, with horizontal and vertical presets.",
+    "zh-CN": "带曲面、圆角和扫描线的显像管效果，包含横屏与竖屏入口。"
+  },
+  "groups": {
+    "advanced": {
+      "description": {
+        "en": "CRT structure, filtering and advanced adjustments.",
+        "zh-CN": "显像管结构、滤波及高级调整。"
+      },
+      "label": {
+        "en": "Advanced",
+        "zh-CN": "高级"
+      }
+    },
+    "basic": {
+      "description": {
+        "en": "Common image adjustments.",
+        "zh-CN": "常用画面调整。"
+      },
+      "label": {
+        "en": "Basic",
+        "zh-CN": "基础"
+      }
+    }
+  },
+  "label": {
+    "en": "CRT Geom",
+    "zh-CN": "经典曲面显像管"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "CRTgamma": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Target Gamma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整显像管目标伽马；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "CRTGeom Target Gamma",
+        "zh-CN": "显像管目标伽马"
+      }
+    },
+    "CURVATURE": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Curvature Toggle. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面开关；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Curvature Toggle",
+        "zh-CN": "曲面开关"
+      }
+    },
+    "DOTMASK": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Mask strength. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩强度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Mask strength",
+        "zh-CN": "荫罩强度"
+      }
+    },
+    "DOTMASK_brightboost": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Mask brightness boost. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩亮度提升；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "CRTGeom Mask brightness boost",
+        "zh-CN": "荫罩亮度提升"
+      }
+    },
+    "R": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Curvature Radius. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面半径；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Curvature Radius",
+        "zh-CN": "曲面半径"
+      }
+    },
+    "SHARPER": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Sharpness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整锐度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "CRTGeom Sharpness",
+        "zh-CN": "锐度"
+      }
+    },
+    "cornersize": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Corner Size. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整圆角尺寸；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Corner Size",
+        "zh-CN": "圆角尺寸"
+      }
+    },
+    "cornersmooth": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Corner Smoothness. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整圆角平滑度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Corner Smoothness",
+        "zh-CN": "圆角平滑度"
+      }
+    },
+    "d": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Distance. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整观看距离；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Distance",
+        "zh-CN": "观看距离"
+      }
+    },
+    "interlace_detect": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Interlacing Simulation. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整隔行模拟；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Interlacing Simulation",
+        "zh-CN": "隔行模拟"
+      }
+    },
+    "invert_aspect": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Curvature Aspect Inversion. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整曲面比例反转；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Curvature Aspect Inversion",
+        "zh-CN": "曲面比例反转"
+      }
+    },
+    "lum": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Luminance. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整亮度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Luminance",
+        "zh-CN": "亮度"
+      }
+    },
+    "mask_type": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Mask Pattern. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩类型；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Mask Pattern",
+        "zh-CN": "荫罩类型"
+      }
+    },
+    "monitorgamma": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Monitor Gamma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整显示器伽马；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "CRTGeom Monitor Gamma",
+        "zh-CN": "显示器伽马"
+      }
+    },
+    "overscan_x": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Horiz. Overscan %. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平过扫描百分比；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Horiz. Overscan %",
+        "zh-CN": "水平过扫描百分比"
+      }
+    },
+    "overscan_y": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Vert. Overscan %. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直过扫描百分比；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Vert. Overscan %",
+        "zh-CN": "垂直过扫描百分比"
+      }
+    },
+    "scanline_weight": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Scanline Weight. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线权重；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Scanline Weight",
+        "zh-CN": "扫描线权重"
+      }
+    },
+    "vertical_scanlines": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Vertical Scanlines. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直扫描线；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Vertical Scanlines",
+        "zh-CN": "垂直扫描线"
+      }
+    },
+    "x_tilt": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Horizontal Tilt. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平倾斜；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Horizontal Tilt",
+        "zh-CN": "水平倾斜"
+      }
+    },
+    "xsize": {
+      "control": "number",
+      "description": {
+        "en": "Simulated Width (0==Auto). Range and defaults follow the upstream preset.",
+        "zh-CN": "调整模拟宽度（0 为自动）；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Simulated Width (0==Auto)",
+        "zh-CN": "模拟宽度（0 为自动）"
+      }
+    },
+    "y_tilt": {
+      "control": "number",
+      "description": {
+        "en": "CRTGeom Vertical Tilt. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直倾斜；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "CRTGeom Vertical Tilt",
+        "zh-CN": "垂直倾斜"
+      }
+    },
+    "ysize": {
+      "control": "number",
+      "description": {
+        "en": "Simulated Height (0==Auto). Range and defaults follow the upstream preset.",
+        "zh-CN": "调整模拟高度（0 为自动）；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Simulated Height (0==Auto)",
+        "zh-CN": "模拟高度（0 为自动）"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准预设。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    },
+    "tate": {
+      "description": {
+        "en": "Vertical preset.",
+        "zh-CN": "竖屏预设。"
+      },
+      "label": {
+        "en": "Vertical",
+        "zh-CN": "竖屏"
+      }
+    }
+  }
+}

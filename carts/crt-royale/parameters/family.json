@@ -1,0 +1,1580 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "aa_cubic_c": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "aa_cubic_c",
+          "max": 4.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.5,
+          "source_line": 120,
+          "step": 0.015625,
+          "upstream_description": "AA - Cubic Sharpness",
+          "variant_default": 0.5
+        },
+        "standard": {
+          "id": "aa_cubic_c",
+          "max": 4.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.5,
+          "source_line": 205,
+          "step": 0.015625,
+          "upstream_description": "AA - Cubic Sharpness",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "aa_gauss_sigma": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "aa_gauss_sigma",
+          "max": 1.0,
+          "min": 0.0625,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.5,
+          "source_line": 122,
+          "step": 0.015625,
+          "upstream_description": "AA - Gaussian Sigma",
+          "variant_default": 0.5
+        },
+        "standard": {
+          "id": "aa_gauss_sigma",
+          "max": 1.0,
+          "min": 0.0625,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.5,
+          "source_line": 207,
+          "step": 0.015625,
+          "upstream_description": "AA - Gaussian Sigma",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "aa_subpixel_r_offset_x_runtime": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "aa_subpixel_r_offset_x_runtime",
+          "max": 0.3333333432674408,
+          "min": -0.3333333432674408,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": -0.3333333432674408,
+          "source_line": 116,
+          "step": 0.3333333432674408,
+          "upstream_description": "AA - Subpixel R Offset X",
+          "variant_default": -0.3333333432674408
+        },
+        "standard": {
+          "id": "aa_subpixel_r_offset_x_runtime",
+          "max": 0.3333333432674408,
+          "min": -0.3333333432674408,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": -0.3333333432674408,
+          "source_line": 201,
+          "step": 0.3333333432674408,
+          "upstream_description": "AA - Subpixel R Offset X",
+          "variant_default": -0.3333333432674408
+        }
+      }
+    },
+    "aa_subpixel_r_offset_y_runtime": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "aa_subpixel_r_offset_y_runtime",
+          "max": 0.3333333432674408,
+          "min": -0.3333333432674408,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 118,
+          "step": 0.3333333432674408,
+          "upstream_description": "AA - Subpixel R Offset Y",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "aa_subpixel_r_offset_y_runtime",
+          "max": 0.3333333432674408,
+          "min": -0.3333333432674408,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 203,
+          "step": 0.3333333432674408,
+          "upstream_description": "AA - Subpixel R Offset Y",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "beam_horiz_filter": {
+      "differing_fields": [
+        "max"
+      ],
+      "variants": {
+        "fast": {
+          "id": "beam_horiz_filter",
+          "max": 3.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 92,
+          "step": 1.0,
+          "upstream_description": "Beam - Horiz Filter",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "beam_horiz_filter",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 177,
+          "step": 1.0,
+          "upstream_description": "Beam - Horiz Filter",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "beam_horiz_linear_rgb_weight": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "beam_horiz_linear_rgb_weight",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 96,
+          "step": 0.009999999776482582,
+          "upstream_description": "Beam - Horiz Linear RGB Weight",
+          "variant_default": 1.0
+        },
+        "standard": {
+          "id": "beam_horiz_linear_rgb_weight",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 181,
+          "step": 0.009999999776482582,
+          "upstream_description": "Beam - Horiz Linear RGB Weight",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "beam_horiz_sigma": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "beam_horiz_sigma",
+          "max": 0.6700000166893005,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.3499999940395355,
+          "source_line": 94,
+          "step": 0.004999999888241291,
+          "upstream_description": "Beam - Horiz Sigma",
+          "variant_default": 0.3499999940395355
+        },
+        "standard": {
+          "id": "beam_horiz_sigma",
+          "max": 0.6700000166893005,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.3499999940395355,
+          "source_line": 179,
+          "step": 0.004999999888241291,
+          "upstream_description": "Beam - Horiz Sigma",
+          "variant_default": 0.3499999940395355
+        }
+      }
+    },
+    "beam_max_shape": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "beam_max_shape",
+          "max": 32.0,
+          "min": 2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 2.0,
+          "source_line": 88,
+          "step": 0.10000000149011612,
+          "upstream_description": "Beam - Max Shape",
+          "variant_default": 2.0
+        },
+        "standard": {
+          "id": "beam_max_shape",
+          "max": 32.0,
+          "min": 2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 4.0,
+          "source_line": 173,
+          "step": 0.10000000149011612,
+          "upstream_description": "Beam - Max Shape",
+          "variant_default": 4.0
+        }
+      }
+    },
+    "beam_max_sigma": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "beam_max_sigma",
+          "max": 1.0,
+          "min": 0.004999999888241291,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.20000000298023224,
+          "source_line": 82,
+          "step": 0.004999999888241291,
+          "upstream_description": "Beam - Max Sigma",
+          "variant_default": 0.20000000298023224
+        },
+        "standard": {
+          "id": "beam_max_sigma",
+          "max": 1.0,
+          "min": 0.004999999888241291,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.30000001192092896,
+          "source_line": 167,
+          "step": 0.004999999888241291,
+          "upstream_description": "Beam - Max Sigma",
+          "variant_default": 0.30000001192092896
+        }
+      }
+    },
+    "beam_min_shape": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "beam_min_shape",
+          "max": 32.0,
+          "min": 2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 2.0,
+          "source_line": 86,
+          "step": 0.10000000149011612,
+          "upstream_description": "Beam - Min Shape",
+          "variant_default": 2.0
+        },
+        "standard": {
+          "id": "beam_min_shape",
+          "max": 32.0,
+          "min": 2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.0,
+          "source_line": 171,
+          "step": 0.10000000149011612,
+          "upstream_description": "Beam - Min Shape",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "beam_min_sigma": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "beam_min_sigma",
+          "max": 1.0,
+          "min": 0.004999999888241291,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.054999999701976776,
+          "source_line": 80,
+          "step": 0.004999999888241291,
+          "upstream_description": "Beam - Min Sigma",
+          "variant_default": 0.054999999701976776
+        },
+        "standard": {
+          "id": "beam_min_sigma",
+          "max": 1.0,
+          "min": 0.004999999888241291,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.019999999552965164,
+          "source_line": 165,
+          "step": 0.004999999888241291,
+          "upstream_description": "Beam - Min Sigma",
+          "variant_default": 0.019999999552965164
+        }
+      }
+    },
+    "beam_shape_power": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "beam_shape_power",
+          "max": 16.0,
+          "min": 0.009999999776482582,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.25,
+          "source_line": 90,
+          "step": 0.009999999776482582,
+          "upstream_description": "Beam - Shape Power",
+          "variant_default": 0.25
+        },
+        "standard": {
+          "id": "beam_shape_power",
+          "max": 16.0,
+          "min": 0.009999999776482582,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.25,
+          "source_line": 175,
+          "step": 0.009999999776482582,
+          "upstream_description": "Beam - Shape Power",
+          "variant_default": 0.25
+        }
+      }
+    },
+    "beam_spot_power": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "beam_spot_power",
+          "max": 16.0,
+          "min": 0.009999999776482582,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.3799999952316284,
+          "source_line": 84,
+          "step": 0.009999999776482582,
+          "upstream_description": "Beam - Spot Power",
+          "variant_default": 0.3799999952316284
+        },
+        "standard": {
+          "id": "beam_spot_power",
+          "max": 16.0,
+          "min": 0.009999999776482582,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.33000001311302185,
+          "source_line": 169,
+          "step": 0.009999999776482582,
+          "upstream_description": "Beam - Spot Power",
+          "variant_default": 0.33000001311302185
+        }
+      }
+    },
+    "bloom_excess": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "bloom_excess",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 79,
+          "step": 0.004999999888241291,
+          "upstream_description": "Bloom - Excess",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "bloom_excess",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 164,
+          "step": 0.004999999888241291,
+          "upstream_description": "Bloom - Excess",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "bloom_underestimate_levels": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "bloom_underestimate_levels",
+          "max": 5.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 77,
+          "step": 0.009999999776482582,
+          "upstream_description": "Bloom - Underestimate Levels",
+          "variant_default": 1.0
+        },
+        "standard": {
+          "id": "bloom_underestimate_levels",
+          "max": 5.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.800000011920929,
+          "source_line": 162,
+          "step": 0.009999999776482582,
+          "upstream_description": "Bloom - Underestimate Levels",
+          "variant_default": 0.800000011920929
+        }
+      }
+    },
+    "border_compress": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "border_compress",
+          "max": 64.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.5,
+          "source_line": 231,
+          "step": 0.0625,
+          "upstream_description": "Border - Compression",
+          "variant_default": 2.5
+        }
+      }
+    },
+    "border_darkness": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "border_darkness",
+          "max": 16.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.0,
+          "source_line": 229,
+          "step": 0.0625,
+          "upstream_description": "Border - Darkness",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "border_size": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "border_size",
+          "max": 0.5,
+          "min": 1.0000000116860974e-07,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.014999999664723873,
+          "source_line": 227,
+          "step": 0.004999999888241291,
+          "upstream_description": "Border - Size",
+          "variant_default": 0.014999999664723873
+        }
+      }
+    },
+    "convergence_offset_x_b": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "convergence_offset_x_b",
+          "max": 4.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 101,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset X Blue",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "convergence_offset_x_b",
+          "max": 4.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 186,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset X Blue",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "convergence_offset_x_g": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "convergence_offset_x_g",
+          "max": 4.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 99,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset X Green",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "convergence_offset_x_g",
+          "max": 4.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 184,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset X Green",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "convergence_offset_x_r": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "convergence_offset_x_r",
+          "max": 4.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 97,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset X Red",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "convergence_offset_x_r",
+          "max": 4.0,
+          "min": -4.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 182,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset X Red",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "convergence_offset_y_b": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "convergence_offset_y_b",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.05000000074505806,
+          "source_line": 107,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset Y Blue",
+          "variant_default": 0.05000000074505806
+        },
+        "standard": {
+          "id": "convergence_offset_y_b",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 192,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset Y Blue",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "convergence_offset_y_g": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "convergence_offset_y_g",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": -0.05000000074505806,
+          "source_line": 105,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset Y Green",
+          "variant_default": -0.05000000074505806
+        },
+        "standard": {
+          "id": "convergence_offset_y_g",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 190,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset Y Green",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "convergence_offset_y_r": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "convergence_offset_y_r",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.05000000074505806,
+          "source_line": 103,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset Y Red",
+          "variant_default": 0.05000000074505806
+        },
+        "standard": {
+          "id": "convergence_offset_y_r",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 188,
+          "step": 0.05000000074505806,
+          "upstream_description": "Convergence - Offset Y Red",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "crt_gamma": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "crt_gamma",
+          "max": 5.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 2.4000000953674316,
+          "source_line": 71,
+          "step": 0.02500000037252903,
+          "upstream_description": "Simulated CRT Gamma",
+          "variant_default": 2.4000000953674316
+        },
+        "standard": {
+          "id": "crt_gamma",
+          "max": 5.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.5,
+          "source_line": 154,
+          "step": 0.02500000037252903,
+          "upstream_description": "Simulated CRT Gamma",
+          "variant_default": 2.5
+        }
+      }
+    },
+    "diffusion_weight": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "diffusion_weight",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.07500000298023224,
+          "source_line": 161,
+          "step": 0.004999999888241291,
+          "upstream_description": "Diffusion Weight",
+          "variant_default": 0.07500000298023224
+        }
+      }
+    },
+    "geom_R": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_R",
+          "max": 10.0,
+          "min": 0.30000001192092896,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 4.0,
+          "source_line": 73,
+          "step": 0.10000000149011612,
+          "upstream_description": "Geom Curvature Radius",
+          "variant_default": 4.0
+        }
+      }
+    },
+    "geom_aspect_ratio_x": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_aspect_ratio_x",
+          "max": 512.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 432.0,
+          "source_line": 219,
+          "step": 1.0,
+          "upstream_description": "Geometry - Aspect Ratio X",
+          "variant_default": 432.0
+        }
+      }
+    },
+    "geom_aspect_ratio_y": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_aspect_ratio_y",
+          "max": 512.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 329.0,
+          "source_line": 221,
+          "step": 1.0,
+          "upstream_description": "Geometry - Aspect Ratio Y",
+          "variant_default": 329.0
+        }
+      }
+    },
+    "geom_center_x": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_center_x",
+          "max": 1.0,
+          "min": -1.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.0,
+          "source_line": 80,
+          "step": 0.0010000000474974513,
+          "upstream_description": "Geom Center X",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_center_y": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_center_y",
+          "max": 1.0,
+          "min": -1.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.0,
+          "source_line": 81,
+          "step": 0.0010000000474974513,
+          "upstream_description": "Geom Center Y",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_cornersize": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_cornersize",
+          "max": 1.0,
+          "min": 0.0010000000474974513,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.006000000052154064,
+          "source_line": 76,
+          "step": 0.004999999888241291,
+          "upstream_description": "Geom Corner Size",
+          "variant_default": 0.006000000052154064
+        }
+      }
+    },
+    "geom_cornersmooth": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_cornersmooth",
+          "max": 2000.0,
+          "min": 80.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 400.0,
+          "source_line": 77,
+          "step": 100.0,
+          "upstream_description": "Geom Corner Smoothness",
+          "variant_default": 400.0
+        }
+      }
+    },
+    "geom_curvature": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_curvature",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.0,
+          "source_line": 72,
+          "step": 1.0,
+          "upstream_description": "Geom Curvature Toggle",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_d": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_d",
+          "max": 3.0,
+          "min": 0.10000000149011612,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 1.5,
+          "source_line": 74,
+          "step": 0.10000000149011612,
+          "upstream_description": "Geom Distance",
+          "variant_default": 1.5
+        }
+      }
+    },
+    "geom_invert_aspect": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_invert_aspect",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.0,
+          "source_line": 75,
+          "step": 1.0,
+          "upstream_description": "Geom Curvature Aspect Inversion",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_mode_runtime": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_mode_runtime",
+          "max": 3.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 209,
+          "step": 1.0,
+          "upstream_description": "Geometry - Mode",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_overscan_x": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_overscan_x",
+          "max": 4.0,
+          "min": 0.00390625,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 223,
+          "step": 0.00390625,
+          "upstream_description": "Geometry - Overscan X",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "geom_overscan_y": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_overscan_y",
+          "max": 4.0,
+          "min": 0.00390625,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 225,
+          "step": 0.00390625,
+          "upstream_description": "Geometry - Overscan Y",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "geom_overscanx": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_overscanx",
+          "max": 125.0,
+          "min": -125.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 100.0,
+          "source_line": 82,
+          "step": 0.5,
+          "upstream_description": "Geom Horiz. Overscan %",
+          "variant_default": 100.0
+        }
+      }
+    },
+    "geom_overscany": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_overscany",
+          "max": 125.0,
+          "min": -125.0,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 100.0,
+          "source_line": 83,
+          "step": 0.5,
+          "upstream_description": "Geom Vert. Overscan %",
+          "variant_default": 100.0
+        }
+      }
+    },
+    "geom_radius": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_radius",
+          "max": 1024.0,
+          "min": 0.1599999964237213,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.0,
+          "source_line": 211,
+          "step": 0.10000000149011612,
+          "upstream_description": "Geometry - Radius",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "geom_tilt_angle_x": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_tilt_angle_x",
+          "max": 3.1415927410125732,
+          "min": -3.1415927410125732,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 215,
+          "step": 0.01745329238474369,
+          "upstream_description": "Geometry - Tilt Angle X",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_tilt_angle_y": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_tilt_angle_y",
+          "max": 3.1415927410125732,
+          "min": -3.1415927410125732,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 217,
+          "step": 0.01745329238474369,
+          "upstream_description": "Geometry - Tilt Angle Y",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_view_dist": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "geom_view_dist",
+          "max": 1024.0,
+          "min": 0.5,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.0,
+          "source_line": 213,
+          "step": 0.25,
+          "upstream_description": "Geometry - View Distance",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "geom_x_tilt": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_x_tilt",
+          "max": 0.5,
+          "min": -0.5,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.0,
+          "source_line": 78,
+          "step": 0.009999999776482582,
+          "upstream_description": "Geom Horizontal Tilt",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "geom_y_tilt": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "geom_y_tilt",
+          "max": 0.5,
+          "min": -0.5,
+          "pass": 4,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+          "source_initial": 0.0,
+          "source_line": 79,
+          "step": 0.009999999776482582,
+          "upstream_description": "Geom Vertical Tilt",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "halation_weight": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "halation_weight",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 160,
+          "step": 0.004999999888241291,
+          "upstream_description": "Halation Weight",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "interlace_1080i": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "interlace_1080i",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 128,
+          "step": 1.0,
+          "upstream_description": "Interlace - Detect 1080i",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "interlace_1080i",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 237,
+          "step": 1.0,
+          "upstream_description": "Interlace - Detect 1080i",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "interlace_bff": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "interlace_bff",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 126,
+          "step": 1.0,
+          "upstream_description": "Interlacing - Bottom Field First",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "interlace_bff",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 235,
+          "step": 1.0,
+          "upstream_description": "Interlacing - Bottom Field First",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "interlace_detect_toggle": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "interlace_detect_toggle",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 124,
+          "step": 1.0,
+          "upstream_description": "Interlacing - Toggle",
+          "variant_default": 1.0
+        },
+        "standard": {
+          "id": "interlace_detect_toggle",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 233,
+          "step": 1.0,
+          "upstream_description": "Interlacing - Toggle",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "lcd_gamma": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "lcd_gamma",
+          "max": 5.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 2.4000000953674316,
+          "source_line": 73,
+          "step": 0.02500000037252903,
+          "upstream_description": "Your Display Gamma",
+          "variant_default": 2.4000000953674316
+        },
+        "standard": {
+          "id": "lcd_gamma",
+          "max": 5.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 2.200000047683716,
+          "source_line": 156,
+          "step": 0.02500000037252903,
+          "upstream_description": "Your Display Gamma",
+          "variant_default": 2.200000047683716
+        }
+      }
+    },
+    "levels_contrast": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "levels_contrast",
+          "max": 4.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.671875,
+          "source_line": 75,
+          "step": 0.015625,
+          "upstream_description": "Contrast",
+          "variant_default": 0.671875
+        },
+        "standard": {
+          "id": "levels_contrast",
+          "max": 4.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 158,
+          "step": 0.015625,
+          "upstream_description": "Contrast",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "mask_num_triads_desired": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "mask_num_triads_desired",
+          "max": 1920.0,
+          "min": 342.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 480.0,
+          "source_line": 115,
+          "step": 1.0,
+          "upstream_description": "Mask - Number of Triads Desired",
+          "variant_default": 480.0
+        },
+        "standard": {
+          "id": "mask_num_triads_desired",
+          "max": 1920.0,
+          "min": 342.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 480.0,
+          "source_line": 200,
+          "step": 1.0,
+          "upstream_description": "Mask - Number of Triads Desired",
+          "variant_default": 480.0
+        }
+      }
+    },
+    "mask_sample_mode_desired": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "mask_sample_mode_desired",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 196,
+          "step": 1.0,
+          "upstream_description": "Mask - Sample Mode",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "mask_specify_num_triads": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "mask_specify_num_triads",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 113,
+          "step": 1.0,
+          "upstream_description": "Mask - Specify Number of Triads",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "mask_specify_num_triads",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 198,
+          "step": 1.0,
+          "upstream_description": "Mask - Specify Number of Triads",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "mask_triad_size_desired": {
+      "differing_fields": [],
+      "variants": {
+        "fast": {
+          "id": "mask_triad_size_desired",
+          "max": 18.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 3.0,
+          "source_line": 114,
+          "step": 0.125,
+          "upstream_description": "Mask - Triad Size Desired",
+          "variant_default": 3.0
+        },
+        "standard": {
+          "id": "mask_triad_size_desired",
+          "max": 18.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 3.0,
+          "source_line": 199,
+          "step": 0.125,
+          "upstream_description": "Mask - Triad Size Desired",
+          "variant_default": 3.0
+        }
+      }
+    },
+    "mask_type": {
+      "differing_fields": [
+        "source_initial",
+        "variant_default"
+      ],
+      "variants": {
+        "fast": {
+          "id": "mask_type",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale-fast.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+          "source_initial": 0.0,
+          "source_line": 109,
+          "step": 1.0,
+          "upstream_description": "Mask - Type",
+          "variant_default": 0.0
+        },
+        "standard": {
+          "id": "mask_type",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-royale.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-royale/src/bind-shader-params.h",
+          "source_initial": 1.0,
+          "source_line": 194,
+          "step": 1.0,
+          "upstream_description": "Mask - Type",
+          "variant_default": 1.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

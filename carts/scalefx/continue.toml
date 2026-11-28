@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.scalefx"
+name = "ScaleFX"
+version = "0.1.0"
+author = "Sp00kyFox"
+license = "MIT"
+description = "平滑像素边缘并保持轮廓清楚。"
+entrypoint = "edge-smoothing/scalefx/scalefx.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "edge-smoothing/scalefx/scalefx.slangp"
+parameters = "parameters/standard.json"

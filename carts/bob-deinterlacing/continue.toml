@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.bob-deinterlacing"
+name = "Bob Deinterlacing"
+version = "0.1.0"
+author = "hunterk"
+license = "LicenseRef-Public-Domain"
+description = "使用 Bob 方式处理隔行画面的梳齿。"
+entrypoint = "deinterlacing/bob-deinterlacing.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "deinterlacing/bob-deinterlacing.slangp"
+parameters = "parameters/standard.json"

@@ -1,0 +1,330 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Adjusts image brightness, contrast, saturation, and color.",
+    "zh-CN": "调整画面的亮度、对比度、饱和度与色彩。"
+  },
+  "groups": {
+    "basic": {
+      "description": {
+        "en": "Controls from the original shader.",
+        "zh-CN": "上游原始着色器参数。"
+      },
+      "label": {
+        "en": "Parameters",
+        "zh-CN": "参数"
+      }
+    }
+  },
+  "label": {
+    "en": "Image Adjustment",
+    "zh-CN": "画面调节"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "ia_B": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Blue Channel",
+        "zh-CN": "调整蓝色通道。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Blue Channel",
+        "zh-CN": "蓝色通道"
+      }
+    },
+    "ia_BOTMASK": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Overscan Mask Bottom",
+        "zh-CN": "调整底部遮罩。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Overscan Mask Bottom",
+        "zh-CN": "底部遮罩"
+      }
+    },
+    "ia_FLIP_HORZ": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Flip Horiz Axis",
+        "zh-CN": "调整水平翻转。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Flip Horiz Axis",
+        "zh-CN": "水平翻转"
+      }
+    },
+    "ia_FLIP_VERT": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Flip Vert Axis",
+        "zh-CN": "调整垂直翻转。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Flip Vert Axis",
+        "zh-CN": "垂直翻转"
+      }
+    },
+    "ia_G": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Green Channel",
+        "zh-CN": "调整绿色通道。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Green Channel",
+        "zh-CN": "绿色通道"
+      }
+    },
+    "ia_GRAIN_STR": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Film Grain",
+        "zh-CN": "调整胶片颗粒。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Film Grain",
+        "zh-CN": "胶片颗粒"
+      }
+    },
+    "ia_LMASK": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Overscan Mask Left",
+        "zh-CN": "调整左侧遮罩。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Overscan Mask Left",
+        "zh-CN": "左侧遮罩"
+      }
+    },
+    "ia_R": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Red Channel",
+        "zh-CN": "调整红色通道。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Red Channel",
+        "zh-CN": "红色通道"
+      }
+    },
+    "ia_RMASK": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Overscan Mask Right",
+        "zh-CN": "调整右侧遮罩。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Overscan Mask Right",
+        "zh-CN": "右侧遮罩"
+      }
+    },
+    "ia_SHARPEN": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Sharpen",
+        "zh-CN": "调整锐化。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Sharpen",
+        "zh-CN": "锐化"
+      }
+    },
+    "ia_TOPMASK": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Overscan Mask Top",
+        "zh-CN": "调整顶部遮罩。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Overscan Mask Top",
+        "zh-CN": "顶部遮罩"
+      }
+    },
+    "ia_XPOS": {
+      "control": "number",
+      "description": {
+        "en": "Original control: X Modifier",
+        "zh-CN": "调整横向位置。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "X Modifier",
+        "zh-CN": "横向位置"
+      }
+    },
+    "ia_YPOS": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Y Modifier",
+        "zh-CN": "调整纵向位置。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Y Modifier",
+        "zh-CN": "纵向位置"
+      }
+    },
+    "ia_ZOOM": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Zoom Factor",
+        "zh-CN": "调整缩放倍数。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Zoom Factor",
+        "zh-CN": "缩放倍数"
+      }
+    },
+    "ia_black_level": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Black Level",
+        "zh-CN": "调整黑电平。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Black Level",
+        "zh-CN": "黑电平"
+      }
+    },
+    "ia_bright_boost": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Brightness Boost",
+        "zh-CN": "调整亮度增强。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Brightness Boost",
+        "zh-CN": "亮度增强"
+      }
+    },
+    "ia_contrast": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Contrast",
+        "zh-CN": "调整对比度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Contrast",
+        "zh-CN": "对比度"
+      }
+    },
+    "ia_invert": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Invert Colors",
+        "zh-CN": "调整反转颜色。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Invert Colors",
+        "zh-CN": "反转颜色"
+      }
+    },
+    "ia_luminance": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Luminance",
+        "zh-CN": "调整亮度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Luminance",
+        "zh-CN": "亮度"
+      }
+    },
+    "ia_monitor_gamma": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Monitor Gamma",
+        "zh-CN": "调整显示器伽马。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Monitor Gamma",
+        "zh-CN": "显示器伽马"
+      }
+    },
+    "ia_overscan_percent_x": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Horizontal Overscan %",
+        "zh-CN": "调整横向过扫描百分比。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Horizontal Overscan %",
+        "zh-CN": "横向过扫描百分比"
+      }
+    },
+    "ia_overscan_percent_y": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Vertical Overscan %",
+        "zh-CN": "调整纵向过扫描百分比。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Vertical Overscan %",
+        "zh-CN": "纵向过扫描百分比"
+      }
+    },
+    "ia_saturation": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Saturation",
+        "zh-CN": "调整饱和度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Saturation",
+        "zh-CN": "饱和度"
+      }
+    },
+    "ia_target_gamma": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Target Gamma",
+        "zh-CN": "调整目标伽马。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Target Gamma",
+        "zh-CN": "目标伽马"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准 效果。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

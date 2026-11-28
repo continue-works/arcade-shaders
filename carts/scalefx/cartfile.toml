@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.scalefx"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "Sp00kyFox"
+publisher = "Continue"
+description = "平滑像素边缘并保持轮廓清楚。"
+tags = ["shader", "upscaling", "slang"]
+
+[name]
+"zh-CN" = "锐利平滑放大"
+"en" = "ScaleFX"
+
+[summary]
+"zh-CN" = "平滑像素边缘并保持轮廓清楚。"
+"en" = "Smooths pixel edges while keeping outlines clear."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#B6A871"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "edge-smoothing/", "stock.slang", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

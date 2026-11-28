@@ -1,0 +1,139 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "hunterk; source notices preserved verbatim.",
+  "family": "bob-deinterlacing",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "bc56dfd3000ce91866a411698975c133d13fbf74473053ff838fe21238b21c70",
+      "size": 600
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "bc3620b817fb8c32abc5be1894600cb9f4c065b8d8aa87af752ffb35cfe78623",
+      "size": 295
+    },
+    "LICENSES/bob-deinterlacing.txt": {
+      "sha256": "f4f1106c2a4d536044bd6f3a6ff90f7c87aebbfa40a32841acc807923b9c3366",
+      "size": 547
+    },
+    "README.md": {
+      "sha256": "f1109441bddcfd0ba4eee74222e17e95c1accd03019ad523d337308959138f3f",
+      "size": 783
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "dd323983e15328e2d58b67c485b4a8a212070396ffea5137b5068606933c7e84",
+      "size": 315
+    },
+    "cartfile.toml": {
+      "sha256": "6e65d515aef33886da57b947d6cf941cad2e457bfb795fe16e60c8be55269c49",
+      "size": 1144
+    },
+    "continue.toml": {
+      "sha256": "58d84e95d44daa31abf29355125855c16b80ed6e8108de48f6233c08c228be2f",
+      "size": 510
+    },
+    "deinterlacing/bob-deinterlacing.slangp": {
+      "sha256": "809f8854ef2688ee8417038c2857fc006266da2dc0bafa0aaaa184f6423adbc0",
+      "size": 76
+    },
+    "deinterlacing/shaders/bob-deinterlacing.slang": {
+      "sha256": "5a364dbf2718f312f2e209d37ea8dc1bb6ea871d052d4e0b9af95e6f682453b8",
+      "size": 2689
+    },
+    "parameters/family.json": {
+      "sha256": "3adb546bfc3f82d72b09c813614953fa3505851ca138648be0908c7800768106",
+      "size": 1301
+    },
+    "parameters/standard.json": {
+      "sha256": "e4622a09433189979dddc547c2f77708b14f26aa2b683c76cc16c1177762ed4e",
+      "size": 1027
+    },
+    "presentation/comparison.png": {
+      "sha256": "b7df27491a6dfc79e10c631035d90be056a775ebae75380738d1acff0a09c527",
+      "size": 46564
+    },
+    "presentation/cover.webp": {
+      "sha256": "b26cdee2d3a652fffee495047f6fcb92eff7d1c3ad1238b89f61600b0c9c76bf",
+      "size": 41434
+    },
+    "presentation/effect.png": {
+      "sha256": "9f3258f834e236387402018fd56cbe10597c522c425df6ec580b7e321473c502",
+      "size": 52842
+    },
+    "presentation/icon.png": {
+      "sha256": "66f4a537e98435459a1aa3559422a321a5a47c38cafae08d1e5289b3a8c14a15",
+      "size": 19446
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "8ffdd4934b3725c0c20903244c9d03f654ca1c22c2bfa951f949a965b6f96d62",
+      "size": 29636
+    },
+    "presentation/media-origin.json": {
+      "sha256": "4de72f61f139b303732572bbe9ed52e7754bf59aa232c20d0273d9da2961076f",
+      "size": 1167
+    },
+    "presentation/original.png": {
+      "sha256": "af99d723127643c025170161afdf8a9658f53f5fc91315603343eaa9635c8985",
+      "size": 26289
+    },
+    "presentation/render.png": {
+      "sha256": "0569094bce22ac3f2945f629f1967e54bb8db2ac58f0cead302637c743064391",
+      "size": 28404
+    },
+    "release-origin.json": {
+      "sha256": "90dc6b824772b52c5ab7ab7e28a3de1585b5f242358bf74add493edd71a451ac",
+      "size": 1604
+    },
+    "ui.json": {
+      "sha256": "63b40c722eb49681dfb9e2c358e797a9579cb24a7057428436f534a5b595b6fc",
+      "size": 1506
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "LicenseRef-Public-Domain",
+  "license_file": {
+    "path": "LICENSES/bob-deinterlacing-sources.txt",
+    "sha256": "9b5b0b0e7bd891a8f59a934d219e34ebed02ff8ee9fd7fd1e621041960005bb6",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "实际主体源码授权清楚，保留许可、署名并以源码形式分发。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/bob-deinterlacing.metadata.json",
+      "sha256": "a9051aa9e4fc607f540e645afe3a9e133e0d8ddc4317d6eabb31a50f4ce4f855"
+    },
+    "ui": {
+      "path": "registry/bob-deinterlacing.ui.json",
+      "sha256": "f579119b4d75dd7d844824d246ab3dde08743dba9ab00c6003a74f9d5d53662d"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "deinterlacing/bob-deinterlacing.slangp",
+      "sha256": "809f8854ef2688ee8417038c2857fc006266da2dc0bafa0aaaa184f6423adbc0",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "deinterlacing/shaders/bob-deinterlacing.slang",
+      "sha256": "5a364dbf2718f312f2e209d37ea8dc1bb6ea871d052d4e0b9af95e6f682453b8",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

@@ -1,0 +1,304 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Smooths pixel edges for cartoon-style games.",
+    "zh-CN": "平滑像素边缘，适合卡通风格游戏。"
+  },
+  "groups": {
+    "basic": {
+      "description": {
+        "en": "Controls from the original shader.",
+        "zh-CN": "上游原始着色器参数。"
+      },
+      "label": {
+        "en": "Parameters",
+        "zh-CN": "参数"
+      }
+    }
+  },
+  "label": {
+    "en": "xBR",
+    "zh-CN": "平滑像素放大"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "DEBLUR_F": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Deblur Strength  ",
+        "zh-CN": "调整去模糊强度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Deblur Strength  ",
+        "zh-CN": "去模糊强度"
+      }
+    },
+    "FD": {
+      "control": "number",
+      "description": {
+        "en": "Original control: XBR - DITHERING/SMOOTHNESS COMPROMISE (MEDIUM | HIGH)",
+        "zh-CN": "调整去抖色与平滑取舍：中／高。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "XBR - DITHERING/SMOOTHNESS COMPROMISE (MEDIUM | HIGH)",
+        "zh-CN": "去抖色与平滑取舍：中／高"
+      }
+    },
+    "InputGamma": {
+      "control": "number",
+      "description": {
+        "en": "Original control: INPUT GAMMA",
+        "zh-CN": "调整输入伽马。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "INPUT GAMMA",
+        "zh-CN": "输入伽马"
+      }
+    },
+    "JINC2_AR_STRENGTH": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Anti-ringing Strength",
+        "zh-CN": "调整振铃抑制强度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Anti-ringing Strength",
+        "zh-CN": "振铃抑制强度"
+      }
+    },
+    "JINC2_SINC": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Sinc Param",
+        "zh-CN": "调整Sinc 参数。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Sinc Param",
+        "zh-CN": "Sinc 参数"
+      }
+    },
+    "JINC2_WINDOW_SINC": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Window Sinc Param",
+        "zh-CN": "调整窗函数 Sinc 参数。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Window Sinc Param",
+        "zh-CN": "窗函数 Sinc 参数"
+      }
+    },
+    "KA": {
+      "control": "number",
+      "description": {
+        "en": "Original control: XBR - SMOOTHNESS THRESHOLD",
+        "zh-CN": "调整平滑阈值。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "XBR - SMOOTHNESS THRESHOLD",
+        "zh-CN": "平滑阈值"
+      }
+    },
+    "MODE": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Mode - Normal, Details, Adaptive",
+        "zh-CN": "调整单色分析模式。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Mode - Normal, Details, Adaptive",
+        "zh-CN": "单色分析模式"
+      }
+    },
+    "OFFSET_F": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Deblur Offset    ",
+        "zh-CN": "调整去模糊偏移。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Deblur Offset    ",
+        "zh-CN": "去模糊偏移"
+      }
+    },
+    "OutputGamma": {
+      "control": "number",
+      "description": {
+        "en": "Original control: OUTPUT GAMMA",
+        "zh-CN": "调整输出伽马。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "OUTPUT GAMMA",
+        "zh-CN": "输出伽马"
+      }
+    },
+    "SMALL_DETAILS": {
+      "control": "number",
+      "description": {
+        "en": "Original control: XBR - MODE (VANILLA | SMALL DETAILS)",
+        "zh-CN": "调整模式：原版／小细节。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "XBR - MODE (VANILLA | SMALL DETAILS)",
+        "zh-CN": "模式：原版／小细节"
+      }
+    },
+    "SMART_F": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Smart Deblur     ",
+        "zh-CN": "调整智能去模糊。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Smart Deblur     ",
+        "zh-CN": "智能去模糊"
+      }
+    },
+    "WP4": {
+      "control": "number",
+      "description": {
+        "en": "Original control: XBR - SMOOTHNESS LOCAL WEIGHT",
+        "zh-CN": "调整局部平滑权重。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "XBR - SMOOTHNESS LOCAL WEIGHT",
+        "zh-CN": "局部平滑权重"
+      }
+    },
+    "XBR_BLENDING": {
+      "control": "number",
+      "description": {
+        "en": "Original control: BLENDING [ NOBLEND | AA ]",
+        "zh-CN": "调整混合模式：不混合／抗锯齿。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "BLENDING [ NOBLEND | AA ]",
+        "zh-CN": "混合模式：不混合／抗锯齿"
+      }
+    },
+    "XBR_EDGE_SHP": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Adaptive Dynamic Edge Sharp",
+        "zh-CN": "调整动态边缘自适应锐度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Adaptive Dynamic Edge Sharp",
+        "zh-CN": "动态边缘自适应锐度"
+      }
+    },
+    "XBR_EDGE_STR_P0": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Xbr - Edge Strength p0",
+        "zh-CN": "调整第 0 阶段边缘强度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Xbr - Edge Strength p0",
+        "zh-CN": "第 0 阶段边缘强度"
+      }
+    },
+    "XBR_EDGE_STR_P1": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Xbr - Edge Strength p1",
+        "zh-CN": "调整第 1 阶段边缘强度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Xbr - Edge Strength p1",
+        "zh-CN": "第 1 阶段边缘强度"
+      }
+    },
+    "XBR_EDGE_STR_P2": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Xbr - Edge Strength p2",
+        "zh-CN": "调整第 2 阶段边缘强度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Xbr - Edge Strength p2",
+        "zh-CN": "第 2 阶段边缘强度"
+      }
+    },
+    "XBR_EQ_THRESHOLD": {
+      "control": "number",
+      "description": {
+        "en": "Original control: XBR - COLOR DISTINCTION THRESHOLD",
+        "zh-CN": "调整颜色区分阈值。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "XBR - COLOR DISTINCTION THRESHOLD",
+        "zh-CN": "颜色区分阈值"
+      }
+    },
+    "XBR_TEXTURE_SHP": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Adaptive Static Edge Sharp",
+        "zh-CN": "调整静态纹理自适应锐度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Adaptive Static Edge Sharp",
+        "zh-CN": "静态纹理自适应锐度"
+      }
+    },
+    "XBR_WEIGHT": {
+      "control": "number",
+      "description": {
+        "en": "Original control: Xbr - Filter Weight",
+        "zh-CN": "调整滤波权重。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Xbr - Filter Weight",
+        "zh-CN": "滤波权重"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "lv2": {
+      "description": {
+        "en": "xBR Level 2 preset.",
+        "zh-CN": "xBR 二级 效果。"
+      },
+      "label": {
+        "en": "xBR Level 2",
+        "zh-CN": "xBR 二级"
+      }
+    },
+    "super": {
+      "description": {
+        "en": "Super xBR preset.",
+        "zh-CN": "Super xBR 效果。"
+      },
+      "label": {
+        "en": "Super xBR",
+        "zh-CN": "Super xBR"
+      }
+    }
+  }
+}

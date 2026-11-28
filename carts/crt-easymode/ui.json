@@ -1,0 +1,256 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Clean scanlines and a CRT mask for pixel games.",
+    "zh-CN": "清爽的扫描线和荫罩效果，适合初次尝试显像管画面的玩家。"
+  },
+  "groups": {
+    "advanced": {
+      "description": {
+        "en": "CRT structure, filtering and advanced adjustments.",
+        "zh-CN": "显像管结构、滤波及高级调整。"
+      },
+      "label": {
+        "en": "Advanced",
+        "zh-CN": "高级"
+      }
+    },
+    "basic": {
+      "description": {
+        "en": "Common image adjustments.",
+        "zh-CN": "常用画面调整。"
+      },
+      "label": {
+        "en": "Basic",
+        "zh-CN": "基础"
+      }
+    }
+  },
+  "label": {
+    "en": "CRT EasyMode",
+    "zh-CN": "简易显像管"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "BRIGHT_BOOST": {
+      "control": "number",
+      "description": {
+        "en": "Brightness Boost. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整亮度提升；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Brightness Boost",
+        "zh-CN": "亮度提升"
+      }
+    },
+    "DILATION": {
+      "control": "number",
+      "description": {
+        "en": "Dilation. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整膨胀补偿；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Dilation",
+        "zh-CN": "膨胀补偿"
+      }
+    },
+    "GAMMA_INPUT": {
+      "control": "number",
+      "description": {
+        "en": "Gamma Input. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整输入伽马；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Gamma Input",
+        "zh-CN": "输入伽马"
+      }
+    },
+    "GAMMA_OUTPUT": {
+      "control": "number",
+      "description": {
+        "en": "Gamma Output. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整输出伽马；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Gamma Output",
+        "zh-CN": "输出伽马"
+      }
+    },
+    "MASK_DOT_HEIGHT": {
+      "control": "number",
+      "description": {
+        "en": "Mask Dot Height. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩点高；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask Dot Height",
+        "zh-CN": "荫罩点高"
+      }
+    },
+    "MASK_DOT_WIDTH": {
+      "control": "number",
+      "description": {
+        "en": "Mask Dot Width. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩点宽；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask Dot Width",
+        "zh-CN": "荫罩点宽"
+      }
+    },
+    "MASK_SIZE": {
+      "control": "number",
+      "description": {
+        "en": "Mask Size. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩尺寸；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask Size",
+        "zh-CN": "荫罩尺寸"
+      }
+    },
+    "MASK_STAGGER": {
+      "control": "number",
+      "description": {
+        "en": "Mask Stagger. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩错位；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask Stagger",
+        "zh-CN": "荫罩错位"
+      }
+    },
+    "MASK_STRENGTH": {
+      "control": "number",
+      "description": {
+        "en": "Mask Strength. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩强度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Mask Strength",
+        "zh-CN": "荫罩强度"
+      }
+    },
+    "SCANLINE_BEAM_WIDTH_MAX": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Beam Width Max.. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整最大光束宽度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Scanline Beam Width Max.",
+        "zh-CN": "最大光束宽度"
+      }
+    },
+    "SCANLINE_BEAM_WIDTH_MIN": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Beam Width Min.. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整最小光束宽度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Scanline Beam Width Min.",
+        "zh-CN": "最小光束宽度"
+      }
+    },
+    "SCANLINE_BRIGHT_MAX": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Brightness Max.. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线最高亮度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Scanline Brightness Max.",
+        "zh-CN": "扫描线最高亮度"
+      }
+    },
+    "SCANLINE_BRIGHT_MIN": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Brightness Min.. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线最低亮度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Scanline Brightness Min.",
+        "zh-CN": "扫描线最低亮度"
+      }
+    },
+    "SCANLINE_CUTOFF": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Cutoff. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线截止分辨率；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Scanline Cutoff",
+        "zh-CN": "扫描线截止分辨率"
+      }
+    },
+    "SCANLINE_STRENGTH": {
+      "control": "number",
+      "description": {
+        "en": "Scanline Strength. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线强度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "Scanline Strength",
+        "zh-CN": "扫描线强度"
+      }
+    },
+    "SHARPNESS_H": {
+      "control": "number",
+      "description": {
+        "en": "Sharpness Horizontal. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平锐度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Sharpness Horizontal",
+        "zh-CN": "水平锐度"
+      }
+    },
+    "SHARPNESS_V": {
+      "control": "number",
+      "description": {
+        "en": "Sharpness Vertical. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直锐度；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "Sharpness Vertical",
+        "zh-CN": "垂直锐度"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准预设。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

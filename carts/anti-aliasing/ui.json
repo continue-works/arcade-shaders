@@ -1,0 +1,114 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Smooths jagged edges in 3D games with FXAA or SMAA.",
+    "zh-CN": "使用 FXAA 或 SMAA 平滑三维游戏的锯齿边缘。"
+  },
+  "groups": {
+    "basic": {
+      "description": {
+        "en": "Controls from the original shader.",
+        "zh-CN": "上游原始着色器参数。"
+      },
+      "label": {
+        "en": "Parameters",
+        "zh-CN": "参数"
+      }
+    }
+  },
+  "label": {
+    "en": "Anti-aliasing",
+    "zh-CN": "三维边缘平滑"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "SMAA_CORNER_ROUNDING": {
+      "control": "number",
+      "description": {
+        "en": "Original control: SMAA Corner Rounding",
+        "zh-CN": "调整拐角圆滑程度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "SMAA Corner Rounding",
+        "zh-CN": "拐角圆滑程度"
+      }
+    },
+    "SMAA_EDT": {
+      "control": "number",
+      "description": {
+        "en": "Original control: SMAA Edge Detection: Luma | Color",
+        "zh-CN": "调整边缘识别：亮度／色彩。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "SMAA Edge Detection: Luma | Color",
+        "zh-CN": "边缘识别：亮度／色彩"
+      }
+    },
+    "SMAA_LOCAL_CONTRAST_ADAPTATION_FACTOR": {
+      "control": "number",
+      "description": {
+        "en": "Original control: SMAA Local Contrast Adapt. Factor",
+        "zh-CN": "调整局部对比度适应系数。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "SMAA Local Contrast Adapt. Factor",
+        "zh-CN": "局部对比度适应系数"
+      }
+    },
+    "SMAA_MAX_SEARCH_STEPS": {
+      "control": "number",
+      "description": {
+        "en": "Original control: SMAA Max Search Steps",
+        "zh-CN": "调整最大搜索步数。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "SMAA Max Search Steps",
+        "zh-CN": "最大搜索步数"
+      }
+    },
+    "SMAA_MAX_SEARCH_STEPS_DIAG": {
+      "control": "number",
+      "description": {
+        "en": "Original control: SMAA Max Search Steps Diagonal",
+        "zh-CN": "调整最大对角搜索步数。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "SMAA Max Search Steps Diagonal",
+        "zh-CN": "最大对角搜索步数"
+      }
+    },
+    "SMAA_THRESHOLD": {
+      "control": "number",
+      "description": {
+        "en": "Original control: SMAA Threshold",
+        "zh-CN": "调整识别阈值。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "SMAA Threshold",
+        "zh-CN": "识别阈值"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "smaa": {
+      "description": {
+        "en": "SMAA preset.",
+        "zh-CN": "SMAA 效果。"
+      },
+      "label": {
+        "en": "SMAA",
+        "zh-CN": "SMAA"
+      }
+    }
+  }
+}

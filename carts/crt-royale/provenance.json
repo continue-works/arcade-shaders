@@ -1,0 +1,637 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "TroggleMonkey; cgwg; Themaister; DOLLS",
+  "family": "crt-royale",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "047c5913f656622540574d801ee150ac560fdc15721d2ce2ee62f6bd4a553fe8",
+      "size": 868
+    },
+    "LICENSES/GPL-2.0.txt": {
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "size": 17984
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "efbe045acfb42e49e3c73e635dd472f1f080809065718c93010773705998b2f8",
+      "size": 563
+    },
+    "LICENSES/crt-royale-LICENSE.TXT": {
+      "sha256": "d8c320ffc0030d1b096ae4732b50d2b811cf95e9a9b7377c1127b2563e0a0388",
+      "size": 15220
+    },
+    "LICENSES/crt-royale.txt": {
+      "sha256": "c8e9125f705cb3995bd50af69b03a7fa8de1993a961702ec20efb1db68098f27",
+      "size": 87920
+    },
+    "README.md": {
+      "sha256": "910d0da8824898dcdbb77b1f05de8a7a14d02c9c5e93f44b5c96bb490d455f6d",
+      "size": 725
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "c7ad3a3b11510ee0395d66dfea85ab55c6fffbb4809964ea258b5c14ed2f0879",
+      "size": 319
+    },
+    "blurs/shaders/royale/blur9fast-horizontal.slang": {
+      "sha256": "402bf7ff14c5c3825a52dde087ec550f067ab53752f884f77dfdbbcaa495172b",
+      "size": 2774
+    },
+    "blurs/shaders/royale/blur9fast-vertical.slang": {
+      "sha256": "4da274ed27c9a3a1055b9b76162c5b3f18f71acfdf9cc2e8f7ffc8282298fd51",
+      "size": 2781
+    },
+    "blurs/shaders/royale/vertex-shader-blur-fast-horizontal.h": {
+      "sha256": "be12271987eabf9d9ae02b0d2365f50012368b224476da7d50bb71cbcf07e1e2",
+      "size": 2874
+    },
+    "blurs/shaders/royale/vertex-shader-blur-fast-vertical.h": {
+      "sha256": "b076f4a4b3b8fadb5bc80d0b4b9b045de839a6bd75a755b866af7e06a483ca94",
+      "size": 2674
+    },
+    "cartfile.toml": {
+      "sha256": "27dd5976cd3d44c870017e398caa17a691d969a7572a52d84d083b8e6b6d3e18",
+      "size": 1261
+    },
+    "continue.toml": {
+      "sha256": "eb7fa0be5ac77da7de2587ea51e5cbb40d5650d6ed1bce230bf10f2d2d6a3b61",
+      "size": 641
+    },
+    "crt/crt-royale-fast.slangp": {
+      "sha256": "01f1782f76cc7a089c239fed70b922595c299d07f6ffc21b3e43bf83fb1e2368",
+      "size": 4052
+    },
+    "crt/crt-royale.slangp": {
+      "sha256": "724e0196cf83da1a229bc896e970d639b4cbeb9c41f341e1e5764780fecede96",
+      "size": 10529
+    },
+    "crt/shaders/crt-royale/TileableLinearApertureGrille15Wide8And5d5Spacing.png": {
+      "sha256": "4b46103e20567b99e9525ce521438573f49609452d142438088fa6309902aef2",
+      "size": 179710
+    },
+    "crt/shaders/crt-royale/TileableLinearApertureGrille15Wide8And5d5SpacingResizeTo64.png": {
+      "sha256": "3ba708dba5989741c58d9b7a1d1e38499bb6dabeb6787da523c9ca6e06159215",
+      "size": 3769
+    },
+    "crt/shaders/crt-royale/TileableLinearApertureGrille15Wide8And5d5SpacingResizeTo64BGR.png": {
+      "sha256": "0cf0ee230f9ea94f8403489d0609e5b15fbac428d465c4094eaf9a80b98633a6",
+      "size": 5236
+    },
+    "crt/shaders/crt-royale/TileableLinearShadowMaskEDP.png": {
+      "sha256": "637e567fe5180ba53af5a185ceef24b4a44b86d74d802fb33df6a2d02d3bcf49",
+      "size": 182337
+    },
+    "crt/shaders/crt-royale/TileableLinearShadowMaskEDPResizeTo64.png": {
+      "sha256": "d68808ef5c819555c6001ea2d0627c18e64a7d0a7a6ebb3af4a09261a4c23713",
+      "size": 4098
+    },
+    "crt/shaders/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacing.png": {
+      "sha256": "4d4385d8476faaaebc6c4f6540b73c28bf3b643a6efb93866e58050f3d0f6567",
+      "size": 184906
+    },
+    "crt/shaders/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacingResizeTo64.png": {
+      "sha256": "b3ab2c1d9205e167c44fc86aeb5a031a4fe7199de728d52f94e11635a467ab6d",
+      "size": 5850
+    },
+    "crt/shaders/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacingResizeTo64BGRshifted.png": {
+      "sha256": "14c5781a8db0762a64a87a4d59d85a75a457b4e79510300d5e7b73dfc33d470f",
+      "size": 525
+    },
+    "crt/shaders/crt-royale/src/bind-shader-params.h": {
+      "sha256": "0c96863109297914837fa80c5639d10ca780c584ee3817edaca19ca7d452de0e",
+      "size": 16488
+    },
+    "crt/shaders/crt-royale/src/bloom-functions.h": {
+      "sha256": "8bc5450359a056ff8dbd9b2504f467687aefb8018af7cc44cc2f222c61c3d0c3",
+      "size": 15775
+    },
+    "crt/shaders/crt-royale/src/crt-royale-bloom-approx.h": {
+      "sha256": "50d5af04fa770560fac17a3f00bbfcab417ad87cc7fa702cdea0b2da78261c80",
+      "size": 19074
+    },
+    "crt/shaders/crt-royale/src/crt-royale-bloom-approx.slang": {
+      "sha256": "9e531b3c3046fe41c6576f5c2ab836442bcc258d0d4ed3f0669631592fc154e4",
+      "size": 50
+    },
+    "crt/shaders/crt-royale/src/crt-royale-bloom-horizontal-reconstitute.slang": {
+      "sha256": "89a64e73f93bb3d6d6156114784b3b9e2a5b8289ca58fdaca06ee177bdebe5bb",
+      "size": 7006
+    },
+    "crt/shaders/crt-royale/src/crt-royale-bloom-vertical.slang": {
+      "sha256": "0605645255aabeb03d3a2e9c7fe6e028dff5e12ea0568f2b8ed04ac4e95fa4cd",
+      "size": 4304
+    },
+    "crt/shaders/crt-royale/src/crt-royale-brightpass.slang": {
+      "sha256": "6748bf8ca0779b652992cb13d5c0f0ce7927a80e55f64d9fd97ba311b708ed9c",
+      "size": 7298
+    },
+    "crt/shaders/crt-royale/src/crt-royale-first-pass-linearize-crt-gamma-bob-fields.slang": {
+      "sha256": "08d609d05ff1e6ca793c0969a1f1c393f2960eb3c734c43235428eb5fa94f2a0",
+      "size": 4189
+    },
+    "crt/shaders/crt-royale/src/crt-royale-geometry-aa-last-pass.h": {
+      "sha256": "a4e73af234fb5bd8470b50efdd3704f2cf0f6f57ee3b9e6400edbe3247216dce",
+      "size": 10826
+    },
+    "crt/shaders/crt-royale/src/crt-royale-geometry-aa-last-pass.slang": {
+      "sha256": "062aa057e96ce109281b1936bf1deb2b8ad6b3daa13eae7d5f889f08ea83b27d",
+      "size": 60
+    },
+    "crt/shaders/crt-royale/src/crt-royale-mask-resize-horizontal.slang": {
+      "sha256": "966b8d1de40773a9f68e33dc9e7420e62511c7dbb30fed1f80b3426a9e74896e",
+      "size": 5519
+    },
+    "crt/shaders/crt-royale/src/crt-royale-mask-resize-vertical.slang": {
+      "sha256": "c20a113e76cb32765c42d5f0c018a39955ca0142f893c6ee8bec2721f2c25c27",
+      "size": 7106
+    },
+    "crt/shaders/crt-royale/src/crt-royale-scanlines-horizontal-apply-mask.h": {
+      "sha256": "87439a49f06ba4bcbdfd2fa38b55c0e444ebe3958f6f8653edf5b1dc80ada0d2",
+      "size": 14706
+    },
+    "crt/shaders/crt-royale/src/crt-royale-scanlines-horizontal-apply-mask.slang": {
+      "sha256": "09fc3f28678ba4b270d3cf736f427bac14245136f81e6cdbcdf7ab933d0eb4aa",
+      "size": 69
+    },
+    "crt/shaders/crt-royale/src/crt-royale-scanlines-vertical-interlacing.slang": {
+      "sha256": "a93600fa01fe13c9a76868dad47e6901389721efa66db8aa3cf71448184f1fe2",
+      "size": 11294
+    },
+    "crt/shaders/crt-royale/src/derived-settings-and-constants.h": {
+      "sha256": "1438399a93acd0adf54831f37fb20199d81b3828802658b7a8ea5ed0aa58ca91",
+      "size": 14186
+    },
+    "crt/shaders/crt-royale/src/geometry-functions.h": {
+      "sha256": "0a4e93cc2f6bf524d7b83b777817fde65c83d7c5a7e390eda640e966bb5ad53d",
+      "size": 38266
+    },
+    "crt/shaders/crt-royale/src/phosphor-mask-resizing.h": {
+      "sha256": "1820dede5dc179511f3a6d8ad1bb709a85aac2b21ac635eaaaef72ec75532ac0",
+      "size": 33936
+    },
+    "crt/shaders/crt-royale/src/scanline-functions.h": {
+      "sha256": "e9b104537329ddc6c593418e19898ab15c91da06e76c018d1f54d6b4e4757b93",
+      "size": 28552
+    },
+    "crt/shaders/crt-royale/src/tex2Dantialias.h": {
+      "sha256": "c2d69eb9989c59e3635849838414ad781a66f5f483a5dba781ad2649fa8014db",
+      "size": 80378
+    },
+    "crt/shaders/crt-royale/src/user-cgp-constants.h": {
+      "sha256": "8976660d604283a5ee07fa39561559c9766e60323c655571a919a0d8d5518b6e",
+      "size": 3083
+    },
+    "crt/shaders/crt-royale/src-fast/bind-shader-params.h": {
+      "sha256": "cc474648f06eec6727b8ce5785569f03ee617c33dacb4c88aa7fcaa705a83a52",
+      "size": 8084
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-bloom-horizontal-reconstitute.slang": {
+      "sha256": "d812ad176c16ae3d4c40724665d9b2261787333d16fda636d92fa77bdb740f42",
+      "size": 10578
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-bloom-vertical.slang": {
+      "sha256": "fd3a589c0c775baca745d067eb823ecac676c6cdfc7936173cd99b9b064111a9",
+      "size": 9251
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-brightpass.slang": {
+      "sha256": "c6e8bfc449af31cfc10cea45597aa3ebed17f9b36f4b0e7712219718f3bc7385",
+      "size": 8673
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-first-pass-linearize-crt-gamma-bob-fields.slang": {
+      "sha256": "3d58d9be2c2026f07ceb51eb75e77476da701c7a110a4e40c62be7cc2f30cf0e",
+      "size": 3617
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-mask-resize-horizontal.slang": {
+      "sha256": "d8a5a4621d78648ba59c2a7a32bc80c497854ac259bbfb7e9b716ac5e6d0124d",
+      "size": 5114
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-mask-resize-vertical.slang": {
+      "sha256": "86b8ff8b8eef7384d7351b7539143ac7c3e4b068e24fd41b932f9bfb09987c6f",
+      "size": 6413
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang": {
+      "sha256": "b6e7e687127fe3dd7657d6c709385ff326c7d4a7e08adbebdeb7bc7259c43885",
+      "size": 11426
+    },
+    "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-vertical-interlacing.slang": {
+      "sha256": "107c1761de16a30b4626c9f06ef15e17754785e7f69d439dc9576309caaec6c8",
+      "size": 6309
+    },
+    "crt/shaders/crt-royale/src-fast/derived-settings-and-constants.h": {
+      "sha256": "5788a165e0918a4f322d598c5efd5b930c20aa87f092a8b356bfb68a4ae929b3",
+      "size": 1284
+    },
+    "crt/shaders/crt-royale/src-fast/phosphor-mask-resizing.h": {
+      "sha256": "07185a105276cb50f7c7d8407a6bd63e810fa49751b159689954f875454ca12d",
+      "size": 13400
+    },
+    "crt/shaders/crt-royale/src-fast/scanline-functions.h": {
+      "sha256": "0cb74086e71ad09d10e293e531e5f80c15a798299f43a22d1c149fd87a7a339d",
+      "size": 12581
+    },
+    "crt/shaders/crt-royale/src-fast/special-functions.h": {
+      "sha256": "5db9b0c643c2dfd63ff30a55b220be707b7e3e881d424853e46acf1bd1957246",
+      "size": 15803
+    },
+    "crt/shaders/crt-royale/src-fast/user-cgp-constants.h": {
+      "sha256": "99a1f4f18e6995eb2a5930ab46d07ef8386bcc3e50f1889fe8dd9fecf2ae9a2e",
+      "size": 759
+    },
+    "crt/shaders/crt-royale/src-fast/user-settings.h": {
+      "sha256": "fbf04b43b0508b2e358d1dcb6513df1067da5071bde9e879e79bdc1efce0cabe",
+      "size": 4318
+    },
+    "crt/shaders/crt-royale/user-settings.h": {
+      "sha256": "fdd85fca181afaf64b112773721a57e040995b92d1364dcc1577b04538d11a04",
+      "size": 22897
+    },
+    "include/blur-functions.h": {
+      "sha256": "0edea684af38d783068f61eccc7c8ff8695c80133605bab3f8e73a2337e307d6",
+      "size": 108594
+    },
+    "include/compat_macros.inc": {
+      "sha256": "38c1957b4bedc098ce01f2ee56db6aa97e708b037087dfde51d4ebbe342a2de6",
+      "size": 771
+    },
+    "include/gamma-management.h": {
+      "sha256": "aa851dac11e468ef0b168bb8576f709b386ea35f5a9f10ed16c0789343a0ad0e",
+      "size": 27936
+    },
+    "include/quad-pixel-communication.h": {
+      "sha256": "e07f8c0b8583bf78babe1d23333b83ebae40c3f5a664e35fdd041ae6fccb5410",
+      "size": 12436
+    },
+    "include/special-functions.h": {
+      "sha256": "0b5dbbaef443327756958b0f59caad87e23f13f499e0fcd5bac97860b069b3ab",
+      "size": 18566
+    },
+    "parameters/family.json": {
+      "sha256": "dbc35ccee70c319b0f4dd1a83bb0e4ab0a0ccf9d834cfacc291c5f2655ed1007",
+      "size": 50178
+    },
+    "parameters/fast.json": {
+      "sha256": "7ef9a363554c3f573b323792ae6b4ae3121146960b5ba1b0de979db0f644164e",
+      "size": 18168
+    },
+    "parameters/standard.json": {
+      "sha256": "1e5b17b1a5a957be38a68a2d32068579f6933222f467c01162a03775001037ec",
+      "size": 18699
+    },
+    "presentation/comparison.png": {
+      "sha256": "230000ab6b646bd636d16d99aa64511d2ba3b70d36334dbda3671bd211c912c6",
+      "size": 584645
+    },
+    "presentation/cover.webp": {
+      "sha256": "9c601ad7e23f992a073cd71c71bc9037a7a13d31dafa1e16d798374997b29cb0",
+      "size": 110800
+    },
+    "presentation/effect.png": {
+      "sha256": "7e7e51280ef8ce4b92c1ddb26ab8c17600638e823f7593da46112ec7b24cb7aa",
+      "size": 752195
+    },
+    "presentation/icon.png": {
+      "sha256": "e4a79afb612c5839fe00b4f2da3b49241ea235c1010eb9c5192a13682d870c37",
+      "size": 149721
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "89db2f2b5341cdf734171715e4ece9c04884f42a523bfc139c2f870ed6df7d3c",
+      "size": 158448
+    },
+    "presentation/media-origin.json": {
+      "sha256": "4ee63748c2d3375fd321de715af7031ea1f3872f85ba167a664856b43263e14e",
+      "size": 1143
+    },
+    "presentation/original.png": {
+      "sha256": "95de619d87a6d4bb21dd13170adf250f5edd8a81e9e7d8e87a0cc8ba9b978548",
+      "size": 25161
+    },
+    "presentation/render.png": {
+      "sha256": "3d12037d706e11b81f1a4c3ffae83d982437bc7ac45fd689ebc7408334878655",
+      "size": 1910902
+    },
+    "release-origin.json": {
+      "sha256": "01c14cda5fae36fa7164a6a6b9f3cbce6ff8990ea48c076739f9e177594c6d14",
+      "size": 1592
+    },
+    "ui.json": {
+      "sha256": "4a482a05478dde459373de4ad01ef451391fb2c0dfc4b711f403eb21fbcf3347",
+      "size": 24144
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "GPL-2.0-or-later AND MIT",
+  "license_file": {
+    "path": "LICENSES/crt-royale-upstream.txt",
+    "sha256": "6ceeaf5fd4ffbddfb78bef9b5f10d7159f79686a460bbd53cbfc5bc6990a7690",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "采用家族范围证据：crt-royale/LICENSE.TXT 是家族级 GPL 文本，src 内声明明确将整个 crt-royale program 置于GPLv2+；同目录README介绍 included mask textures，并由作者称为 textures I have made。MIT数学辅助保留原许可。该结论是基于项目范围声明的合理范围判读，不是每张PNG都有独立头。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/crt-royale.metadata.json",
+      "sha256": "851473e6f5cc56645f5df5deaff3c3f20c016a500bbf864bd78bb472e6387148"
+    },
+    "ui": {
+      "path": "registry/crt-royale.ui.json",
+      "sha256": "5a39ab113c4e436dd2d4f14dde9344672d9b0f67f3b3c63f80fa6e73fcc9e476"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "blurs/shaders/royale/blur9fast-horizontal.slang",
+      "sha256": "402bf7ff14c5c3825a52dde087ec550f067ab53752f884f77dfdbbcaa495172b",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "blurs/shaders/royale/blur9fast-vertical.slang",
+      "sha256": "4da274ed27c9a3a1055b9b76162c5b3f18f71acfdf9cc2e8f7ffc8282298fd51",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "blurs/shaders/royale/vertex-shader-blur-fast-horizontal.h",
+      "sha256": "be12271987eabf9d9ae02b0d2365f50012368b224476da7d50bb71cbcf07e1e2",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "blurs/shaders/royale/vertex-shader-blur-fast-vertical.h",
+      "sha256": "b076f4a4b3b8fadb5bc80d0b4b9b045de839a6bd75a755b866af7e06a483ca94",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/crt-royale-fast.slangp",
+      "sha256": "01f1782f76cc7a089c239fed70b922595c299d07f6ffc21b3e43bf83fb1e2368",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/crt-royale.slangp",
+      "sha256": "724e0196cf83da1a229bc896e970d639b4cbeb9c41f341e1e5764780fecede96",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearApertureGrille15Wide8And5d5Spacing.png",
+      "sha256": "4b46103e20567b99e9525ce521438573f49609452d142438088fa6309902aef2",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearApertureGrille15Wide8And5d5SpacingResizeTo64.png",
+      "sha256": "3ba708dba5989741c58d9b7a1d1e38499bb6dabeb6787da523c9ca6e06159215",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearApertureGrille15Wide8And5d5SpacingResizeTo64BGR.png",
+      "sha256": "0cf0ee230f9ea94f8403489d0609e5b15fbac428d465c4094eaf9a80b98633a6",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearShadowMaskEDP.png",
+      "sha256": "637e567fe5180ba53af5a185ceef24b4a44b86d74d802fb33df6a2d02d3bcf49",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearShadowMaskEDPResizeTo64.png",
+      "sha256": "d68808ef5c819555c6001ea2d0627c18e64a7d0a7a6ebb3af4a09261a4c23713",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacing.png",
+      "sha256": "4d4385d8476faaaebc6c4f6540b73c28bf3b643a6efb93866e58050f3d0f6567",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacingResizeTo64.png",
+      "sha256": "b3ab2c1d9205e167c44fc86aeb5a031a4fe7199de728d52f94e11635a467ab6d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/TileableLinearSlotMaskTall15Wide9And4d5Horizontal9d14VerticalSpacingResizeTo64BGRshifted.png",
+      "sha256": "14c5781a8db0762a64a87a4d59d85a75a457b4e79510300d5e7b73dfc33d470f",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/bind-shader-params.h",
+      "sha256": "0c96863109297914837fa80c5639d10ca780c584ee3817edaca19ca7d452de0e",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/bloom-functions.h",
+      "sha256": "8bc5450359a056ff8dbd9b2504f467687aefb8018af7cc44cc2f222c61c3d0c3",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-bloom-approx.h",
+      "sha256": "50d5af04fa770560fac17a3f00bbfcab417ad87cc7fa702cdea0b2da78261c80",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-bloom-approx.slang",
+      "sha256": "9e531b3c3046fe41c6576f5c2ab836442bcc258d0d4ed3f0669631592fc154e4",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-bloom-horizontal-reconstitute.slang",
+      "sha256": "89a64e73f93bb3d6d6156114784b3b9e2a5b8289ca58fdaca06ee177bdebe5bb",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-bloom-vertical.slang",
+      "sha256": "0605645255aabeb03d3a2e9c7fe6e028dff5e12ea0568f2b8ed04ac4e95fa4cd",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-brightpass.slang",
+      "sha256": "6748bf8ca0779b652992cb13d5c0f0ce7927a80e55f64d9fd97ba311b708ed9c",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-first-pass-linearize-crt-gamma-bob-fields.slang",
+      "sha256": "08d609d05ff1e6ca793c0969a1f1c393f2960eb3c734c43235428eb5fa94f2a0",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-geometry-aa-last-pass.h",
+      "sha256": "a4e73af234fb5bd8470b50efdd3704f2cf0f6f57ee3b9e6400edbe3247216dce",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-geometry-aa-last-pass.slang",
+      "sha256": "062aa057e96ce109281b1936bf1deb2b8ad6b3daa13eae7d5f889f08ea83b27d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-mask-resize-horizontal.slang",
+      "sha256": "966b8d1de40773a9f68e33dc9e7420e62511c7dbb30fed1f80b3426a9e74896e",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-mask-resize-vertical.slang",
+      "sha256": "c20a113e76cb32765c42d5f0c018a39955ca0142f893c6ee8bec2721f2c25c27",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-scanlines-horizontal-apply-mask.h",
+      "sha256": "87439a49f06ba4bcbdfd2fa38b55c0e444ebe3958f6f8653edf5b1dc80ada0d2",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-scanlines-horizontal-apply-mask.slang",
+      "sha256": "09fc3f28678ba4b270d3cf736f427bac14245136f81e6cdbcdf7ab933d0eb4aa",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/crt-royale-scanlines-vertical-interlacing.slang",
+      "sha256": "a93600fa01fe13c9a76868dad47e6901389721efa66db8aa3cf71448184f1fe2",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/derived-settings-and-constants.h",
+      "sha256": "1438399a93acd0adf54831f37fb20199d81b3828802658b7a8ea5ed0aa58ca91",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/geometry-functions.h",
+      "sha256": "0a4e93cc2f6bf524d7b83b777817fde65c83d7c5a7e390eda640e966bb5ad53d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/phosphor-mask-resizing.h",
+      "sha256": "1820dede5dc179511f3a6d8ad1bb709a85aac2b21ac635eaaaef72ec75532ac0",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/scanline-functions.h",
+      "sha256": "e9b104537329ddc6c593418e19898ab15c91da06e76c018d1f54d6b4e4757b93",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/tex2Dantialias.h",
+      "sha256": "c2d69eb9989c59e3635849838414ad781a66f5f483a5dba781ad2649fa8014db",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src/user-cgp-constants.h",
+      "sha256": "8976660d604283a5ee07fa39561559c9766e60323c655571a919a0d8d5518b6e",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/bind-shader-params.h",
+      "sha256": "cc474648f06eec6727b8ce5785569f03ee617c33dacb4c88aa7fcaa705a83a52",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-bloom-horizontal-reconstitute.slang",
+      "sha256": "d812ad176c16ae3d4c40724665d9b2261787333d16fda636d92fa77bdb740f42",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-bloom-vertical.slang",
+      "sha256": "fd3a589c0c775baca745d067eb823ecac676c6cdfc7936173cd99b9b064111a9",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-brightpass.slang",
+      "sha256": "c6e8bfc449af31cfc10cea45597aa3ebed17f9b36f4b0e7712219718f3bc7385",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-first-pass-linearize-crt-gamma-bob-fields.slang",
+      "sha256": "3d58d9be2c2026f07ceb51eb75e77476da701c7a110a4e40c62be7cc2f30cf0e",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-mask-resize-horizontal.slang",
+      "sha256": "d8a5a4621d78648ba59c2a7a32bc80c497854ac259bbfb7e9b716ac5e6d0124d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-mask-resize-vertical.slang",
+      "sha256": "86b8ff8b8eef7384d7351b7539143ac7c3e4b068e24fd41b932f9bfb09987c6f",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-horizontal-apply-mask.slang",
+      "sha256": "b6e7e687127fe3dd7657d6c709385ff326c7d4a7e08adbebdeb7bc7259c43885",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/crt-royale-scanlines-vertical-interlacing.slang",
+      "sha256": "107c1761de16a30b4626c9f06ef15e17754785e7f69d439dc9576309caaec6c8",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/derived-settings-and-constants.h",
+      "sha256": "5788a165e0918a4f322d598c5efd5b930c20aa87f092a8b356bfb68a4ae929b3",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/phosphor-mask-resizing.h",
+      "sha256": "07185a105276cb50f7c7d8407a6bd63e810fa49751b159689954f875454ca12d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/scanline-functions.h",
+      "sha256": "0cb74086e71ad09d10e293e531e5f80c15a798299f43a22d1c149fd87a7a339d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/special-functions.h",
+      "sha256": "5db9b0c643c2dfd63ff30a55b220be707b7e3e881d424853e46acf1bd1957246",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/user-cgp-constants.h",
+      "sha256": "99a1f4f18e6995eb2a5930ab46d07ef8386bcc3e50f1889fe8dd9fecf2ae9a2e",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/src-fast/user-settings.h",
+      "sha256": "fbf04b43b0508b2e358d1dcb6513df1067da5071bde9e879e79bdc1efce0cabe",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-royale/user-settings.h",
+      "sha256": "fdd85fca181afaf64b112773721a57e040995b92d1364dcc1577b04538d11a04",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "include/blur-functions.h",
+      "sha256": "0edea684af38d783068f61eccc7c8ff8695c80133605bab3f8e73a2337e307d6",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "include/compat_macros.inc",
+      "sha256": "38c1957b4bedc098ce01f2ee56db6aa97e708b037087dfde51d4ebbe342a2de6",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "include/gamma-management.h",
+      "sha256": "aa851dac11e468ef0b168bb8576f709b386ea35f5a9f10ed16c0789343a0ad0e",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "include/quad-pixel-communication.h",
+      "sha256": "e07f8c0b8583bf78babe1d23333b83ebae40c3f5a664e35fdd041ae6fccb5410",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "include/special-functions.h",
+      "sha256": "0b5dbbaef443327756958b0f59caad87e23f13f499e0fcd5bac97860b069b3ab",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

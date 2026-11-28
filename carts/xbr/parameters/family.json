@@ -1,0 +1,405 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "DEBLUR_F": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "DEBLUR_F",
+          "max": 10.0,
+          "min": 1.0,
+          "pass": 5,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/support/deblur-fast.slang",
+          "source_initial": 7.0,
+          "source_line": 41,
+          "step": 0.5,
+          "upstream_description": "Deblur Strength  ",
+          "variant_default": 7.0
+        }
+      }
+    },
+    "FD": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "FD",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/xbr-lv2-multipass/xbr-lv2-pass0.slang",
+          "source_initial": 0.0,
+          "source_line": 43,
+          "step": 1.0,
+          "upstream_description": "XBR - DITHERING/SMOOTHNESS COMPROMISE (MEDIUM | HIGH)",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "InputGamma": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "InputGamma",
+          "max": 3.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/support/linearize.slang",
+          "source_initial": 1.0,
+          "source_line": 12,
+          "step": 0.05000000074505806,
+          "upstream_description": "INPUT GAMMA",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "JINC2_AR_STRENGTH": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "JINC2_AR_STRENGTH",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 4,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/custom-jinc2-sharper.slang",
+          "source_initial": 0.0,
+          "source_line": 37,
+          "step": 0.10000000149011612,
+          "upstream_description": "Anti-ringing Strength",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "JINC2_SINC": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "JINC2_SINC",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 4,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/custom-jinc2-sharper.slang",
+          "source_initial": 0.8799999952316284,
+          "source_line": 36,
+          "step": 0.009999999776482582,
+          "upstream_description": "Sinc Param",
+          "variant_default": 0.8799999952316284
+        }
+      }
+    },
+    "JINC2_WINDOW_SINC": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "JINC2_WINDOW_SINC",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 4,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/custom-jinc2-sharper.slang",
+          "source_initial": 0.5,
+          "source_line": 35,
+          "step": 0.009999999776482582,
+          "upstream_description": "Window Sinc Param",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "KA": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "KA",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": 0.3499999940395355,
+          "source": "edge-smoothing/xbr/shaders/xbr-lv2-multipass/xbr-lv2-pass0.slang",
+          "source_initial": 1.0,
+          "source_line": 41,
+          "step": 0.05000000074505806,
+          "upstream_description": "XBR - SMOOTHNESS THRESHOLD",
+          "variant_default": 0.3499999940395355
+        }
+      }
+    },
+    "MODE": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "MODE",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass0.slang",
+          "source_initial": 1.0,
+          "source_line": 43,
+          "step": 1.0,
+          "upstream_description": "Mode - Normal, Details, Adaptive",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "OFFSET_F": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "OFFSET_F",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 5,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/support/deblur-fast.slang",
+          "source_initial": 0.5,
+          "source_line": 40,
+          "step": 0.05000000074505806,
+          "upstream_description": "Deblur Offset    ",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "OutputGamma": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "OutputGamma",
+          "max": 3.0,
+          "min": 1.0,
+          "pass": 5,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/support/delinearize.slang",
+          "source_initial": 1.0,
+          "source_line": 12,
+          "step": 0.05000000074505806,
+          "upstream_description": "OUTPUT GAMMA",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "SMALL_DETAILS": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "SMALL_DETAILS",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": 1.0,
+          "source": "edge-smoothing/xbr/shaders/xbr-lv2-multipass/xbr-lv2-pass0.slang",
+          "source_initial": 0.0,
+          "source_line": 39,
+          "step": 1.0,
+          "upstream_description": "XBR - MODE (VANILLA | SMALL DETAILS)",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "SMART_F": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "SMART_F",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 5,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/support/deblur-fast.slang",
+          "source_initial": 1.0,
+          "source_line": 42,
+          "step": 0.10000000149011612,
+          "upstream_description": "Smart Deblur     ",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "WP4": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "WP4",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": 0.800000011920929,
+          "source": "edge-smoothing/xbr/shaders/xbr-lv2-multipass/xbr-lv2-pass0.slang",
+          "source_initial": 1.0,
+          "source_line": 40,
+          "step": 0.20000000298023224,
+          "upstream_description": "XBR - SMOOTHNESS LOCAL WEIGHT",
+          "variant_default": 0.800000011920929
+        }
+      }
+    },
+    "XBR_BLENDING": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "XBR_BLENDING",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 2,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/xbr-lv2-multipass/xbr-lv2-pass1.slang",
+          "source_initial": 1.0,
+          "source_line": 32,
+          "step": 1.0,
+          "upstream_description": "BLENDING [ NOBLEND | AA ]",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "XBR_EDGE_SHP": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "XBR_EDGE_SHP",
+          "max": 3.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass0.slang",
+          "source_initial": 0.4000000059604645,
+          "source_line": 46,
+          "step": 0.10000000149011612,
+          "upstream_description": "Adaptive Dynamic Edge Sharp",
+          "variant_default": 0.4000000059604645
+        }
+      }
+    },
+    "XBR_EDGE_STR_P0": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "XBR_EDGE_STR_P0",
+          "max": 5.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": 3.0,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass0.slang",
+          "source_initial": 5.0,
+          "source_line": 44,
+          "step": 0.5,
+          "upstream_description": "Xbr - Edge Strength p0",
+          "variant_default": 3.0
+        }
+      }
+    },
+    "XBR_EDGE_STR_P1": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "XBR_EDGE_STR_P1",
+          "max": 5.0,
+          "min": 0.0,
+          "pass": 2,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": 3.0,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass1.slang",
+          "source_initial": 5.0,
+          "source_line": 44,
+          "step": 0.5,
+          "upstream_description": "Xbr - Edge Strength p1",
+          "variant_default": 3.0
+        }
+      }
+    },
+    "XBR_EDGE_STR_P2": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "XBR_EDGE_STR_P2",
+          "max": 5.0,
+          "min": 0.0,
+          "pass": 3,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": 3.0,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass2.slang",
+          "source_initial": 5.0,
+          "source_line": 45,
+          "step": 0.5,
+          "upstream_description": "Xbr - Edge Strength p2",
+          "variant_default": 3.0
+        }
+      }
+    },
+    "XBR_EQ_THRESHOLD": {
+      "differing_fields": [],
+      "variants": {
+        "lv2": {
+          "id": "XBR_EQ_THRESHOLD",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/xbr-lv2.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/xbr-lv2-multipass/xbr-lv2-pass0.slang",
+          "source_initial": 0.25999999046325684,
+          "source_line": 42,
+          "step": 0.009999999776482582,
+          "upstream_description": "XBR - COLOR DISTINCTION THRESHOLD",
+          "variant_default": 0.25999999046325684
+        }
+      }
+    },
+    "XBR_TEXTURE_SHP": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "XBR_TEXTURE_SHP",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass0.slang",
+          "source_initial": 1.0,
+          "source_line": 47,
+          "step": 0.10000000149011612,
+          "upstream_description": "Adaptive Static Edge Sharp",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "XBR_WEIGHT": {
+      "differing_fields": [],
+      "variants": {
+        "super": {
+          "id": "XBR_WEIGHT",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "edge-smoothing/xbr/super-xbr.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/xbr/shaders/super-xbr/super-xbr-pass0.slang",
+          "source_initial": 0.0,
+          "source_line": 45,
+          "step": 0.10000000149011612,
+          "upstream_description": "Xbr - Filter Weight",
+          "variant_default": 0.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

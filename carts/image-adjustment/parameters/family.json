@@ -1,0 +1,462 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "ia_B": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_B",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 50,
+          "step": 0.05000000074505806,
+          "upstream_description": "Blue Channel",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_BOTMASK": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_BOTMASK",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 55,
+          "step": 0.0024999999441206455,
+          "upstream_description": "Overscan Mask Bottom",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_FLIP_HORZ": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_FLIP_HORZ",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 60,
+          "step": 1.0,
+          "upstream_description": "Flip Horiz Axis",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_FLIP_VERT": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_FLIP_VERT",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 61,
+          "step": 1.0,
+          "upstream_description": "Flip Vert Axis",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_G": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_G",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 49,
+          "step": 0.05000000074505806,
+          "upstream_description": "Green Channel",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_GRAIN_STR": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_GRAIN_STR",
+          "max": 72.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 58,
+          "step": 6.0,
+          "upstream_description": "Film Grain",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_LMASK": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_LMASK",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 56,
+          "step": 0.0024999999441206455,
+          "upstream_description": "Overscan Mask Left",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_R": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_R",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 48,
+          "step": 0.05000000074505806,
+          "upstream_description": "Red Channel",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_RMASK": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_RMASK",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 57,
+          "step": 0.0024999999441206455,
+          "upstream_description": "Overscan Mask Right",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_SHARPEN": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_SHARPEN",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 59,
+          "step": 0.05000000074505806,
+          "upstream_description": "Sharpen",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_TOPMASK": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_TOPMASK",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 54,
+          "step": 0.0024999999441206455,
+          "upstream_description": "Overscan Mask Top",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_XPOS": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_XPOS",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 52,
+          "step": 0.004999999888241291,
+          "upstream_description": "X Modifier",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_YPOS": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_YPOS",
+          "max": 2.0,
+          "min": -2.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 53,
+          "step": 0.004999999888241291,
+          "upstream_description": "Y Modifier",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_ZOOM": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_ZOOM",
+          "max": 4.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 51,
+          "step": 0.009999999776482582,
+          "upstream_description": "Zoom Factor",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_black_level": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_black_level",
+          "max": 0.30000001192092896,
+          "min": -0.30000001192092896,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 45,
+          "step": 0.009999999776482582,
+          "upstream_description": "Black Level",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_bright_boost": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_bright_boost",
+          "max": 1.0,
+          "min": -1.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 46,
+          "step": 0.05000000074505806,
+          "upstream_description": "Brightness Boost",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_contrast": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_contrast",
+          "max": 10.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 43,
+          "step": 0.05000000074505806,
+          "upstream_description": "Contrast",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_invert": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_invert",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 47,
+          "step": 1.0,
+          "upstream_description": "Invert Colors",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_luminance": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_luminance",
+          "max": 2.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 44,
+          "step": 0.10000000149011612,
+          "upstream_description": "Luminance",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_monitor_gamma": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_monitor_gamma",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 2.200000047683716,
+          "source_line": 39,
+          "step": 0.10000000149011612,
+          "upstream_description": "Monitor Gamma",
+          "variant_default": 2.200000047683716
+        }
+      }
+    },
+    "ia_overscan_percent_x": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_overscan_percent_x",
+          "max": 25.0,
+          "min": -25.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 40,
+          "step": 1.0,
+          "upstream_description": "Horizontal Overscan %",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_overscan_percent_y": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_overscan_percent_y",
+          "max": 25.0,
+          "min": -25.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 0.0,
+          "source_line": 41,
+          "step": 1.0,
+          "upstream_description": "Vertical Overscan %",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "ia_saturation": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_saturation",
+          "max": 5.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 1.0,
+          "source_line": 42,
+          "step": 0.10000000149011612,
+          "upstream_description": "Saturation",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "ia_target_gamma": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ia_target_gamma",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "misc/image-adjustment.slangp",
+          "preset_override": null,
+          "source": "misc/shaders/image-adjustment.slang",
+          "source_initial": 2.200000047683716,
+          "source_line": 38,
+          "step": 0.10000000149011612,
+          "upstream_description": "Target Gamma",
+          "variant_default": 2.200000047683716
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

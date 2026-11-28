@@ -75,9 +75,6 @@ pub(crate) fn describe(
     let mut locales = BTreeSet::from([default_locale.to_owned()]);
     presentation(&ui, default_locale, "family", &mut locales)?;
     let groups = object(&ui["groups"], "groups")?;
-    if groups.is_empty() {
-        return Err(invalid("UI groups 不能为空"));
-    }
     for (id, group) in groups {
         presentation(group, default_locale, &format!("groups.{id}"), &mut locales)?;
     }
@@ -110,7 +107,10 @@ pub(crate) fn describe(
         .collect::<BTreeSet<_>>()
         != expected_parameters
     {
-        return Err(invalid("UI 存在未知参数或参数文案缺失"));
+        return Err(invalid(format!(
+            "UI 参数不符: expected={expected_parameters:?}, declared={:?}",
+            parameters.keys().collect::<Vec<_>>()
+        )));
     }
     for (id, parameter) in parameters {
         presentation(

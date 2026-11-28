@@ -1,0 +1,92 @@
+{
+  "schema": "continue.shader-parameters.v1",
+  "variant": "smaa",
+  "entrypoint": "anti-aliasing/smaa.slangp",
+  "parser": "librashader-presets=0.12.1;librashader-preprocess=0.12.1",
+  "parameters": [
+    {
+      "id": "SMAA_CORNER_ROUNDING",
+      "upstream_description": "SMAA Corner Rounding",
+      "source_initial": 25.0,
+      "variant_default": 25.0,
+      "preset_override": 25.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 1.0,
+      "source": "anti-aliasing/shaders/smaa/smaa-pass1.slang",
+      "source_line": 10,
+      "preset": "anti-aliasing/smaa.slangp",
+      "pass": 2
+    },
+    {
+      "id": "SMAA_EDT",
+      "upstream_description": "SMAA Edge Detection: Luma | Color",
+      "source_initial": 1.0,
+      "variant_default": 1.0,
+      "preset_override": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "step": 1.0,
+      "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+      "source_line": 7,
+      "preset": "anti-aliasing/smaa.slangp",
+      "pass": 1
+    },
+    {
+      "id": "SMAA_LOCAL_CONTRAST_ADAPTATION_FACTOR",
+      "upstream_description": "SMAA Local Contrast Adapt. Factor",
+      "source_initial": 2.0,
+      "variant_default": 2.0,
+      "preset_override": 2.0,
+      "min": 1.0,
+      "max": 4.0,
+      "step": 0.1,
+      "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+      "source_line": 11,
+      "preset": "anti-aliasing/smaa.slangp",
+      "pass": 1
+    },
+    {
+      "id": "SMAA_MAX_SEARCH_STEPS",
+      "upstream_description": "SMAA Max Search Steps",
+      "source_initial": 32.0,
+      "variant_default": 32.0,
+      "preset_override": 32.0,
+      "min": 4.0,
+      "max": 112.0,
+      "step": 1.0,
+      "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+      "source_line": 9,
+      "preset": "anti-aliasing/smaa.slangp",
+      "pass": 1
+    },
+    {
+      "id": "SMAA_MAX_SEARCH_STEPS_DIAG",
+      "upstream_description": "SMAA Max Search Steps Diagonal",
+      "source_initial": 16.0,
+      "variant_default": 16.0,
+      "preset_override": 16.0,
+      "min": 4.0,
+      "max": 20.0,
+      "step": 1.0,
+      "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+      "source_line": 10,
+      "preset": "anti-aliasing/smaa.slangp",
+      "pass": 1
+    },
+    {
+      "id": "SMAA_THRESHOLD",
+      "upstream_description": "SMAA Threshold",
+      "source_initial": 0.05,
+      "variant_default": 0.05,
+      "preset_override": 0.05,
+      "min": 0.01,
+      "max": 0.5,
+      "step": 0.01,
+      "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+      "source_line": 8,
+      "preset": "anti-aliasing/smaa.slangp",
+      "pass": 1
+    }
+  ]
+}

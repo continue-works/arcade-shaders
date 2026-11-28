@@ -1,0 +1,120 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "SMAA_CORNER_ROUNDING": {
+      "differing_fields": [],
+      "variants": {
+        "smaa": {
+          "id": "SMAA_CORNER_ROUNDING",
+          "max": 100.0,
+          "min": 0.0,
+          "pass": 2,
+          "preset": "anti-aliasing/smaa.slangp",
+          "preset_override": 25.0,
+          "source": "anti-aliasing/shaders/smaa/smaa-pass1.slang",
+          "source_initial": 25.0,
+          "source_line": 10,
+          "step": 1.0,
+          "upstream_description": "SMAA Corner Rounding",
+          "variant_default": 25.0
+        }
+      }
+    },
+    "SMAA_EDT": {
+      "differing_fields": [],
+      "variants": {
+        "smaa": {
+          "id": "SMAA_EDT",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 1,
+          "preset": "anti-aliasing/smaa.slangp",
+          "preset_override": 1.0,
+          "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+          "source_initial": 1.0,
+          "source_line": 7,
+          "step": 1.0,
+          "upstream_description": "SMAA Edge Detection: Luma | Color",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "SMAA_LOCAL_CONTRAST_ADAPTATION_FACTOR": {
+      "differing_fields": [],
+      "variants": {
+        "smaa": {
+          "id": "SMAA_LOCAL_CONTRAST_ADAPTATION_FACTOR",
+          "max": 4.0,
+          "min": 1.0,
+          "pass": 1,
+          "preset": "anti-aliasing/smaa.slangp",
+          "preset_override": 2.0,
+          "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+          "source_initial": 2.0,
+          "source_line": 11,
+          "step": 0.10000000149011612,
+          "upstream_description": "SMAA Local Contrast Adapt. Factor",
+          "variant_default": 2.0
+        }
+      }
+    },
+    "SMAA_MAX_SEARCH_STEPS": {
+      "differing_fields": [],
+      "variants": {
+        "smaa": {
+          "id": "SMAA_MAX_SEARCH_STEPS",
+          "max": 112.0,
+          "min": 4.0,
+          "pass": 1,
+          "preset": "anti-aliasing/smaa.slangp",
+          "preset_override": 32.0,
+          "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+          "source_initial": 32.0,
+          "source_line": 9,
+          "step": 1.0,
+          "upstream_description": "SMAA Max Search Steps",
+          "variant_default": 32.0
+        }
+      }
+    },
+    "SMAA_MAX_SEARCH_STEPS_DIAG": {
+      "differing_fields": [],
+      "variants": {
+        "smaa": {
+          "id": "SMAA_MAX_SEARCH_STEPS_DIAG",
+          "max": 20.0,
+          "min": 4.0,
+          "pass": 1,
+          "preset": "anti-aliasing/smaa.slangp",
+          "preset_override": 16.0,
+          "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+          "source_initial": 16.0,
+          "source_line": 10,
+          "step": 1.0,
+          "upstream_description": "SMAA Max Search Steps Diagonal",
+          "variant_default": 16.0
+        }
+      }
+    },
+    "SMAA_THRESHOLD": {
+      "differing_fields": [],
+      "variants": {
+        "smaa": {
+          "id": "SMAA_THRESHOLD",
+          "max": 0.5,
+          "min": 0.009999999776482582,
+          "pass": 1,
+          "preset": "anti-aliasing/smaa.slangp",
+          "preset_override": 0.05000000074505806,
+          "source": "anti-aliasing/shaders/smaa/smaa-pass0.slang",
+          "source_initial": 0.05000000074505806,
+          "source_line": 8,
+          "step": 0.009999999776482582,
+          "upstream_description": "SMAA Threshold",
+          "variant_default": 0.05000000074505806
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

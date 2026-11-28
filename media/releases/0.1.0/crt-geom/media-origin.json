@@ -1,0 +1,19 @@
+{
+  "renderer": "Continue Dash Metal static preview",
+  "family": "crt-geom",
+  "variant": "standard",
+  "preset": "crt/crt-geom.slangp",
+  "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+  "render_sha256": "2f2e62d33b236587550c4d6c6032c8eaf6aa611798e3e4aafff0f22c95a24ccf",
+  "composition": "Original and real GPU readback are resized and framed; shader pixels are not simulated or painted.",
+  "files": {
+    "cover.webp": "f5c20b63100ef6e1568b8a88055867d085049a155cae1011aacb93338d555c19",
+    "icon.png": "e1f205cc746ae447ce0d82e56579d9515abc2b3bfb49f2353df9f89cd4d3e806",
+    "label.webp": "e049ca4451eba741d66c6b5d8dc3a0769a863e7ef081312319d6bde93f74d7cc",
+    "original.png": "e4da41c1e2374e3286142dc0f8073eeda7b886aad3651aa6d79565eb913f690c",
+    "effect.png": "631d27aef8a8b591aeb7743191abda1e6d1a13134494f218424fbf776f8bec57",
+    "comparison.png": "606080b26b91ba04eeeba86566cdaade4c5c9a25c617908f9dd53d30f862e61e",
+    "input.png": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+    "render.png": "2f2e62d33b236587550c4d6c6032c8eaf6aa611798e3e4aafff0f22c95a24ccf"
+  }
+}

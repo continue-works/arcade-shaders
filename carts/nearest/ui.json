@@ -1,0 +1,41 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Nearest source candidate; runtime validation pending.",
+    "zh-CN": "不添加滤镜，以最近邻采样保留原始像素。"
+  },
+  "groups": {
+    "advanced": {
+      "description": {
+        "en": "Original upstream controls.",
+        "zh-CN": "上游原始参数；英文项目保留原文，待人工审校。"
+      },
+      "label": {
+        "en": "Advanced",
+        "zh-CN": "高级"
+      }
+    }
+  },
+  "label": {
+    "en": "Nearest",
+    "zh-CN": "原样像素"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {},
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Unmodified upstream preset.",
+        "zh-CN": "原样保留的上游入口。"
+      },
+      "label": {
+        "en": "standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

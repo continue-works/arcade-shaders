@@ -1,0 +1,24 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.crt-geom"
+name = "CRT Geom"
+version = "0.1.0"
+author = "cgwg; Themaister; DOLLS"
+license = "GPL-2.0-or-later"
+description = "带曲面、圆角和扫描线的显像管效果，包含横屏与竖屏入口。"
+entrypoint = "crt/crt-geom.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "crt/crt-geom.slangp"
+parameters = "parameters/standard.json"
+
+[shader.variants.tate]
+entrypoint = "crt/crt-geom-tate.slangp"
+parameters = "parameters/tate.json"

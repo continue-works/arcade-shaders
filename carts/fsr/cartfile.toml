@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.fsr"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "AMD; Hans-Kristian Arntzen"
+publisher = "Continue"
+description = "放大低分辨率画面并调整锐度。"
+tags = ["shader", "upscaling", "slang"]
+
+[name]
+"zh-CN" = "三维画面放大"
+"en" = "FSR"
+
+[summary]
+"zh-CN" = "放大低分辨率画面并调整锐度。"
+"en" = "Upscales low-resolution frames and adjusts sharpness."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#73B8A5"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "edge-smoothing/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

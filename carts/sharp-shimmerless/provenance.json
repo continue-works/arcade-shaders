@@ -1,0 +1,139 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "zadpos; source notices preserved verbatim.",
+  "family": "sharp-shimmerless",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "2ff846a3159573b8e9c024b1cddd0bd881d769f66def08b8f2c0dd8d58d4790e",
+      "size": 599
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "9fd0237674639873f5f488734ba9db97f6e62fd6481055dc1abce0f12ed821a4",
+      "size": 294
+    },
+    "LICENSES/sharp-shimmerless.txt": {
+      "sha256": "eff8107f131465e6f28ca0cbd5e6a6c69133df9c1ca1c733c035f32a821698cb",
+      "size": 571
+    },
+    "README.md": {
+      "sha256": "2a3aab790c0ec8f31cbc20cbda13d152b8bc32b3d54ef7667538e4df8bb8f137",
+      "size": 737
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "5c9f46f419a25854d7f60bd7e6fe6b4da7f29fc3faeb61b5bc997b008bf5b5cf",
+      "size": 309
+    },
+    "cartfile.toml": {
+      "sha256": "00c7f07c27e9b6eabdff26eac1e279cfc3429527bf9b529c355354767d2eb95a",
+      "size": 1122
+    },
+    "continue.toml": {
+      "sha256": "190218f1eea403905dd4391d378dfe4159fb1a05c230507d6a0591db1372d651",
+      "size": 512
+    },
+    "parameters/family.json": {
+      "sha256": "a31080f0f731078820906c1255096711c1185edc2012012f11c19958f06561b5",
+      "size": 203
+    },
+    "parameters/standard.json": {
+      "sha256": "69f4c35623d9d2f7d3fdd5dae20db08fda8f9df024091ec10fc7496a29a023f0",
+      "size": 227
+    },
+    "pixel-art-scaling/shaders/sharp-shimmerless.slang": {
+      "sha256": "8a56177ff1ea14bbb769ad72740eac1852e635e67dceb59482ac0b1a33cd8267",
+      "size": 1981
+    },
+    "pixel-art-scaling/sharp-shimmerless.slangp": {
+      "sha256": "a6f244f4b0e811513390db906fb7297241c1ca620ab2b24053c4abe6b55cb037",
+      "size": 79
+    },
+    "presentation/comparison.png": {
+      "sha256": "194810fdf2281f2302bb29c34172e9141f6dd2f405c99dbcd565e5f38cd5dd44",
+      "size": 45187
+    },
+    "presentation/cover.webp": {
+      "sha256": "a89dc5f53b51e12b30e0941318ca256e8aa2bea4246ee57ccd5fdaf360c1ad28",
+      "size": 38272
+    },
+    "presentation/effect.png": {
+      "sha256": "97178e990a453dd06b2b580de85bacc865079588b1f25cf7bfd51b3b8845965c",
+      "size": 39047
+    },
+    "presentation/icon.png": {
+      "sha256": "fbb4dcc600e959b9ef108688f0a0e4be3ee61c8e8a33bef9e329f76f221475ab",
+      "size": 20631
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "b8aca2c7d8ab5bd1a418fc3e1cacb92e1f3a804fee49ade03a2a383232720798",
+      "size": 29302
+    },
+    "presentation/media-origin.json": {
+      "sha256": "0843af94029d83176b6857e24a7b29f468e8727a37ca3c55e5dd79a7d1ed5d94",
+      "size": 1171
+    },
+    "presentation/original.png": {
+      "sha256": "e5a6537dadb1d9f1f234a649e1027ed71e56baded1faeb5402734c77c7b298e1",
+      "size": 26101
+    },
+    "presentation/render.png": {
+      "sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "size": 28374
+    },
+    "release-origin.json": {
+      "sha256": "30da181f5ba233c381136b711ca80e5b185384d44efd402f0fa65c459db4b46e",
+      "size": 1608
+    },
+    "ui.json": {
+      "sha256": "b3c69ca9aeb00ab6fcc026a016d3df2697739f16853226fec861268029c3c0ec",
+      "size": 822
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "LicenseRef-Public-Domain",
+  "license_file": {
+    "path": "LICENSES/sharp-shimmerless-sources.txt",
+    "sha256": "9a50792c0255967850c2a79af74d36b1453496d68b2d60f9e44411d20815adcd",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "实际主体源码授权清楚，保留许可、署名并以源码形式分发。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/sharp-shimmerless.metadata.json",
+      "sha256": "b90159e2b1e2da8d155e54389d94a0cf2c8e37efad1885e0ddda97bef9b66ad4"
+    },
+    "ui": {
+      "path": "registry/sharp-shimmerless.ui.json",
+      "sha256": "a32bd735468576a23580243e686cbdec27a056275ad9192ff66b4807a11412aa"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "pixel-art-scaling/shaders/sharp-shimmerless.slang",
+      "sha256": "8a56177ff1ea14bbb769ad72740eac1852e635e67dceb59482ac0b1a33cd8267",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "pixel-art-scaling/sharp-shimmerless.slangp",
+      "sha256": "a6f244f4b0e811513390db906fb7297241c1ca620ab2b24053c4abe6b55cb037",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

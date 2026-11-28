@@ -1,0 +1,139 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "Timothy Lottes",
+  "family": "crt-lottes",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "8fe83dfa3ef29d83d0a417b5d4e96a555fee24ea46c134be50a7a7764501ba5b",
+      "size": 571
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "73e3adf6e6cd7966f5b49cfbf718133d8ffe5b2fcc427c92fab5a722c61f8976",
+      "size": 266
+    },
+    "LICENSES/crt-lottes.txt": {
+      "sha256": "144d68d56994a19b1ccbd5b2cffca8f38eda14eb9601441bfb7ce5a2e767e29c",
+      "size": 656
+    },
+    "README.md": {
+      "sha256": "f48bf8827896dc02f6628d89ad7aafa25f0b2f14d5f054032323da956fc186ae",
+      "size": 597
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "76edac94a49fc9dadc44170accf0b5c5fdfd3d099ec2faf9c5a5c4064aa3ad48",
+      "size": 312
+    },
+    "cartfile.toml": {
+      "sha256": "9fadcda0575a5a1e5f1af527a2d4caaf502433748a4285e1647d59436459468c",
+      "size": 1141
+    },
+    "continue.toml": {
+      "sha256": "2e47a3bcfd28003c7f00281bfa6304820ca2cf14b9e0f635b92f7ff393fedf80",
+      "size": 488
+    },
+    "crt/crt-lottes.slangp": {
+      "sha256": "51bdf93aa6e3dd8605bf1c2b19af1f511672b53f3551d8de1041e02a7bbf9610",
+      "size": 94
+    },
+    "crt/shaders/crt-lottes.slang": {
+      "sha256": "e382eec413c2acf5d03cce65d447347553032acf2e550826d0142a9c51d559ef",
+      "size": 9540
+    },
+    "parameters/family.json": {
+      "sha256": "9630356c21403c08a4416d1a074c0c4351e5a4e95be9f0559e9d9816b5d4dfad",
+      "size": 7094
+    },
+    "parameters/standard.json": {
+      "sha256": "bc3bc4b3f7b0f67851bb0d9461d11f9e9170501a862cb5fa040c29e23609d120",
+      "size": 4902
+    },
+    "presentation/comparison.png": {
+      "sha256": "b1124a748b8a6e0b55fa673f61536827b24e81ece476a80ac09083b58ae239c8",
+      "size": 610302
+    },
+    "presentation/cover.webp": {
+      "sha256": "4c5357f098bd6b0d44c79b22d7abb284c324a36c65a3f19630a32eb0e5c635a0",
+      "size": 66584
+    },
+    "presentation/effect.png": {
+      "sha256": "a832f20d853de74c45d7f2f340b2357d33ed9b26c64ae3ef05e4c12f040d94c1",
+      "size": 985371
+    },
+    "presentation/icon.png": {
+      "sha256": "08ba3dd0a75a073912427a262001e56e94dec6c34bb1ea9e3ba6c00ed6d5ddca",
+      "size": 94720
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "d8cf9e4a9637b6e4b82012a06d58430f876d80e57e02ce553d26d553309dfdb6",
+      "size": 65836
+    },
+    "presentation/media-origin.json": {
+      "sha256": "ae58641670ce8b769325693d2226d920d9748982833866e63de9dc5bed87d2f3",
+      "size": 1143
+    },
+    "presentation/original.png": {
+      "sha256": "c3b29dee11c641c75ad4acc67f01a1729a76a61fe37e2504c3878c491baebb32",
+      "size": 25272
+    },
+    "presentation/render.png": {
+      "sha256": "2207ccccb17537cd249aff8f320edd1f16cad562b1b2eba6091c066f8154af1c",
+      "size": 2651146
+    },
+    "release-origin.json": {
+      "sha256": "d6cf5374dbdfddb6c482b8591d2e612821e65251643bef6a1b6499e57fcd46a8",
+      "size": 1580
+    },
+    "ui.json": {
+      "sha256": "73159a34e1df35c8290b5447dea50c2ad4e875467202a6a81a6a5e77120bdf9b",
+      "size": 5796
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "LicenseRef-Public-Domain",
+  "license_file": {
+    "path": "LICENSES/crt-lottes-upstream.txt",
+    "sha256": "aab2e90ac4fb05c6dfa0f8a03e5b098a0f837f3a5c725466abd2ed5bd2d66171",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "实际主体源码授权清楚，保留许可、署名并以源码形式分发。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/crt-lottes.metadata.json",
+      "sha256": "6908aa58be5b266eca441e911bccbee0158379b3c6f996ac1a70259fe4137533"
+    },
+    "ui": {
+      "path": "registry/crt-lottes.ui.json",
+      "sha256": "aeea6dad3e24b4006bc1159e9e61debe14a01980993aa1f3c070fc6db1086ac4"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "crt/crt-lottes.slangp",
+      "sha256": "51bdf93aa6e3dd8605bf1c2b19af1f511672b53f3551d8de1041e02a7bbf9610",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-lottes.slang",
+      "sha256": "e382eec413c2acf5d03cce65d447347553032acf2e550826d0142a9c51d559ef",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

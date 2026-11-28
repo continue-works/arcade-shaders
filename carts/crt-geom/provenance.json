@@ -1,0 +1,156 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "cgwg; Themaister; DOLLS",
+  "family": "crt-geom",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "163246c96250223b950f9a462ad484abf55ec3185cac673ab713cb626e8b7c3d",
+      "size": 580
+    },
+    "LICENSES/GPL-2.0.txt": {
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "size": 17984
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "fc99aa3daff0f69b822f733bf76f2319688355ba59a2462f001dc09f49b12d09",
+      "size": 275
+    },
+    "LICENSES/crt-geom.txt": {
+      "sha256": "7548d7b6af73703d60885b3624773d130b939c55c747402ce914770fca36ec06",
+      "size": 18942
+    },
+    "README.md": {
+      "sha256": "22f099fd26f858d0ad680929dbb14f7cdd3cc18b507053b88f01a9882e910541",
+      "size": 675
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "a60dbd64b06ebedb9ba22a316f2fb9cadd2b8df8c4735236efe22f40da5e00de",
+      "size": 325
+    },
+    "cartfile.toml": {
+      "sha256": "dc556b484c58f3b8f75ed5af20ab05f3d27b13bd6cf35e0d3a8599a0098afb67",
+      "size": 1213
+    },
+    "continue.toml": {
+      "sha256": "68861671269e5104a9254bec69061cdc3510e0e285fc93b520dec55809da5dce",
+      "size": 596
+    },
+    "crt/crt-geom-tate.slangp": {
+      "sha256": "2ec87268e14ab8a38f376433df68ebc3b1827a237449339c4e77a0fbe42cc5c9",
+      "size": 314
+    },
+    "crt/crt-geom.slangp": {
+      "sha256": "094d5133a3b6fbb4c2e6cba65141e5b850517aa3201bea7bdb41e4899087b60b",
+      "size": 92
+    },
+    "crt/shaders/crt-geom.slang": {
+      "sha256": "6533ad97601445f35a1b4f25ad54974ee9983fef0337ffec11c9c372226dbb58",
+      "size": 30747
+    },
+    "parameters/family.json": {
+      "sha256": "a69fbf49c6d7b2c4b99c3340d6be8fb64ef691711c4ca9602c6dd4ffd9edaa34",
+      "size": 22493
+    },
+    "parameters/standard.json": {
+      "sha256": "172e255554fad7b43be2ac84012df9a86b796c5fffb86ce516135bd3bb47b166",
+      "size": 8320
+    },
+    "parameters/tate.json": {
+      "sha256": "3500fe5eb7287e7a3cdde2986d8976eccd3a3043d657426d57d01a007a412d28",
+      "size": 8430
+    },
+    "presentation/comparison.png": {
+      "sha256": "606080b26b91ba04eeeba86566cdaade4c5c9a25c617908f9dd53d30f862e61e",
+      "size": 406181
+    },
+    "presentation/cover.webp": {
+      "sha256": "f5c20b63100ef6e1568b8a88055867d085049a155cae1011aacb93338d555c19",
+      "size": 83194
+    },
+    "presentation/effect.png": {
+      "sha256": "631d27aef8a8b591aeb7743191abda1e6d1a13134494f218424fbf776f8bec57",
+      "size": 679923
+    },
+    "presentation/icon.png": {
+      "sha256": "e1f205cc746ae447ce0d82e56579d9515abc2b3bfb49f2353df9f89cd4d3e806",
+      "size": 113687
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "e049ca4451eba741d66c6b5d8dc3a0769a863e7ef081312319d6bde93f74d7cc",
+      "size": 88696
+    },
+    "presentation/media-origin.json": {
+      "sha256": "781d7d61f428a0f83dc53fb5f3a23fb5266faa9da715a773edfc12fb91146e84",
+      "size": 1139
+    },
+    "presentation/original.png": {
+      "sha256": "e4da41c1e2374e3286142dc0f8073eeda7b886aad3651aa6d79565eb913f690c",
+      "size": 26907
+    },
+    "presentation/render.png": {
+      "sha256": "2f2e62d33b236587550c4d6c6032c8eaf6aa611798e3e4aafff0f22c95a24ccf",
+      "size": 2783780
+    },
+    "release-origin.json": {
+      "sha256": "14b7b5d62abc3b9407314d25aa0e35582c3e33614d44048a9fa2dbcfa968f737",
+      "size": 1588
+    },
+    "ui.json": {
+      "sha256": "8eab178c499b7bcfa8e6dc3130e57311b48cbd632c11f8ba1a06a7ee378aa396",
+      "size": 9827
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "GPL-2.0-or-later",
+  "license_file": {
+    "path": "LICENSES/crt-geom-upstream.txt",
+    "sha256": "9af865d9e42210b083f40be037f26e6e4c4f5e6b5866e14831580a303a105044",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "实际主体源码授权清楚，保留许可、署名并以源码形式分发。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/crt-geom.metadata.json",
+      "sha256": "ac11ffc2e03e3d229f56a03299370505e6484c01a343cef53f819fa157cb93a3"
+    },
+    "ui": {
+      "path": "registry/crt-geom.ui.json",
+      "sha256": "193c6c0e0b17afe3bb461d2b254dd3ba30ef492d2580a10efb0e9da71a00f9d5"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "crt/crt-geom-tate.slangp",
+      "sha256": "2ec87268e14ab8a38f376433df68ebc3b1827a237449339c4e77a0fbe42cc5c9",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/crt-geom.slangp",
+      "sha256": "094d5133a3b6fbb4c2e6cba65141e5b850517aa3201bea7bdb41e4899087b60b",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-geom.slang",
+      "sha256": "6533ad97601445f35a1b4f25ad54974ee9983fef0337ffec11c9c372226dbb58",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

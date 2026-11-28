@@ -1,0 +1,748 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "CRTgamma": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "CRTgamma",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 2.4000000953674316,
+          "source_line": 37,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Target Gamma",
+          "variant_default": 2.4000000953674316
+        },
+        "tate": {
+          "id": "CRTgamma",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 2.200000047683716,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 2.4000000953674316,
+          "source_line": 37,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Target Gamma",
+          "variant_default": 2.200000047683716
+        }
+      }
+    },
+    "CURVATURE": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "CURVATURE",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 40,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Curvature Toggle",
+          "variant_default": 1.0
+        },
+        "tate": {
+          "id": "CURVATURE",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 1.0,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 40,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Curvature Toggle",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "DOTMASK": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "DOTMASK",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 50,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Mask strength",
+          "variant_default": 0.30000001192092896
+        },
+        "tate": {
+          "id": "DOTMASK",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 0.0,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 50,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Mask strength",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "DOTMASK_brightboost": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "DOTMASK_brightboost",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 51,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Mask brightness boost",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "DOTMASK_brightboost",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 51,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Mask brightness boost",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "R": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "R",
+          "max": 10.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 2.0,
+          "source_line": 42,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Curvature Radius",
+          "variant_default": 2.0
+        },
+        "tate": {
+          "id": "R",
+          "max": 10.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 1.7999999523162842,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 2.0,
+          "source_line": 42,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Curvature Radius",
+          "variant_default": 1.7999999523162842
+        }
+      }
+    },
+    "SHARPER": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SHARPER",
+          "max": 3.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 52,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Sharpness",
+          "variant_default": 1.0
+        },
+        "tate": {
+          "id": "SHARPER",
+          "max": 3.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 52,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Sharpness",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "cornersize": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "cornersize",
+          "max": 1.0,
+          "min": 0.0010000000474974513,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.029999999329447746,
+          "source_line": 43,
+          "step": 0.004999999888241291,
+          "upstream_description": "CRTGeom Corner Size",
+          "variant_default": 0.029999999329447746
+        },
+        "tate": {
+          "id": "cornersize",
+          "max": 1.0,
+          "min": 0.0010000000474974513,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 0.01549999974668026,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.029999999329447746,
+          "source_line": 43,
+          "step": 0.004999999888241291,
+          "upstream_description": "CRTGeom Corner Size",
+          "variant_default": 0.01549999974668026
+        }
+      }
+    },
+    "cornersmooth": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "cornersmooth",
+          "max": 2000.0,
+          "min": 80.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1000.0,
+          "source_line": 44,
+          "step": 100.0,
+          "upstream_description": "CRTGeom Corner Smoothness",
+          "variant_default": 1000.0
+        },
+        "tate": {
+          "id": "cornersmooth",
+          "max": 2000.0,
+          "min": 80.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1000.0,
+          "source_line": 44,
+          "step": 100.0,
+          "upstream_description": "CRTGeom Corner Smoothness",
+          "variant_default": 1000.0
+        }
+      }
+    },
+    "d": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "d",
+          "max": 3.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.5,
+          "source_line": 39,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Distance",
+          "variant_default": 1.5
+        },
+        "tate": {
+          "id": "d",
+          "max": 3.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 1.5,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.5,
+          "source_line": 39,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Distance",
+          "variant_default": 1.5
+        }
+      }
+    },
+    "interlace_detect": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "interlace_detect",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 56,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Interlacing Simulation",
+          "variant_default": 1.0
+        },
+        "tate": {
+          "id": "interlace_detect",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 0.0,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 56,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Interlacing Simulation",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "invert_aspect": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "invert_aspect",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 41,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Curvature Aspect Inversion",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "invert_aspect",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 0.0,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 41,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Curvature Aspect Inversion",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "lum": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "lum",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 55,
+          "step": 0.009999999776482582,
+          "upstream_description": "CRTGeom Luminance",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "lum",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 0.07000000029802322,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 55,
+          "step": 0.009999999776482582,
+          "upstream_description": "CRTGeom Luminance",
+          "variant_default": 0.07000000029802322
+        }
+      }
+    },
+    "mask_type": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "mask_type",
+          "max": 20.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 49,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Mask Pattern",
+          "variant_default": 1.0
+        },
+        "tate": {
+          "id": "mask_type",
+          "max": 20.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 1.0,
+          "source_line": 49,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Mask Pattern",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "monitorgamma": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "monitorgamma",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 2.200000047683716,
+          "source_line": 38,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Monitor Gamma",
+          "variant_default": 2.200000047683716
+        },
+        "tate": {
+          "id": "monitorgamma",
+          "max": 5.0,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 2.200000047683716,
+          "source_line": 38,
+          "step": 0.10000000149011612,
+          "upstream_description": "CRTGeom Monitor Gamma",
+          "variant_default": 2.200000047683716
+        }
+      }
+    },
+    "overscan_x": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "overscan_x",
+          "max": 125.0,
+          "min": -125.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 100.0,
+          "source_line": 47,
+          "step": 0.5,
+          "upstream_description": "CRTGeom Horiz. Overscan %",
+          "variant_default": 100.0
+        },
+        "tate": {
+          "id": "overscan_x",
+          "max": 125.0,
+          "min": -125.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 100.0,
+          "source_line": 47,
+          "step": 0.5,
+          "upstream_description": "CRTGeom Horiz. Overscan %",
+          "variant_default": 100.0
+        }
+      }
+    },
+    "overscan_y": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "overscan_y",
+          "max": 125.0,
+          "min": -125.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 100.0,
+          "source_line": 48,
+          "step": 0.5,
+          "upstream_description": "CRTGeom Vert. Overscan %",
+          "variant_default": 100.0
+        },
+        "tate": {
+          "id": "overscan_y",
+          "max": 125.0,
+          "min": -125.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 100.0,
+          "source_line": 48,
+          "step": 0.5,
+          "upstream_description": "CRTGeom Vert. Overscan %",
+          "variant_default": 100.0
+        }
+      }
+    },
+    "scanline_weight": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "scanline_weight",
+          "max": 0.5,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 53,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Scanline Weight",
+          "variant_default": 0.30000001192092896
+        },
+        "tate": {
+          "id": "scanline_weight",
+          "max": 0.5,
+          "min": 0.10000000149011612,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 0.30000001192092896,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.30000001192092896,
+          "source_line": 53,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Scanline Weight",
+          "variant_default": 0.30000001192092896
+        }
+      }
+    },
+    "vertical_scanlines": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "vertical_scanlines",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 54,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Vertical Scanlines",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "vertical_scanlines",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": 1.0,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 54,
+          "step": 1.0,
+          "upstream_description": "CRTGeom Vertical Scanlines",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "x_tilt": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "x_tilt",
+          "max": 0.5,
+          "min": -0.5,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 45,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Horizontal Tilt",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "x_tilt",
+          "max": 0.5,
+          "min": -0.5,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 45,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Horizontal Tilt",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "xsize": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "xsize",
+          "max": 1920.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 58,
+          "step": 16.0,
+          "upstream_description": "Simulated Width (0==Auto)",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "xsize",
+          "max": 1920.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 58,
+          "step": 16.0,
+          "upstream_description": "Simulated Width (0==Auto)",
+          "variant_default": 0.0
+        }
+      }
+    },
+    "y_tilt": {
+      "differing_fields": [
+        "variant_default"
+      ],
+      "variants": {
+        "standard": {
+          "id": "y_tilt",
+          "max": 0.5,
+          "min": -0.5,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 46,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Vertical Tilt",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "y_tilt",
+          "max": 0.5,
+          "min": -0.5,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": -0.15000000596046448,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 46,
+          "step": 0.05000000074505806,
+          "upstream_description": "CRTGeom Vertical Tilt",
+          "variant_default": -0.15000000596046448
+        }
+      }
+    },
+    "ysize": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "ysize",
+          "max": 1080.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 59,
+          "step": 16.0,
+          "upstream_description": "Simulated Height (0==Auto)",
+          "variant_default": 0.0
+        },
+        "tate": {
+          "id": "ysize",
+          "max": 1080.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "crt/crt-geom-tate.slangp",
+          "preset_override": null,
+          "source": "crt/shaders/crt-geom.slang",
+          "source_initial": 0.0,
+          "source_line": 59,
+          "step": 16.0,
+          "upstream_description": "Simulated Height (0==Auto)",
+          "variant_default": 0.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

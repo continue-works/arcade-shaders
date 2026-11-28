@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.crt-lottes"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "Timothy Lottes"
+publisher = "Continue"
+description = "通过清晰的网点、扫描线和光晕模拟街机显示器。"
+tags = ["shader", "crt", "slang"]
+
+[name]
+"zh-CN" = "街机显示器"
+"en" = "CRT Lottes"
+
+[summary]
+"zh-CN" = "通过清晰的网点、扫描线和光晕模拟街机显示器。"
+"en" = "Arcade-style scanlines, masks and bloom."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#B6A871"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "crt/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

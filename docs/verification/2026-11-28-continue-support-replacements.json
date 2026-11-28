@@ -1,0 +1,49 @@
+{
+  "replacements": [
+    {
+      "upstream_path": "stock.slang",
+      "source_path": "upstream/continue/stock.slang",
+      "source_sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
+      "upstream_sha256": "fa7d346e3706a351aa77dc8e77bd049b8bfde635baf4376fedcf81f38d9a4008",
+      "origin": "Continue contributors",
+      "license": "MIT",
+      "license_file": "LICENSES/continue-shader-MIT.txt"
+    },
+    {
+      "upstream_path": "nearest.slangp",
+      "source_path": "upstream/continue/nearest.slangp",
+      "source_sha256": "61a189ab11843e727d823191d40c4261d35ed440b525f4d5563f8ba2071b8a71",
+      "upstream_sha256": "5727c0782c26126c3477841c5d816e388c6434fa87e4302e1f7bef32bb95c8b2",
+      "origin": "Continue contributors",
+      "license": "MIT",
+      "license_file": "LICENSES/continue-shader-MIT.txt"
+    },
+    {
+      "upstream_path": "edge-smoothing/xbr/shaders/support/linearize.slang",
+      "source_path": "upstream/continue/support/linearize.slang",
+      "source_sha256": "fce2b9395e50fe7c99605f7fc1e515b3244febcc56d3e1c2f333ec5010f0233b",
+      "upstream_sha256": "e74a1b00bdfe04d2e5c19b07b1277ab46b713f83c1f6cea0b62fe3cc2f13e493",
+      "origin": "Continue contributors",
+      "license": "MIT",
+      "license_file": "LICENSES/continue-shader-MIT.txt"
+    },
+    {
+      "upstream_path": "edge-smoothing/xbr/shaders/support/delinearize.slang",
+      "source_path": "upstream/continue/support/delinearize.slang",
+      "source_sha256": "12fceb5334efbb7953eb6b76e0da21da7ef3b80b250b486d780645915c5212b8",
+      "upstream_sha256": "e2edd8732fef727e26292588e7a7d9a624a9a7af0fcd5ce1240a3029609f090d",
+      "origin": "Continue contributors",
+      "license": "MIT",
+      "license_file": "LICENSES/continue-shader-MIT.txt"
+    },
+    {
+      "upstream_path": "edge-smoothing/xbr/shaders/support/luma.slang",
+      "source_path": "upstream/continue/support/luma.slang",
+      "source_sha256": "1313137723c8ec540d071fdc162e727194220d9ed9b5d712ef3c6ca225d310f5",
+      "upstream_sha256": "da7fe62597a6ff540c96aba86fc1ac71330ed442b6621fbf20fecd91b84b4098",
+      "origin": "Continue contributors",
+      "license": "MIT",
+      "license_file": "LICENSES/continue-shader-MIT.txt"
+    }
+  ]
+}

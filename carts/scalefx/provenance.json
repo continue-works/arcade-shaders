@@ -1,0 +1,194 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "Sp00kyFox; source notices preserved verbatim.",
+  "family": "scalefx",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "d67634d32fdfdbc8982a952e143603e6a2eda32d176b39e2e6a04f61e5b6d74f",
+      "size": 794
+    },
+    "LICENSES/Continue-MIT.txt": {
+      "sha256": "43aa4f78cdbee98c8c7ddd1c515d98936804a0d0a6947ac6a1f38a4aab8fb6ab",
+      "size": 1078
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "0bfa4341d6af2d22af0e1a7ebbbd93258a902defa62e9afdc8820d6871a768b4",
+      "size": 307
+    },
+    "LICENSES/continue-shader-MIT.txt": {
+      "sha256": "43aa4f78cdbee98c8c7ddd1c515d98936804a0d0a6947ac6a1f38a4aab8fb6ab",
+      "size": 1078
+    },
+    "LICENSES/upstream-scalefx.txt": {
+      "sha256": "599d65f0dd6a41c4feb4715ea6bf0c3527b02aa85589a03a3bea8d45e9c1d1ab",
+      "size": 9117
+    },
+    "README.md": {
+      "sha256": "457083edff5556fbc03d49b9e66adf400d9defcea2b6e9a6b79b6f50bca1ddb2",
+      "size": 776
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "7449822c2dea7eb675579be64511cbc7afe6fc5f02f031bf44910aaa8776b2c1",
+      "size": 315
+    },
+    "cartfile.toml": {
+      "sha256": "458fbfe2a4ef5df549fff6c7903fe0d779dda8f6252c1419cc4512aa756f39cf",
+      "size": 1126
+    },
+    "continue.toml": {
+      "sha256": "ea1a54e5a8c0b41b5d8e395071b4b6a96d9cdaf4be8a596488abbbc6ba4e6a6e",
+      "size": 464
+    },
+    "edge-smoothing/scalefx/scalefx.slangp": {
+      "sha256": "016739a084bd0f88f364d7a5994ce53bd166e29859e2b98b1af47e900674fe3f",
+      "size": 638
+    },
+    "edge-smoothing/scalefx/shaders/scalefx-pass0.slang": {
+      "sha256": "a88c923b196539d7ac1a690e4e868397213d9659d512edb0d1c6f7675b0b1d73",
+      "size": 2608
+    },
+    "edge-smoothing/scalefx/shaders/scalefx-pass1.slang": {
+      "sha256": "b1ea2dc411e208cdda8eb8598f290f9ebc7ad7a9f1351baac4fd5fca35e9d645",
+      "size": 3161
+    },
+    "edge-smoothing/scalefx/shaders/scalefx-pass2.slang": {
+      "sha256": "3fcdec55b816c63f8cd3cf0d5bed08b52abe987e16e7fe03408a82668138b4f2",
+      "size": 5579
+    },
+    "edge-smoothing/scalefx/shaders/scalefx-pass3.slang": {
+      "sha256": "99b18adb46e09c7b96d4c103c4daec08d5f70a120cf2070fb35af1a21969bd3f",
+      "size": 8249
+    },
+    "edge-smoothing/scalefx/shaders/scalefx-pass4.slang": {
+      "sha256": "964a07239e628f1a7fe7284b941144f96df27980fc084dbde28ff417a79b98c6",
+      "size": 3189
+    },
+    "parameters/family.json": {
+      "sha256": "80233a06dc63daa6ab2dd025499f4e1d71ee81c3dc097b3e561b4fc4e5b0c705",
+      "size": 1891
+    },
+    "parameters/standard.json": {
+      "sha256": "d79a84f7aedf16f5775be5595d2111824c3dc63eb2e260af5a14059fdf053bc3",
+      "size": 1431
+    },
+    "presentation/comparison.png": {
+      "sha256": "3d80cde5fbcd6dfb72b498e95c7d891e5a2dbc5f57b52f742645cd258528dd6f",
+      "size": 52591
+    },
+    "presentation/cover.webp": {
+      "sha256": "c0e463311d7472b42d695b22df5a40e8a1728b1897bb0bbc985015916a97a43c",
+      "size": 39526
+    },
+    "presentation/effect.png": {
+      "sha256": "306a06eb8cca31820bf26ba293b336845fb517e6ab8a3c61878e545591102f73",
+      "size": 51293
+    },
+    "presentation/icon.png": {
+      "sha256": "648410f6bc9532668b056bf6126b022108f11f8ec7e21e578f6c996d4f27df18",
+      "size": 22740
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "d040aa38d14dae3e7b547d90ea83456b8440b4a28229790fe61606e3d9a6b365",
+      "size": 29434
+    },
+    "presentation/media-origin.json": {
+      "sha256": "5c7df4e386c07ca39a48563e26457a5401626536b4af67c7de465720b18e1eb0",
+      "size": 1156
+    },
+    "presentation/original.png": {
+      "sha256": "9a278cddb80dd26a808c367b28c3c565c008fcf7238ff003080f27434bf5a470",
+      "size": 26615
+    },
+    "presentation/render.png": {
+      "sha256": "b353f26f7f99603745e2cd6d418c496699a6d46ba20a6fcffcdaf60e9f79f89d",
+      "size": 32014
+    },
+    "release-origin.json": {
+      "sha256": "c74e4c35a5923f6cf4fe13335bd3880e3977cf62770de675c3424ae73caaccba",
+      "size": 1593
+    },
+    "stock.slang": {
+      "sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
+      "size": 746
+    },
+    "ui.json": {
+      "sha256": "e71cbb70abc214817d36885795337ae9d659fd74ab61b64a4a98813c9ddf646b",
+      "size": 1728
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "MIT",
+  "license_file": {
+    "path": "LICENSES/scalefx-sources.txt",
+    "sha256": "599d65f0dd6a41c4feb4715ea6bf0c3527b02aa85589a03a3bea8d45e9c1d1ab",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "ScaleFX算法源码保留原MIT全文；通用直通pass替换为Continue自有MIT实现。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/scalefx.metadata.json",
+      "sha256": "9d6a7d438b1cf19f277c784b2051cd85bc622bffcb1e3937d037608c5bcc1b9b"
+    },
+    "ui": {
+      "path": "registry/scalefx.ui.json",
+      "sha256": "aff7c0ecba364ab406b96de8d75179095aa7017481b2a1751406c0f26ce965a6"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "edge-smoothing/scalefx/scalefx.slangp",
+      "sha256": "016739a084bd0f88f364d7a5994ce53bd166e29859e2b98b1af47e900674fe3f",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/scalefx/shaders/scalefx-pass0.slang",
+      "sha256": "a88c923b196539d7ac1a690e4e868397213d9659d512edb0d1c6f7675b0b1d73",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/scalefx/shaders/scalefx-pass1.slang",
+      "sha256": "b1ea2dc411e208cdda8eb8598f290f9ebc7ad7a9f1351baac4fd5fca35e9d645",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/scalefx/shaders/scalefx-pass2.slang",
+      "sha256": "3fcdec55b816c63f8cd3cf0d5bed08b52abe987e16e7fe03408a82668138b4f2",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/scalefx/shaders/scalefx-pass3.slang",
+      "sha256": "99b18adb46e09c7b96d4c103c4daec08d5f70a120cf2070fb35af1a21969bd3f",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/scalefx/shaders/scalefx-pass4.slang",
+      "sha256": "964a07239e628f1a7fe7284b941144f96df27980fc084dbde28ff417a79b98c6",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "stock.slang",
+      "sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
+      "origin": "Continue original implementation",
+      "license": "MIT",
+      "replaced_upstream_sha256": "fa7d346e3706a351aa77dc8e77bd049b8bfde635baf4376fedcf81f38d9a4008"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

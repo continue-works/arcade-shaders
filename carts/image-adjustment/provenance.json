@@ -1,0 +1,152 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "upstream contributors; source notices preserved verbatim.",
+  "family": "image-adjustment",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "877325c0dcf5c7d800a1e7014847d99b0fa468ec2a689127522bcf6ee8db93a0",
+      "size": 778
+    },
+    "LICENSES/GPL-2.0.txt": {
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "size": 17984
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "c095eec15536cb197d8408aeff94c750c2436263e07a41c60da64f5b3fa26540",
+      "size": 473
+    },
+    "LICENSES/image-adjustment.txt": {
+      "sha256": "1cbea7597823391d39520e040cdafe2074361551a8e8789f13b3b445ac2e1cda",
+      "size": 18477
+    },
+    "README.md": {
+      "sha256": "7db9da538dcc86d92b2a6bc0c569d7925f85dac28aad2596585b0ee884d3226b",
+      "size": 775
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "9b86a82d167ac84330cc355372fefb81c4c4608b1fe3c4ca1fe72ec73ed398cb",
+      "size": 309
+    },
+    "cartfile.toml": {
+      "sha256": "bc8e1ec2eb197b806020cd5809b3ec094829cf5b7a7f0b598f4bd8aa59e2cae3",
+      "size": 1183
+    },
+    "continue.toml": {
+      "sha256": "a83004a6db26ab58caa06c5b0103e7e0cdb1eed108ca42c024f87119666d256c",
+      "size": 533
+    },
+    "include/colorspace-tools.h": {
+      "sha256": "a8845b280869c495790cfc8e6a88d5eee2865f4c640c1b6e1e9792c61498e155",
+      "size": 14606
+    },
+    "misc/image-adjustment.slangp": {
+      "sha256": "a9f88e91c9b8aae4255779cd10e804602a9631ebf0a6ef5654dc9c1c93abc8dc",
+      "size": 75
+    },
+    "misc/shaders/image-adjustment.slang": {
+      "sha256": "e608b1dd71d660d2ce8a77ee3e3a62ad5047d50a75adc8db7b4a1b7c1be83e2d",
+      "size": 5304
+    },
+    "parameters/family.json": {
+      "sha256": "f29e2aed20ef158f18d507b67a9941f1155bcf8bb5c15105018ed616e0a9d89e",
+      "size": 13336
+    },
+    "parameters/standard.json": {
+      "sha256": "05d177681f2c5b71eab61b5948ecf696d8d33d3b18c4c007b0c9f922d8c88092",
+      "size": 9280
+    },
+    "presentation/comparison.png": {
+      "sha256": "05ec0486e22a7dc8cf30de6d8fe7d3b8584a35b12256cbd35b6fb25f6dfa8a5b",
+      "size": 42190
+    },
+    "presentation/cover.webp": {
+      "sha256": "17edcea9a414983969b81e7c2e04f9be5dc4c55ca54df7493215dfef0cb8395a",
+      "size": 37560
+    },
+    "presentation/effect.png": {
+      "sha256": "a937dc907fc9251d0ac12685e204d06f6370beb1f49e3605cfa317f80adbd010",
+      "size": 35888
+    },
+    "presentation/icon.png": {
+      "sha256": "fbb4dcc600e959b9ef108688f0a0e4be3ee61c8e8a33bef9e329f76f221475ab",
+      "size": 20631
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "1da5626fb25ad8eb7a01e44ff68878ebfd13fe5e1a2479a0a92a2f81370e8946",
+      "size": 27892
+    },
+    "presentation/media-origin.json": {
+      "sha256": "2d969eb05d38b7b71291e7ca6be6ed312d0f449b5ebb8bbb7a967e03981400a4",
+      "size": 1156
+    },
+    "presentation/original.png": {
+      "sha256": "4ae987d56c59be4bafb70c3fbe57a4dfa8f3bc716f4f4bf8a092c8fae4e1ae19",
+      "size": 22920
+    },
+    "presentation/render.png": {
+      "sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "size": 28374
+    },
+    "release-origin.json": {
+      "sha256": "ad755019f8da79782da2590a191c0491d39b26ca5e957b2b782952ac983005f8",
+      "size": 1593
+    },
+    "ui.json": {
+      "sha256": "44c3adc48b4e870f88a39f295801d9530622029ccb7c886587443ec692bf98b8",
+      "size": 7814
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "GPL-2.0-or-later AND LicenseRef-Public-Domain",
+  "license_file": {
+    "path": "LICENSES/image-adjustment-sources.txt",
+    "sha256": "c4ce055f61bfb26f8302e4319f2562a60d5b9da4058074381591f7b5db2c7116",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "上一轮误判已纠正：misc/shaders/image-adjustment.slang:64-65 明确 hunterk / Public domain；include/colorspace-tools.h:5 明确 GPL v2+。所有实际shader/include闭包均有证据，原样源码分发可按GPLv2+并保留PD声明。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/image-adjustment.metadata.json",
+      "sha256": "87e2ee8eebe583889d0ab571fb71e792001ad11f3adad2f428959c2650ac29c4"
+    },
+    "ui": {
+      "path": "registry/image-adjustment.ui.json",
+      "sha256": "6a7e07f30e428411cc684f33ef5775074650421e5e759f05817aaf79aa151077"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "include/colorspace-tools.h",
+      "sha256": "a8845b280869c495790cfc8e6a88d5eee2865f4c640c1b6e1e9792c61498e155",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "misc/image-adjustment.slangp",
+      "sha256": "a9f88e91c9b8aae4255779cd10e804602a9631ebf0a6ef5654dc9c1c93abc8dc",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "misc/shaders/image-adjustment.slang",
+      "sha256": "e608b1dd71d660d2ce8a77ee3e3a62ad5047d50a75adc8db7b4a1b7c1be83e2d",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

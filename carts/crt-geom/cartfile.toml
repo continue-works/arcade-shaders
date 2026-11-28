@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.crt-geom"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "cgwg; Themaister; DOLLS"
+publisher = "Continue"
+description = "带曲面、圆角和扫描线的显像管效果，包含横屏与竖屏入口。"
+tags = ["shader", "crt", "slang"]
+
+[name]
+"zh-CN" = "经典曲面显像管"
+"en" = "CRT Geom"
+
+[summary]
+"zh-CN" = "带曲面、圆角和扫描线的显像管效果，包含横屏与竖屏入口。"
+"en" = "Curved CRT corners and scanlines, with horizontal and vertical presets."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#73B8A5"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "crt/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

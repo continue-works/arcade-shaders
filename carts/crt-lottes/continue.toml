@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.crt-lottes"
+name = "CRT Lottes"
+version = "0.1.0"
+author = "Timothy Lottes"
+license = "LicenseRef-Public-Domain"
+description = "通过清晰的网点、扫描线和光晕模拟街机显示器。"
+entrypoint = "crt/crt-lottes.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "crt/crt-lottes.slangp"
+parameters = "parameters/standard.json"

@@ -1,0 +1,63 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "BRIGHTBOOST": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "BRIGHTBOOST",
+          "max": 1.2000000476837158,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "scanlines/scanline-fract.slangp",
+          "preset_override": null,
+          "source": "scanlines/shaders/scanline-fract.slang",
+          "source_initial": 1.100000023841858,
+          "source_line": 21,
+          "step": 0.10000000149011612,
+          "upstream_description": "Scanline Boost Bright",
+          "variant_default": 1.100000023841858
+        }
+      }
+    },
+    "DARKNESS": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "DARKNESS",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 0,
+          "preset": "scanlines/scanline-fract.slangp",
+          "preset_override": null,
+          "source": "scanlines/shaders/scanline-fract.slang",
+          "source_initial": 0.5,
+          "source_line": 20,
+          "step": 0.05000000074505806,
+          "upstream_description": "Scanline Darkness",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "THICKNESS": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "THICKNESS",
+          "max": 12.0,
+          "min": 1.0,
+          "pass": 0,
+          "preset": "scanlines/scanline-fract.slangp",
+          "preset_override": null,
+          "source": "scanlines/shaders/scanline-fract.slang",
+          "source_initial": 2.0,
+          "source_line": 19,
+          "step": 1.0,
+          "upstream_description": "Scanline Thickness",
+          "variant_default": 2.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

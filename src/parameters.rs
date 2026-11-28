@@ -37,9 +37,6 @@ pub(crate) fn extract(source_root: &Path, registry: &Registry) -> Result<Vec<Var
         let preset =
             ShaderPreset::try_parse(source_root.join(&variant.entrypoint), ShaderFeatures::NONE)
                 .map_err(|e| invalid(format!("preset 解析失败: {e}")))?;
-        if !preset.textures.is_empty() {
-            return Err(invalid("当前 preset profile 不允许纹理"));
-        }
         let mut parameters: BTreeMap<String, Parameter> = BTreeMap::new();
         for (pass_id, pass) in preset.passes.iter().enumerate() {
             let pass_path = fs::canonicalize(&pass.path)?;
@@ -53,23 +50,28 @@ pub(crate) fn extract(source_root: &Path, registry: &Registry) -> Result<Vec<Var
             }
             let source = ShaderSource::load(&pass_path, ShaderFeatures::NONE)
                 .map_err(|e| invalid(format!("Shader 预处理失败: {e}")))?;
-            for parameter in source.parameters.values() {
-                let id = parameter.id.to_string();
-                let closure = crate::sources::dependency_closure(&source_root, pass_relative)?;
-                let mut locations = Vec::new();
-                for path in closure {
-                    let text = fs::read_to_string(source_root.join(&path))?;
-                    for (line_id, line) in text.lines().enumerate() {
-                        if line
-                            .trim()
-                            .strip_prefix("#pragma parameter ")
-                            .and_then(|s| s.split_whitespace().next())
-                            == Some(id.as_str())
-                        {
-                            locations.push((path.clone(), line_id + 1));
-                        }
+            // 每个 pass 的来源闭包只扫描一次，批量家族中的数百个参数共用定位结果。
+            let closure = crate::sources::dependency_closure(&source_root, pass_relative)?;
+            let mut parameter_locations: BTreeMap<String, Vec<(String, usize)>> = BTreeMap::new();
+            for path in closure {
+                let bytes = fs::read(source_root.join(&path))?;
+                let text = String::from_utf8_lossy(&bytes);
+                for (line_id, line) in text.lines().enumerate() {
+                    if let Some(id) = line
+                        .trim()
+                        .strip_prefix("#pragma parameter ")
+                        .and_then(|s| s.split_whitespace().next())
+                    {
+                        parameter_locations
+                            .entry(id.into())
+                            .or_default()
+                            .push((path.clone(), line_id + 1));
                     }
                 }
+            }
+            for parameter in source.parameters.values() {
+                let id = parameter.id.to_string();
+                let mut locations = parameter_locations.remove(&id).unwrap_or_default();
                 if locations.len() != 1 {
                     return Err(invalid(format!("参数 {id} 来源不唯一或缺失")));
                 }
@@ -129,7 +131,8 @@ fn validate_parameter(p: &Parameter) -> Result<()> {
         .iter()
         .all(|v| v.is_finite())
         || p.min > p.max
-        || p.step <= 0.0
+        || p.step < 0.0
+        || (p.step == 0.0 && p.min != p.max)
         || p.source_initial < p.min
         || p.source_initial > p.max
         || p.variant_default < p.min

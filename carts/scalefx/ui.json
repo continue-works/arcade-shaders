@@ -1,0 +1,78 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Smooths pixel edges while keeping outlines clear.",
+    "zh-CN": "平滑像素边缘并保持轮廓清楚。"
+  },
+  "groups": {
+    "basic": {
+      "description": {
+        "en": "Controls from the original shader.",
+        "zh-CN": "上游原始着色器参数。"
+      },
+      "label": {
+        "en": "Parameters",
+        "zh-CN": "参数"
+      }
+    }
+  },
+  "label": {
+    "en": "ScaleFX",
+    "zh-CN": "锐利平滑放大"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "SFX_CLR": {
+      "control": "number",
+      "description": {
+        "en": "Original control: ScaleFX Threshold",
+        "zh-CN": "调整边缘识别阈值。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "ScaleFX Threshold",
+        "zh-CN": "边缘识别阈值"
+      }
+    },
+    "SFX_SAA": {
+      "control": "number",
+      "description": {
+        "en": "Original control: ScaleFX Filter AA",
+        "zh-CN": "调整平滑边缘。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "ScaleFX Filter AA",
+        "zh-CN": "平滑边缘"
+      }
+    },
+    "SFX_SCN": {
+      "control": "number",
+      "description": {
+        "en": "Original control: ScaleFX Filter Corners",
+        "zh-CN": "调整平滑拐角。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "ScaleFX Filter Corners",
+        "zh-CN": "平滑拐角"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准 效果。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

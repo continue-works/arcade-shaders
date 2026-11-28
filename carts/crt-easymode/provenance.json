@@ -1,0 +1,143 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "EasyMode",
+  "family": "crt-easymode",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "d095ee1329bacbd3c76272ee19200a422b827625092e72d4e8606ba5b90138dd",
+      "size": 721
+    },
+    "LICENSES/GPL-2.0.txt": {
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "size": 17984
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "27966089814b91f1b567b2339a2b3550994a37279e0ac49e5067afa934b7de3e",
+      "size": 416
+    },
+    "LICENSES/crt-easymode.txt": {
+      "sha256": "67bf7e7ddbb8b7a2b5c33e78c9682ff8dbd16e0bdb6d17d599a0903a72a65c66",
+      "size": 18879
+    },
+    "README.md": {
+      "sha256": "cad798858a64efde63d37ecf1caa4f4c713bb57c2f82ef4b143cfbb0b49a04a1",
+      "size": 612
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "aecee939b23e7159974e5905f2abb8d2f043c7ddc780819821c3f82a6f529ca7",
+      "size": 312
+    },
+    "cartfile.toml": {
+      "sha256": "c00b7fac4fe13de007473dc01d3c68f553e65887d6290a40c0f2af98ea1c9641",
+      "size": 1176
+    },
+    "continue.toml": {
+      "sha256": "2aa7626d2c6d66d735b2d1d331ece52de6a5cbaec06614acc9588318c9dc3c81",
+      "size": 493
+    },
+    "crt/crt-easymode.slangp": {
+      "sha256": "3e624916ca4e3bc8660c0b00b3abcb262b03b2699137a03d8171d936054a1fd5",
+      "size": 96
+    },
+    "crt/shaders/crt-easymode.slang": {
+      "sha256": "cacb1595c7988619c29b46cc283e2140f25cf14a9d104fcf6c28f197ee4b29a3",
+      "size": 6362
+    },
+    "parameters/family.json": {
+      "sha256": "b901cd9b0ff808c00a86357bb2bef45165555df6455d7794dc6abe6e80a1cf93",
+      "size": 9542
+    },
+    "parameters/standard.json": {
+      "sha256": "9031013d61e36215aab79368a70ecb02eddea4eb76799ebe3dc6de526b411aa4",
+      "size": 6570
+    },
+    "presentation/comparison.png": {
+      "sha256": "330c65a9a4ef31f7c4276c6029d8ab4ca30b71640b40fd302e4d90fb3302d29d",
+      "size": 180653
+    },
+    "presentation/cover.webp": {
+      "sha256": "5d4edfde3d184384cc406730430ca55bc09941e19f3a4738481d055013d02362",
+      "size": 53440
+    },
+    "presentation/effect.png": {
+      "sha256": "8412cdfcc15cd7bdaaed395710e128903daddcb8e5887ebbbe8439d8c164dc43",
+      "size": 113814
+    },
+    "presentation/icon.png": {
+      "sha256": "1cdc65e53eeb151f708e92cc1bf5ac110b9f0316a40029b2de6bd5c538b2a9f4",
+      "size": 27875
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "5a9465745ae781876868e77384acb0d286bb06109a83145feebc3b8b181de80f",
+      "size": 54606
+    },
+    "presentation/media-origin.json": {
+      "sha256": "cf221fbffd2dde5a4a89514b7146eac4b36cb75e03c8f14dad1008521d051737",
+      "size": 1147
+    },
+    "presentation/original.png": {
+      "sha256": "a09487b96510b47110cfde4df420cefb111152e2a532e8b83c7b6895dac35f88",
+      "size": 25843
+    },
+    "presentation/render.png": {
+      "sha256": "bed124280b8a8f1c412a279366bfedf1bc97a15ba4c37b1029ddc45a15374aa8",
+      "size": 1397353
+    },
+    "release-origin.json": {
+      "sha256": "8d4adbb5bf40a760f3ef374e8b97ef2bcee30ab6dba7e2c4bb252d60a84f2c2b",
+      "size": 1584
+    },
+    "ui.json": {
+      "sha256": "9384449723dcf8f4d39c07831aa4e7ecc9d3cfb4d10e31339bbe0f47fe03d33a",
+      "size": 7479
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "GPL-2.0-only",
+  "license_file": {
+    "path": "LICENSES/crt-easymode-upstream.txt",
+    "sha256": "0bd8745cc47c937784424b28f845b671df937cf50ac01bb39f1bfb6087e86d75",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "固定源码明确 License: GPL；GNU GPL v2 第9节明确未指定版本时可选 FSF 已发布任一版本。可以选择 GPL v2 进行本次源码分发，随包保留原始 License: GPL，不再把版本缺失当作无授权阻断。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/crt-easymode.metadata.json",
+      "sha256": "fcfb780f496b862fc4e73bd5447a6a0876c3528ac718dc83f7c5734fd4c01e9c"
+    },
+    "ui": {
+      "path": "registry/crt-easymode.ui.json",
+      "sha256": "d0d82a8355ae9b700861d428bf1dbba597e01182be0dd19d3df9e320a3b8ef92"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "crt/crt-easymode.slangp",
+      "sha256": "3e624916ca4e3bc8660c0b00b3abcb262b03b2699137a03d8171d936054a1fd5",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "crt/shaders/crt-easymode.slang",
+      "sha256": "cacb1595c7988619c29b46cc283e2140f25cf14a9d104fcf6c28f197ee4b29a3",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

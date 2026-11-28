@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.crt-easymode"
+name = "CRT EasyMode"
+version = "0.1.0"
+author = "EasyMode"
+license = "GPL-2.0-only"
+description = "清爽的扫描线和荫罩效果，适合初次尝试显像管画面的玩家。"
+entrypoint = "crt/crt-easymode.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "crt/crt-easymode.slangp"
+parameters = "parameters/standard.json"

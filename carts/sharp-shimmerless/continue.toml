@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.sharp-shimmerless"
+name = "Sharp Shimmerless"
+version = "0.1.0"
+author = "zadpos"
+license = "LicenseRef-Public-Domain"
+description = "卷动画面时保持像素轮廓稳定。"
+entrypoint = "pixel-art-scaling/sharp-shimmerless.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "pixel-art-scaling/sharp-shimmerless.slangp"
+parameters = "parameters/standard.json"

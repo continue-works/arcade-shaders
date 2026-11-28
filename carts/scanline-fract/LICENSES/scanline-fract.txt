@@ -1,0 +1,12 @@
+scanline-fract — 发行许可与署名
+
+固定上游：https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35
+
+
+--- scanlines/shaders/scanline-fract.slang ---
+
+// Super-basic scanline shader
+// (looks bad at non-integer scales)
+// by hunterk
+// license: public domain
+

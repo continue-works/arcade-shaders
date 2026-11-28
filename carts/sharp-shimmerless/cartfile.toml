@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.sharp-shimmerless"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "zadpos"
+publisher = "Continue"
+description = "卷动画面时保持像素轮廓稳定。"
+tags = ["shader", "pixel-scaling", "slang"]
+
+[name]
+"zh-CN" = "稳定像素"
+"en" = "Sharp Shimmerless"
+
+[summary]
+"zh-CN" = "卷动画面时保持像素轮廓稳定。"
+"en" = "Keeps pixel edges stable during scrolling."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#86A8CB"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "pixel-art-scaling/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]

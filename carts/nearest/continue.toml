@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.nearest"
+name = "Nearest"
+version = "0.1.0"
+author = "libretro contributors"
+license = "MIT"
+description = "不添加滤镜，以最近邻采样保留原始像素。"
+entrypoint = "nearest.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "nearest.slangp"
+parameters = "parameters/standard.json"

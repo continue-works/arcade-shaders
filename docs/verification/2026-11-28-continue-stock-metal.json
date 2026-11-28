@@ -1,0 +1,47 @@
+{
+  "renderer": "Continue Dash Metal ShaderPreviewRenderer",
+  "source_sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
+  "upstream_source_sha256": "fa7d346e3706a351aa77dc8e77bd049b8bfde635baf4376fedcf81f38d9a4008",
+  "records": [
+    {
+      "input": "pixel-art",
+      "sampler": "nearest",
+      "width": 1280,
+      "height": 960,
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "original_png_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "continue_png_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "input": "pixel-art",
+      "sampler": "linear",
+      "width": 1280,
+      "height": 960,
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "original_png_sha256": "b0b60e14626fba6c189fae8ecbef336ad56e677bd599ebe42362c1c84b406ae1",
+      "continue_png_sha256": "b0b60e14626fba6c189fae8ecbef336ad56e677bd599ebe42362c1c84b406ae1"
+    },
+    {
+      "input": "alpha-pattern",
+      "sampler": "nearest",
+      "width": 1280,
+      "height": 960,
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "original_png_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a",
+      "continue_png_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a"
+    },
+    {
+      "input": "alpha-pattern",
+      "sampler": "linear",
+      "width": 1280,
+      "height": 960,
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "original_png_sha256": "7af4a88f804ecb8bf4fb3fda3db02d934694c4f146f07a3cd6543ed2080b9296",
+      "continue_png_sha256": "7af4a88f804ecb8bf4fb3fda3db02d934694c4f146f07a3cd6543ed2080b9296"
+    }
+  ]
+}

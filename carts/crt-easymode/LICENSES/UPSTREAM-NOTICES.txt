@@ -1,0 +1,6 @@
+EasyMode
+
+固定源码明确 License: GPL；GNU GPL v2 第9节明确未指定版本时可选 FSF 已发布任一版本。可以选择 GPL v2 进行本次源码分发，随包保留原始 License: GPL，不再把版本缺失当作无授权阻断。
+
+来源：https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35
+原始版权、许可与免责声明仍原样保留在对应源码中。

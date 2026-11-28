@@ -1,0 +1,139 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "hunterk",
+  "family": "scanline-fract",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "45bbcbf2dba7b89287dde900958d33f491adde4de93305d6af7a59d899632f6d",
+      "size": 564
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "3012075ceb10a317e1f38762da7568cee11852ab21dc10009eb69132a31311c6",
+      "size": 259
+    },
+    "LICENSES/scanline-fract.txt": {
+      "sha256": "94a0d1267c09e59991f3b6da257e8aed747cfde128a6b270741e468983290c86",
+      "size": 304
+    },
+    "README.md": {
+      "sha256": "3cf386132f1855c2b734403e3704a473c5fdf5aa7fe56316c4c8569050432b08",
+      "size": 600
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "cad8d23e2a60c4ce548a758426d69e0d799397955ee31bda912cc3313ad1920e",
+      "size": 309
+    },
+    "cartfile.toml": {
+      "sha256": "5d0f2debe00717237eb5aa7be117f5ab7a1c3df087afcc108f61aa0a0e6f0c69",
+      "size": 1171
+    },
+    "continue.toml": {
+      "sha256": "8ad4c7c8221b037562d70873ab8aaba817745dcf408bce458cd6619b660bf351",
+      "size": 515
+    },
+    "parameters/family.json": {
+      "sha256": "9639f707b0b839acab2c79bffc7f30a4e0478bc2f3484e90c17c40b3288215bf",
+      "size": 1893
+    },
+    "parameters/standard.json": {
+      "sha256": "9a02527a9d91f3c0a9173e7a846fce940cc407e4fafa9725e996244a28a63347",
+      "size": 1378
+    },
+    "presentation/comparison.png": {
+      "sha256": "bebab9c6b73a04e57d23c24608a40a9940439efc299d5952454af9162decddf2",
+      "size": 110388
+    },
+    "presentation/cover.webp": {
+      "sha256": "6f0c24c19ff8f5dd02c307b7b26e144b3b167635d8229a9963dbf0ba88a45f76",
+      "size": 51252
+    },
+    "presentation/effect.png": {
+      "sha256": "6392438d64bbadcf5400e488659c5a85e2ba0d40b6e510d30c1a46690cd8325e",
+      "size": 69937
+    },
+    "presentation/icon.png": {
+      "sha256": "c3b3bd51d88f732676cec3918b40ed6e44e10c5829be6073086015ff19c3fcf3",
+      "size": 27769
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "1419c3c2ab600e71c6dcc915719f322db13e2564a080e87fd32bc96144393330",
+      "size": 53038
+    },
+    "presentation/media-origin.json": {
+      "sha256": "bf92e039792364a9ab56b6402925ee007e23f73f20474e66b024557e3ca6d5cb",
+      "size": 1157
+    },
+    "presentation/original.png": {
+      "sha256": "3dde514f2de638b8171eec4b49a29aec6b892b1f3648a74a698f9cd223a1cbe4",
+      "size": 25295
+    },
+    "presentation/render.png": {
+      "sha256": "87001835b724ba6aba2b61c060129e2cfbaa4dfed1ff5ff8cd72ea3cbc4bab6b",
+      "size": 72546
+    },
+    "release-origin.json": {
+      "sha256": "97defa960075435bdb26a3b127fc8c2d858f65ee0006ddb53a633e1545b6128c",
+      "size": 1594
+    },
+    "scanlines/scanline-fract.slangp": {
+      "sha256": "66cb16b741b669f7fd5123a9303c441d1a9977ec32eec6e9adc519f496bbd878",
+      "size": 75
+    },
+    "scanlines/shaders/scanline-fract.slang": {
+      "sha256": "86bf8f26d35b109f41dacbb1a942e97ab7b3abce62badc57bf0afc083f8fd3e3",
+      "size": 1682
+    },
+    "ui.json": {
+      "sha256": "ffa2db949776ddd5ce09ac0b365e238d5d7b26c8bae9fd2d6992b6628a3a9d89",
+      "size": 2212
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "LicenseRef-Public-Domain",
+  "license_file": {
+    "path": "LICENSES/scanline-fract-upstream.txt",
+    "sha256": "db910a08285fc4668093bd5795f723ebc4f925966307bdfbe843ebd39b49c3d7",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "实际主体源码授权清楚，保留许可、署名并以源码形式分发。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/scanline-fract.metadata.json",
+      "sha256": "4ab5b480ebd87f8c8c34544d37592fa68e517ae3455328a3f6301a15e9224b4a"
+    },
+    "ui": {
+      "path": "registry/scanline-fract.ui.json",
+      "sha256": "ac3e2ef7f66c860cc6ab84a32ee997257624f106986e9912b788ccf9f526dff6"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "scanlines/scanline-fract.slangp",
+      "sha256": "66cb16b741b669f7fd5123a9303c441d1a9977ec32eec6e9adc519f496bbd878",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "scanlines/shaders/scanline-fract.slang",
+      "sha256": "86bf8f26d35b109f41dacbb1a942e97ab7b3abce62badc57bf0afc083f8fd3e3",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

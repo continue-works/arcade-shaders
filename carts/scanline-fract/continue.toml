@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.scanline-fract"
+name = "Scanline Fract"
+version = "0.1.0"
+author = "hunterk"
+license = "LicenseRef-Public-Domain"
+description = "为画面添加简单扫描线，适合整数倍放大的像素画面。"
+entrypoint = "scanlines/scanline-fract.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "scanlines/scanline-fract.slangp"
+parameters = "parameters/standard.json"

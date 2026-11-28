@@ -1,0 +1,5 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {},
+  "schema": "continue.shader-family-parameters.v1"
+}

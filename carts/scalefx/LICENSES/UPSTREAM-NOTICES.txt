@@ -1,0 +1,6 @@
+Sp00kyFox; source notices preserved verbatim.
+
+ScaleFX算法源码保留原MIT全文；通用直通pass替换为Continue自有MIT实现。
+
+来源：https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35
+原始版权、许可与免责声明仍原样保留在对应源码中。

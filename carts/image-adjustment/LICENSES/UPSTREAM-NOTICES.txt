@@ -1,0 +1,6 @@
+upstream contributors; source notices preserved verbatim.
+
+上一轮误判已纠正：misc/shaders/image-adjustment.slang:64-65 明确 hunterk / Public domain；include/colorspace-tools.h:5 明确 GPL v2+。所有实际shader/include闭包均有证据，原样源码分发可按GPLv2+并保留PD声明。
+
+来源：https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35
+原始版权、许可与免责声明仍原样保留在对应源码中。

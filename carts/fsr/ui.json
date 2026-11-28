@@ -1,0 +1,90 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Upscales low-resolution frames and adjusts sharpness.",
+    "zh-CN": "放大低分辨率画面并调整锐度。"
+  },
+  "groups": {
+    "basic": {
+      "description": {
+        "en": "Controls from the original shader.",
+        "zh-CN": "上游原始着色器参数。"
+      },
+      "label": {
+        "en": "Parameters",
+        "zh-CN": "参数"
+      }
+    }
+  },
+  "label": {
+    "en": "FSR",
+    "zh-CN": "三维画面放大"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "FSR_FILMGRAIN": {
+      "control": "number",
+      "description": {
+        "en": "Original control: FSR LFGA Film Grain Intensity",
+        "zh-CN": "调整胶片颗粒强度。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "FSR LFGA Film Grain Intensity",
+        "zh-CN": "胶片颗粒强度"
+      }
+    },
+    "FSR_GRAINCOLOR": {
+      "control": "number",
+      "description": {
+        "en": "Original control: FSR LFGA Film Grain Color: Gray | RGB",
+        "zh-CN": "调整颗粒色彩：灰度／RGB。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "FSR LFGA Film Grain Color: Gray | RGB",
+        "zh-CN": "颗粒色彩：灰度／RGB"
+      }
+    },
+    "FSR_GRAINPDF": {
+      "control": "number",
+      "description": {
+        "en": "Original control: FSR LFGA Grain PDF Curve (0.5 = Triangular, Lower = Gaussian)",
+        "zh-CN": "调整颗粒分布曲线。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "FSR LFGA Grain PDF Curve (0.5 = Triangular, Lower = Gaussian)",
+        "zh-CN": "颗粒分布曲线"
+      }
+    },
+    "FSR_SHARPENING": {
+      "control": "number",
+      "description": {
+        "en": "Original control: FSR RCAS Sharpening Amount (Lower = Sharper)",
+        "zh-CN": "调整锐化强度（数值越低越锐利）。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "FSR RCAS Sharpening Amount (Lower = Sharper)",
+        "zh-CN": "锐化强度（数值越低越锐利）"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准 效果。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

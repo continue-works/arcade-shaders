@@ -1,0 +1,19 @@
+{
+  "renderer": "Continue Dash Metal static preview",
+  "family": "fsr",
+  "variant": "standard",
+  "preset": "edge-smoothing/fsr/fsr.slangp",
+  "input_sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+  "render_sha256": "6d1a57b1d87cb5cab548e289b07b663c119da9f3b5730eb87c55f64f49043e85",
+  "composition": "Original and real GPU readback are resized and framed; shader pixels are not simulated or painted.",
+  "files": {
+    "cover.webp": "6f68063d4ff1f33d21cf3d0d6fe86c54d46aba0acb2a957aaee666b485bf95f6",
+    "icon.png": "bde9a1b5550a135eaa0f2610f1e32302949f3ef7c79852df23e9b65b9e9482ae",
+    "label.webp": "c3a34a142737b953dc079beaec8cd832b7df3f5a10a9254aca766a3df7bb5762",
+    "original.png": "bed84fc2f694ad7efc9a9884957fb422b47deba016479561cfa2870b8e12e4c6",
+    "effect.png": "58b5b87609553c9c3d604d72ad4f1e1bd20099cf20168f0e2633a33d842b35fc",
+    "comparison.png": "db8dca70c592bc65c3be63140c8de9c27e1094bc34edc2760806a1befedcd030",
+    "input.png": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+    "render.png": "6d1a57b1d87cb5cab548e289b07b663c119da9f3b5730eb87c55f64f49043e85"
+  }
+}

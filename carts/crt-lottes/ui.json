@@ -1,0 +1,208 @@
+{
+  "default_locale": "en",
+  "description": {
+    "en": "Arcade-style scanlines, masks and bloom.",
+    "zh-CN": "通过清晰的网点、扫描线和光晕模拟街机显示器。"
+  },
+  "groups": {
+    "advanced": {
+      "description": {
+        "en": "CRT structure, filtering and advanced adjustments.",
+        "zh-CN": "显像管结构、滤波及高级调整。"
+      },
+      "label": {
+        "en": "Advanced",
+        "zh-CN": "高级"
+      }
+    },
+    "basic": {
+      "description": {
+        "en": "Common image adjustments.",
+        "zh-CN": "常用画面调整。"
+      },
+      "label": {
+        "en": "Basic",
+        "zh-CN": "基础"
+      }
+    }
+  },
+  "label": {
+    "en": "CRT Lottes",
+    "zh-CN": "街机显示器"
+  },
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "parameters": {
+    "bloomAmount": {
+      "control": "number",
+      "description": {
+        "en": "bloom ammount. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整光晕强度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "bloom ammount",
+        "zh-CN": "光晕强度"
+      }
+    },
+    "brightBoost": {
+      "control": "number",
+      "description": {
+        "en": "brightness boost. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整亮度提升；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "brightness boost",
+        "zh-CN": "亮度提升"
+      }
+    },
+    "hardBloomPix": {
+      "control": "number",
+      "description": {
+        "en": "bloom-x soft. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平光晕柔和度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "bloom-x soft",
+        "zh-CN": "水平光晕柔和度"
+      }
+    },
+    "hardBloomScan": {
+      "control": "number",
+      "description": {
+        "en": "bloom-y soft. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直光晕柔和度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "bloom-y soft",
+        "zh-CN": "垂直光晕柔和度"
+      }
+    },
+    "hardPix": {
+      "control": "number",
+      "description": {
+        "en": "hardPix. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整像素硬度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "hardPix",
+        "zh-CN": "像素硬度"
+      }
+    },
+    "hardScan": {
+      "control": "number",
+      "description": {
+        "en": "hardScan. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整扫描线硬度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "hardScan",
+        "zh-CN": "扫描线硬度"
+      }
+    },
+    "maskDark": {
+      "control": "number",
+      "description": {
+        "en": "maskDark. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩暗部亮度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "maskDark",
+        "zh-CN": "荫罩暗部亮度"
+      }
+    },
+    "maskLight": {
+      "control": "number",
+      "description": {
+        "en": "maskLight. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩亮部亮度；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "maskLight",
+        "zh-CN": "荫罩亮部亮度"
+      }
+    },
+    "scaleInLinearGamma": {
+      "control": "number",
+      "description": {
+        "en": "scaleInLinearGamma. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整在线性伽马空间缩放；范围和默认值沿用上游预设。"
+      },
+      "group": "basic",
+      "label": {
+        "en": "scaleInLinearGamma",
+        "zh-CN": "在线性伽马空间缩放"
+      }
+    },
+    "shadowMask": {
+      "control": "number",
+      "description": {
+        "en": "shadowMask. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整荫罩模式；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "shadowMask",
+        "zh-CN": "荫罩模式"
+      }
+    },
+    "shape": {
+      "control": "number",
+      "description": {
+        "en": "filter kernel shape. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整滤波核形状；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "filter kernel shape",
+        "zh-CN": "滤波核形状"
+      }
+    },
+    "warpX": {
+      "control": "number",
+      "description": {
+        "en": "warpX. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整水平曲率；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "warpX",
+        "zh-CN": "水平曲率"
+      }
+    },
+    "warpY": {
+      "control": "number",
+      "description": {
+        "en": "warpY. Range and defaults follow the upstream preset.",
+        "zh-CN": "调整垂直曲率；范围和默认值沿用上游预设。"
+      },
+      "group": "advanced",
+      "label": {
+        "en": "warpY",
+        "zh-CN": "垂直曲率"
+      }
+    }
+  },
+  "schema": "continue.shader-ui.v1",
+  "variants": {
+    "standard": {
+      "description": {
+        "en": "Standard preset.",
+        "zh-CN": "标准预设。"
+      },
+      "label": {
+        "en": "Standard",
+        "zh-CN": "标准"
+      }
+    }
+  }
+}

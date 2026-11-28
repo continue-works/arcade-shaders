@@ -1,0 +1,6 @@
+NVIDIA; SMAA contributors; Hans-Kristian Arntzen; source notices preserved verbatim.
+
+本包只提供SMAA。SMAA算法、头文件与预计算纹理采用原项目MIT，Slang pass采用Unlicense；通用直通pass为Continue自有MIT。FXAA未包含。
+
+来源：https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35
+原始版权、许可与免责声明仍原样保留在对应源码中。

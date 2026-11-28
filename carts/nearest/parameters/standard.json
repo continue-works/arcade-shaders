@@ -1,0 +1,7 @@
+{
+  "schema": "continue.shader-parameters.v1",
+  "variant": "standard",
+  "entrypoint": "nearest.slangp",
+  "parser": "librashader-presets=0.12.1;librashader-preprocess=0.12.1",
+  "parameters": []
+}

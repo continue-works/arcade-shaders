@@ -1,0 +1,24 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.xbr"
+name = "xBR"
+version = "0.1.0"
+author = "Hyllian; guest(r)"
+license = "GPL-2.0-or-later AND MIT"
+description = "平滑像素边缘，适合卡通风格游戏。"
+entrypoint = "edge-smoothing/xbr/xbr-lv2.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.lv2]
+entrypoint = "edge-smoothing/xbr/xbr-lv2.slangp"
+parameters = "parameters/lv2.json"
+
+[shader.variants.super]
+entrypoint = "edge-smoothing/xbr/super-xbr.slangp"
+parameters = "parameters/super.json"

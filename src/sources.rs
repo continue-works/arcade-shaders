@@ -1,4 +1,4 @@
-use crate::{Error, Registry, Result, invalid};
+use crate::{Registry, Result, invalid};
 use sha2::{Digest, Sha256};
 use std::{
     collections::{BTreeMap, BTreeSet},
@@ -148,12 +148,14 @@ pub(crate) fn load(root: &Path, registry: &Registry) -> Result<BTreeMap<String, 
             return Err(invalid("重复来源路径"));
         }
     }
-    // 在上游解析器接触磁盘前，只接受当前支持的直接 preset 词法。
-    // 上游会推断隐式纹理并吞掉块注释；不可让这些宽容行为绕过登记闭包。
+    // 在上游解析器接触磁盘前，核对全部显式文件引用与登记闭包。
+    // 上游会推断隐式纹理，不可让该宽容行为绕过来源登记。
     for (path, bytes) in &payload {
-        let text = std::str::from_utf8(bytes).map_err(|e| invalid(e.to_string()))?;
-        for reference in references(path, text)? {
-            check_reference(path, reference, &payload)?;
+        let Some(text) = source_text(path, bytes)? else {
+            continue;
+        };
+        for reference in references(path, &text)? {
+            check_reference(path, &reference, &payload)?;
         }
     }
     for variant in &registry.variants {
@@ -188,18 +190,50 @@ pub(crate) fn check_reference(
     value: &str,
     files: &BTreeMap<String, Vec<u8>>,
 ) -> Result<()> {
-    relative(value)?;
-    let target = Path::new(from)
-        .parent()
-        .unwrap_or(Path::new(""))
-        .join(value);
-    let name = target
-        .to_str()
-        .ok_or_else(|| Error::Invalid("引用路径不是 UTF-8".into()))?;
-    if !files.contains_key(name) {
+    let name = resolve_reference(from, value)?;
+    if !files.contains_key(&name) {
         return Err(invalid(format!("未登记依赖: {from} -> {value}")));
     }
     Ok(())
+}
+
+fn resolve_reference(from: &str, value: &str) -> Result<String> {
+    if value.is_empty() || value.starts_with('/') || value.contains('\\') || value.contains(':') {
+        return Err(invalid(format!("拒绝包外引用: {value}")));
+    }
+    let mut parts: Vec<&str> = from.split('/').collect();
+    parts.pop();
+    for part in value.split('/') {
+        match part {
+            ".." => {
+                if parts.pop().is_none() {
+                    return Err(invalid("引用越出包根目录"));
+                }
+            }
+            "." => {}
+            "" => return Err(invalid("引用路径包含空组件")),
+            part if part.chars().any(char::is_control) => {
+                return Err(invalid("引用路径包含控制字符"));
+            }
+            part => parts.push(part),
+        }
+    }
+    Ok(parts.join("/"))
+}
+
+fn source_text<'a>(path: &str, bytes: &'a [u8]) -> Result<Option<std::borrow::Cow<'a, str>>> {
+    if ["png", "jpg", "jpeg", "tga", "bmp", "webp"].contains(
+        &path
+            .rsplit('.')
+            .next()
+            .unwrap_or("")
+            .to_ascii_lowercase()
+            .as_str(),
+    ) {
+        return Ok(None);
+    }
+    // SMAA.hlsl 的上游注释含 CP1252 字节；这里只扫描 ASCII 指令，载荷保持原字节。
+    Ok(Some(String::from_utf8_lossy(bytes)))
 }
 
 fn indexed(key: &str, prefix: &str) -> bool {
@@ -208,12 +242,31 @@ fn indexed(key: &str, prefix: &str) -> bool {
 }
 
 /// 当前 preset profile 刻意保守，新增语法必须有闭包测试后再开放。
-fn references<'a>(path: &str, text: &'a str) -> Result<Vec<&'a str>> {
+fn references(path: &str, text: &str) -> Result<Vec<String>> {
     let mut result = Vec::new();
     let preset = path.ends_with(".slangp");
-    if preset && (text.contains("/*") || text.contains("*/")) {
-        return Err(invalid("当前 preset profile 不允许块注释"));
+    let mut cleaned = String::new();
+    let mut rest = text;
+    while let Some(start) = if preset { rest.find("/*") } else { None } {
+        cleaned.push_str(&rest[..start]);
+        let end = rest[start + 2..]
+            .find("*/")
+            .ok_or_else(|| invalid("未闭合块注释"))?
+            + start
+            + 4;
+        rest = &rest[end..];
     }
+    cleaned.push_str(rest);
+    let text = cleaned.as_str();
+    let texture_ids: BTreeSet<_> = text
+        .lines()
+        .filter_map(|line| {
+            let (key, value) = line.trim().split_once('=')?;
+            (key.trim() == "textures").then(|| value.trim().trim_matches('"'))
+        })
+        .flat_map(|value| value.split(';'))
+        .filter(|id| !id.is_empty())
+        .collect();
     for line in text.lines() {
         let line = line.trim();
         if line.starts_with("#pragma include_optional") {
@@ -225,10 +278,11 @@ fn references<'a>(path: &str, text: &'a str) -> Result<Vec<&'a str>> {
                     .next()
                     .unwrap_or("")
                     .trim()
-                    .trim_matches('"'),
+                    .trim_matches('"')
+                    .to_owned(),
             );
-        } else if line.starts_with("#reference") {
-            return Err(invalid("当前 preset profile 不允许 #reference"));
+        } else if let Some(rest) = line.strip_prefix("#reference ") {
+            result.push(rest.trim().trim_matches('"').to_owned());
         } else if preset {
             if line.is_empty() || line.starts_with('#') {
                 continue;
@@ -237,7 +291,15 @@ fn references<'a>(path: &str, text: &'a str) -> Result<Vec<&'a str>> {
                 .split_once('=')
                 .ok_or_else(|| invalid("preset 行缺少等号"))?;
             let key = key.trim();
-            let value = value.trim().trim_matches('"');
+            let value = value
+                .split(" #")
+                .next()
+                .unwrap_or("")
+                .split("//")
+                .next()
+                .unwrap_or("")
+                .trim()
+                .trim_matches('"');
             // 拒绝同行多条语句、引号逃逸以及上游注释处理差异。
             if key.is_empty()
                 || !key.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_')
@@ -246,8 +308,38 @@ fn references<'a>(path: &str, text: &'a str) -> Result<Vec<&'a str>> {
             {
                 return Err(invalid("preset key/value 词法超出受支持 profile"));
             }
-            if indexed(key, "shader") {
-                result.push(value);
+            if texture_ids.contains(key) {
+                result.push(value.to_owned());
+            } else if key == "textures" {
+                if texture_ids
+                    .iter()
+                    .any(|id| !id.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_'))
+                {
+                    return Err(invalid("preset 纹理名称无效"));
+                }
+            } else if texture_ids.iter().any(|id| {
+                key.strip_prefix(id)
+                    .is_some_and(|suffix| ["_linear", "_mipmap"].contains(&suffix))
+            }) {
+                if !["true", "false"].contains(&value) {
+                    return Err(invalid("纹理布尔值无效"));
+                }
+            } else if texture_ids
+                .iter()
+                .any(|id| key == format!("{id}_wrap_mode"))
+            {
+                if ![
+                    "clamp_to_border",
+                    "clamp_to_edge",
+                    "repeat",
+                    "mirrored_repeat",
+                ]
+                .contains(&value)
+                {
+                    return Err(invalid("纹理 wrap mode 无效"));
+                }
+            } else if indexed(key, "shader") {
+                result.push(value.to_owned());
             } else if key == "parameters" {
                 if value.split(';').any(|id| {
                     id.is_empty() || !id.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_')
@@ -285,10 +377,9 @@ fn references<'a>(path: &str, text: &'a str) -> Result<Vec<&'a str>> {
                     return Err(invalid("preset wrap mode 无效"));
                 }
             } else if indexed(key, "alias") {
-                if value.is_empty()
-                    || !value
-                        .bytes()
-                        .all(|b| b.is_ascii_alphanumeric() || b == b'_')
+                if !value
+                    .bytes()
+                    .all(|b| b.is_ascii_alphanumeric() || b == b'_')
                 {
                     return Err(invalid("preset alias 无效"));
                 }
@@ -319,17 +410,11 @@ fn payload_closure(payload: &BTreeMap<String, Vec<u8>>, entry: &str) -> Result<B
         let bytes = payload
             .get(entry)
             .ok_or_else(|| invalid(format!("未登记依赖: {entry}")))?;
-        for value in references(
-            entry,
-            std::str::from_utf8(bytes).map_err(|e| invalid(e.to_string()))?,
-        )? {
-            relative(value)?;
-            let path = Path::new(entry)
-                .parent()
-                .unwrap_or(Path::new(""))
-                .join(value);
-            let path = path.to_str().ok_or_else(|| invalid("引用不是 UTF-8"))?;
-            visit(payload, path, active, done)?;
+        if let Some(text) = source_text(entry, bytes)? {
+            for value in references(entry, &text)? {
+                let path = resolve_reference(entry, &value)?;
+                visit(payload, &path, active, done)?;
+            }
         }
         active.remove(entry);
         done.insert(entry.into());
@@ -347,27 +432,66 @@ pub(crate) fn dependency_closure(root: &Path, entry: &str) -> Result<BTreeSet<St
             return Ok(());
         }
         let bytes = checked_read(root, entry)?;
-        let text = std::str::from_utf8(&bytes).map_err(|e| invalid(e.to_string()))?;
-        let refs = references(entry, text)?
+        let refs = references(entry, source_text(entry, &bytes)?.as_deref().unwrap_or(""))?
             .into_iter()
-            .map(str::to_owned)
             .collect::<Vec<_>>();
         payload.insert(entry.into(), bytes);
         for value in refs {
-            relative(&value)?;
-            let path = Path::new(entry)
-                .parent()
-                .unwrap_or(Path::new(""))
-                .join(value);
-            read(
-                root,
-                path.to_str().ok_or_else(|| invalid("引用不是 UTF-8"))?,
-                payload,
-            )?;
+            let path = resolve_reference(entry, &value)?;
+            read(root, &path, payload)?;
         }
         Ok(())
     }
     let mut payload = BTreeMap::new();
     read(root, entry, &mut payload)?;
     payload_closure(&payload, entry)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn closes_referenced_presets_cross_directory_includes_and_binary_textures() {
+        let payload = BTreeMap::from([
+            ("presets/warm.slangp".into(), b"#reference \"../crt/base.slangp\"\nGAMMA = 2.2\n".to_vec()),
+            ("crt/base.slangp".into(), b"shaders = 1\nshader0 = shaders/main.slang\ntextures = LUT\nLUT = ../lut/palette.png\nLUT_linear = true\n".to_vec()),
+            ("crt/shaders/main.slang".into(), b"#include \"../../include/shared.inc\"\n".to_vec()),
+            ("include/shared.inc".into(), b"// shared\n".to_vec()),
+            ("lut/palette.png".into(), vec![137, 80, 78, 71, 255]),
+        ]);
+        let closure = payload_closure(&payload, "presets/warm.slangp").unwrap();
+        assert_eq!(closure, payload.keys().cloned().collect());
+    }
+
+    #[test]
+    fn package_root_escape_is_rejected_after_resolving_parent_components() {
+        let payload = BTreeMap::from([("shader.slang".into(), Vec::new())]);
+        assert!(check_reference("crt/base.slangp", "../../shader.slang", &payload).is_err());
+    }
+}
+
+#[cfg(test)]
+mod upstream_syntax_tests {
+    use super::*;
+
+    #[test]
+    fn preset_comments_and_empty_alias_preserve_references() {
+        assert_eq!(references("test.slangp", "/* author */\n#reference \"base.slangp\"\nalias0 = \"\"\nscale0 = 1.0 # scale note\n").unwrap(), ["base.slangp"]);
+        assert!(
+            references("test.slang", "// geom_radius;//*dot(x,x)\n")
+                .unwrap()
+                .is_empty()
+        );
+    }
+
+    #[test]
+    fn non_utf8_shader_comment_does_not_change_dependency_bytes() {
+        let mut bytes = b"// upstream comment ".to_vec();
+        bytes.push(0x97);
+        bytes.extend_from_slice(b"\n#include \"shared.inc\"\n");
+        let text = source_text("SMAA.hlsl", &bytes).unwrap().unwrap();
+        assert_eq!(references("SMAA.hlsl", &text).unwrap(), ["shared.inc"]);
+        assert!(bytes.contains(&0x97));
+    }
 }

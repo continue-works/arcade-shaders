@@ -1,0 +1,20 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.image-adjustment"
+name = "Image Adjustment"
+version = "0.1.0"
+author = "upstream contributors"
+license = "GPL-2.0-or-later AND LicenseRef-Public-Domain"
+description = "调整画面的亮度、对比度、饱和度与色彩。"
+entrypoint = "misc/image-adjustment.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "misc/image-adjustment.slangp"
+parameters = "parameters/standard.json"

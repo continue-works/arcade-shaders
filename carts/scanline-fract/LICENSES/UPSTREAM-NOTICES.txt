@@ -1,0 +1,6 @@
+hunterk
+
+实际主体源码授权清楚，保留许可、署名并以源码形式分发。
+
+来源：https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35
+原始版权、许可与免责声明仍原样保留在对应源码中。

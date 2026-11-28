@@ -1,0 +1,63 @@
+{
+  "difference_policy": "Variant differences are explicitly preserved; conflicting definitions within one preset are rejected.",
+  "parameters": {
+    "SFX_CLR": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SFX_CLR",
+          "max": 1.0,
+          "min": 0.009999999776482582,
+          "pass": 2,
+          "preset": "edge-smoothing/scalefx/scalefx.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/scalefx/shaders/scalefx-pass1.slang",
+          "source_initial": 0.5,
+          "source_line": 52,
+          "step": 0.009999999776482582,
+          "upstream_description": "ScaleFX Threshold",
+          "variant_default": 0.5
+        }
+      }
+    },
+    "SFX_SAA": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SFX_SAA",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 2,
+          "preset": "edge-smoothing/scalefx/scalefx.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/scalefx/shaders/scalefx-pass1.slang",
+          "source_initial": 1.0,
+          "source_line": 53,
+          "step": 1.0,
+          "upstream_description": "ScaleFX Filter AA",
+          "variant_default": 1.0
+        }
+      }
+    },
+    "SFX_SCN": {
+      "differing_fields": [],
+      "variants": {
+        "standard": {
+          "id": "SFX_SCN",
+          "max": 1.0,
+          "min": 0.0,
+          "pass": 4,
+          "preset": "edge-smoothing/scalefx/scalefx.slangp",
+          "preset_override": null,
+          "source": "edge-smoothing/scalefx/shaders/scalefx-pass3.slang",
+          "source_initial": 1.0,
+          "source_line": 52,
+          "step": 1.0,
+          "upstream_description": "ScaleFX Filter Corners",
+          "variant_default": 1.0
+        }
+      }
+    }
+  },
+  "schema": "continue.shader-family-parameters.v1"
+}

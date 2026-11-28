@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "xbr-lv2",
+    "input": "pixel-art",
+    "differing_pixels": 0,
+    "max_channel_delta": 0,
+    "upstream_png_sha256": "b3f1f5bde38de3403fd7305982577cd598f069917b7a15033051dec60cb1690c",
+    "continue_png_sha256": "b3f1f5bde38de3403fd7305982577cd598f069917b7a15033051dec60cb1690c"
+  },
+  {
+    "variant": "xbr-lv2",
+    "input": "alpha-pattern",
+    "differing_pixels": 0,
+    "max_channel_delta": 0,
+    "upstream_png_sha256": "70dc9b2f6599ad5c5ade27e183bd22e78f3a3bb0cea154642dc53b3eb4388927",
+    "continue_png_sha256": "70dc9b2f6599ad5c5ade27e183bd22e78f3a3bb0cea154642dc53b3eb4388927"
+  },
+  {
+    "variant": "super-xbr",
+    "input": "pixel-art",
+    "differing_pixels": 0,
+    "max_channel_delta": 0,
+    "upstream_png_sha256": "59ea99f63930c2e4d067b7503169d18f1780f6efc79fbd53fffc19fe19403ffb",
+    "continue_png_sha256": "59ea99f63930c2e4d067b7503169d18f1780f6efc79fbd53fffc19fe19403ffb"
+  },
+  {
+    "variant": "super-xbr",
+    "input": "alpha-pattern",
+    "differing_pixels": 0,
+    "max_channel_delta": 0,
+    "upstream_png_sha256": "e3fc4d9bf8487f45c87c4faa31aa24f80c64cec16c953179b88a1ab0716c4203",
+    "continue_png_sha256": "e3fc4d9bf8487f45c87c4faa31aa24f80c64cec16c953179b88a1ab0716c4203"
+  }
+]

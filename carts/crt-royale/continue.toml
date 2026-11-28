@@ -1,0 +1,24 @@
+schema = "continue.resource.v1"
+type = "shader"
+id = "org.continue.shader.crt-royale"
+name = "CRT Royale"
+version = "0.1.0"
+author = "TroggleMonkey; cgwg; Themaister; DOLLS"
+license = "GPL-2.0-or-later AND MIT"
+description = "通过多阶段荧光点和光晕处理模拟专业显像管监视器，包含快速入口。"
+entrypoint = "crt/crt-royale.slangp"
+
+[[targets]]
+runtime = "continue"
+
+[shader]
+format = "slang"
+ui = "ui.json"
+
+[shader.variants.standard]
+entrypoint = "crt/crt-royale.slangp"
+parameters = "parameters/standard.json"
+
+[shader.variants.fast]
+entrypoint = "crt/crt-royale-fast.slangp"
+parameters = "parameters/fast.json"

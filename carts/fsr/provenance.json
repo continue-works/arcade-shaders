@@ -1,0 +1,170 @@
+{
+  "commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
+  "contributions": [],
+  "copyright": "AMD; Hans-Kristian Arntzen; source notices preserved verbatim.",
+  "family": "fsr",
+  "files": {
+    "CREDITS.md": {
+      "sha256": "2fb25fdfe08acc042b6a99d7c1bc81f0fab65f4a6a297c9ab3a7ea86f64374a8",
+      "size": 619
+    },
+    "LICENSES/UPSTREAM-NOTICES.txt": {
+      "sha256": "7956561ac8de65cf95fcab69fc12bb07e6bfbf5d733f47dfa204b7068c5c305f",
+      "size": 314
+    },
+    "LICENSES/Unlicense.txt": {
+      "sha256": "0bdebfeda07d45dada625ae1317c6f833186e798b171d0db640bcf32e92a8240",
+      "size": 1211
+    },
+    "LICENSES/fsr.txt": {
+      "sha256": "22c40e75efb0027872141698a40e7f7793e5a1c9c9c489b34fbed1da57267634",
+      "size": 17096
+    },
+    "README.md": {
+      "sha256": "34268c935e5cebaf3bde074b54c4e357481ca3a0e12296b19bdbee1d65a1a01d",
+      "size": 808
+    },
+    "RELEASE_NOTES.md": {
+      "sha256": "620dab23c9d0dbbe9692b3cc49a657c51e5ad25c2b72cd7085766d66e79ced54",
+      "size": 315
+    },
+    "cartfile.toml": {
+      "sha256": "19daa5e87e03a8a4d6ac35b5a5739084d1851c895a90cfce0525f7df2a1d67b6",
+      "size": 1124
+    },
+    "continue.toml": {
+      "sha256": "21b62894e5822235c7d9af22203f7fb7538491fabd478cc396ca86b6f86103fe",
+      "size": 471
+    },
+    "edge-smoothing/fsr/fsr.slangp": {
+      "sha256": "16c1cb6e374b84d02dda763bbd77962c5eb81c807bbd63fe7ed1884645249c48",
+      "size": 404
+    },
+    "edge-smoothing/fsr/shaders/ffx_a.h": {
+      "sha256": "f60e2722fcd13989523b9164d776ab382b3692791767f3bf8bb19967f763f3fb",
+      "size": 181915
+    },
+    "edge-smoothing/fsr/shaders/ffx_fsr1.h": {
+      "sha256": "93c3922362ea7fc99cbcc698ca30c98de4f8c246d1fbb0b09e015ddef38ce3a5",
+      "size": 60310
+    },
+    "edge-smoothing/fsr/shaders/fsr-pass0.slang": {
+      "sha256": "4462ecf2b40c7bb1a06c6990e03db81031abb22335bc13c92c3979d657035c4b",
+      "size": 8744
+    },
+    "edge-smoothing/fsr/shaders/fsr-pass1.slang": {
+      "sha256": "c9b7352a5889a74bb3b0db5423df0419a88702147689dd950c55eb5cb4693388",
+      "size": 3168
+    },
+    "parameters/family.json": {
+      "sha256": "bcdee5e157a6f7ce02e7d414176f31e71a1aa2c3c588338587863e0048b03d38",
+      "size": 2695
+    },
+    "parameters/standard.json": {
+      "sha256": "73aad6b56d04307a04ea430a201c28353a4e5c872661d55cf6862da40c7fb5c7",
+      "size": 1878
+    },
+    "presentation/comparison.png": {
+      "sha256": "db8dca70c592bc65c3be63140c8de9c27e1094bc34edc2760806a1befedcd030",
+      "size": 483805
+    },
+    "presentation/cover.webp": {
+      "sha256": "6f68063d4ff1f33d21cf3d0d6fe86c54d46aba0acb2a957aaee666b485bf95f6",
+      "size": 52866
+    },
+    "presentation/effect.png": {
+      "sha256": "58b5b87609553c9c3d604d72ad4f1e1bd20099cf20168f0e2633a33d842b35fc",
+      "size": 897440
+    },
+    "presentation/icon.png": {
+      "sha256": "bde9a1b5550a135eaa0f2610f1e32302949f3ef7c79852df23e9b65b9e9482ae",
+      "size": 147042
+    },
+    "presentation/input.png": {
+      "sha256": "6493562fe6dc356dda1314f505cd5046244971ef97e8d0ec10a0e5848d61d7b9",
+      "size": 2647
+    },
+    "presentation/label.webp": {
+      "sha256": "c3a34a142737b953dc079beaec8cd832b7df3f5a10a9254aca766a3df7bb5762",
+      "size": 51436
+    },
+    "presentation/media-origin.json": {
+      "sha256": "a92d9ee4ed26c9d4a3c4283f99372f5ccc141a0f306769135273e10f7418fbd4",
+      "size": 1144
+    },
+    "presentation/original.png": {
+      "sha256": "bed84fc2f694ad7efc9a9884957fb422b47deba016479561cfa2870b8e12e4c6",
+      "size": 25499
+    },
+    "presentation/render.png": {
+      "sha256": "6d1a57b1d87cb5cab548e289b07b663c119da9f3b5730eb87c55f64f49043e85",
+      "size": 2047710
+    },
+    "release-origin.json": {
+      "sha256": "23ed14d200db099e0c1c36a543f583f7e6488b53af09da2f1445c6010e9005af",
+      "size": 1581
+    },
+    "ui.json": {
+      "sha256": "452a70230d0da66c0e122ea696aae695b733c5d405ea80340680db2a98e66032",
+      "size": 2338
+    }
+  },
+  "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
+  "license": "Unlicense AND MIT",
+  "license_file": {
+    "path": "LICENSES/fsr-sources.txt",
+    "sha256": "3d6a788850f37ceb32b511dfca7a940a889527509a296eecd7fc4fb052ffa580",
+    "source": "https://github.com/libretro/slang-shaders/tree/2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+  },
+  "license_scope": "实际主体源码授权清楚，保留许可、署名并以源码形式分发。",
+  "metadata_inputs": {
+    "cart": {
+      "path": "registry/fsr.metadata.json",
+      "sha256": "a1fda31885475a81fd40402c40d360573d04bd09d37a57169ed6c8ebfee72a20"
+    },
+    "ui": {
+      "path": "registry/fsr.ui.json",
+      "sha256": "ce61dc286fb5f8f2195947335922880e29d14ad97e806517af886a75652e93b3"
+    }
+  },
+  "parser": {
+    "librashader-preprocess": "0.12.1",
+    "librashader-presets": "0.12.1"
+  },
+  "repository": "https://github.com/libretro/slang-shaders",
+  "schema": "continue.shader-provenance.v1",
+  "source_files": [
+    {
+      "path": "edge-smoothing/fsr/fsr.slangp",
+      "sha256": "16c1cb6e374b84d02dda763bbd77962c5eb81c807bbd63fe7ed1884645249c48",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/fsr/shaders/ffx_a.h",
+      "sha256": "f60e2722fcd13989523b9164d776ab382b3692791767f3bf8bb19967f763f3fb",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/fsr/shaders/ffx_fsr1.h",
+      "sha256": "93c3922362ea7fc99cbcc698ca30c98de4f8c246d1fbb0b09e015ddef38ce3a5",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/fsr/shaders/fsr-pass0.slang",
+      "sha256": "4462ecf2b40c7bb1a06c6990e03db81031abb22335bc13c92c3979d657035c4b",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    },
+    {
+      "path": "edge-smoothing/fsr/shaders/fsr-pass1.slang",
+      "sha256": "c9b7352a5889a74bb3b0db5423df0419a88702147689dd950c55eb5cb4693388",
+      "origin": "https://github.com/libretro/slang-shaders @ 2b0530bac0e8083d9d643c194929dc0a6b69bd35"
+    }
+  ],
+  "validation": {
+    "gpu_render": true,
+    "include_preprocess": true,
+    "preset_parse": true,
+    "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
+  },
+  "packaging_release_version": "0.1.0"
+}

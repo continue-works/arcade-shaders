@@ -1,0 +1,194 @@
+{
+  "renderer": "Continue Dash Metal ShaderPreviewRenderer",
+  "output_size": [
+    1280,
+    960
+  ],
+  "source_sha256": {
+    "linearize.slang": "fce2b9395e50fe7c99605f7fc1e515b3244febcc56d3e1c2f333ec5010f0233b",
+    "delinearize.slang": "12fceb5334efbb7953eb6b76e0da21da7ef3b80b250b486d780645915c5212b8",
+    "luma.slang": "1313137723c8ec540d071fdc162e727194220d9ed9b5d712ef3c6ca225d310f5"
+  },
+  "records": [
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 1.0,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "continue_output_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 1.0,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a",
+      "continue_output_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 1.8,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "4c63e02b7070a5f4bd21835104880261b08cec05373c74dacd9bba1adb22362c",
+      "continue_output_sha256": "4c63e02b7070a5f4bd21835104880261b08cec05373c74dacd9bba1adb22362c"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 1.8,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "d0ef9170ba22401b836500de85c6323e8bca842c6788c7af75846a6de2335a42",
+      "continue_output_sha256": "d0ef9170ba22401b836500de85c6323e8bca842c6788c7af75846a6de2335a42"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 2.2,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "190fa319f4c52d6ef761636d7b4f0ca3ced14899c61dbcd15d3cd70bd427f4c7",
+      "continue_output_sha256": "190fa319f4c52d6ef761636d7b4f0ca3ced14899c61dbcd15d3cd70bd427f4c7"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 2.2,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "194b48feacaa04c795a48385961a20ffda9a0733a04d8a1fa0c5ae3e64153087",
+      "continue_output_sha256": "194b48feacaa04c795a48385961a20ffda9a0733a04d8a1fa0c5ae3e64153087"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 3.0,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "9688aa5c19947c228b59bf70430f5f5ae312c8844a4d244ae65312bbc06be454",
+      "continue_output_sha256": "9688aa5c19947c228b59bf70430f5f5ae312c8844a4d244ae65312bbc06be454"
+    },
+    {
+      "shader": "linearize",
+      "parameter": "InputGamma",
+      "gamma": 3.0,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "f73b5374942d55b49f1b16dd95fa7cf1654b8f3b00b66ecbb4880ebc22043d07",
+      "continue_output_sha256": "f73b5374942d55b49f1b16dd95fa7cf1654b8f3b00b66ecbb4880ebc22043d07"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 1.0,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "continue_output_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 1.0,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a",
+      "continue_output_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 1.8,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "04ab32b04c2fa87e92e7185b467d2786dd8e4d90141dbdb06dd30e3872e6fe00",
+      "continue_output_sha256": "04ab32b04c2fa87e92e7185b467d2786dd8e4d90141dbdb06dd30e3872e6fe00"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 1.8,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "4b390758dba953fb308b19252c3e774548adeddf2968a8d6de413960ea7edc26",
+      "continue_output_sha256": "4b390758dba953fb308b19252c3e774548adeddf2968a8d6de413960ea7edc26"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 2.2,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "894c95538ff8f5dce973fedafe5838d065d3c8a6623e6997ac013c7e9b3ca7e2",
+      "continue_output_sha256": "894c95538ff8f5dce973fedafe5838d065d3c8a6623e6997ac013c7e9b3ca7e2"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 2.2,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "6d204927fdc46128268f27793e6466572de1da48103343ba358f2d2942413b68",
+      "continue_output_sha256": "6d204927fdc46128268f27793e6466572de1da48103343ba358f2d2942413b68"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 3.0,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "14703b1337c915ad3723b591d2c70932617e58c0a3a3d68c22a8df2fe96268d2",
+      "continue_output_sha256": "14703b1337c915ad3723b591d2c70932617e58c0a3a3d68c22a8df2fe96268d2"
+    },
+    {
+      "shader": "delinearize",
+      "parameter": "OutputGamma",
+      "gamma": 3.0,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "fb2d6f03a526bbc6b52eb22098d875272f7198abe1347bb718e2e6ece7012a12",
+      "continue_output_sha256": "fb2d6f03a526bbc6b52eb22098d875272f7198abe1347bb718e2e6ece7012a12"
+    },
+    {
+      "shader": "luma",
+      "parameter": null,
+      "gamma": null,
+      "input": "pixel-art",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c",
+      "continue_output_sha256": "051f19749565a9aedbea25318385f3169a5d56cdfb3b91db7ad40928d34bf97c"
+    },
+    {
+      "shader": "luma",
+      "parameter": null,
+      "gamma": null,
+      "input": "alpha-pattern",
+      "differing_pixels": 0,
+      "max_channel_delta": 0,
+      "upstream_output_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a",
+      "continue_output_sha256": "0b74e088ee83ffae2b1e43f22e7f975ae1843bccd0473684d6c6d0ffa7b6e11a"
+    }
+  ]
+}

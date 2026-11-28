@@ -1,0 +1,37 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.shaders.scanline-fract"
+default_locale = "zh-CN"
+version = "0.1.0"
+author = "hunterk"
+publisher = "Continue"
+description = "为画面添加简单扫描线，适合整数倍放大的像素画面。"
+tags = ["shader", "scanlines", "slang"]
+
+[name]
+"zh-CN" = "纯扫描线"
+"en" = "Scanline Fract"
+
+[summary]
+"zh-CN" = "为画面添加简单扫描线，适合整数倍放大的像素画面。"
+"en" = "Simple scanlines for integer-scaled pixel games."
+
+[presentation]
+icon = "presentation/icon.png"
+cover = "presentation/cover.webp"
+label = "presentation/label.webp"
+screenshots = ["presentation/original.png", "presentation/effect.png", "presentation/comparison.png"]
+shell_resource = "org.continue.content.cart-shells"
+shell_model = "CONTINUE-CART-013"
+shell = "#73B8A5"
+inscription = "official-keep-playing"
+
+[links]
+source = "https://github.com/libretro/slang-shaders"
+
+[artifact]
+format = "cart.zip.v1"
+
+[artifact.target]
+
+[include]
+paths = ["continue.toml", "scanlines/", "parameters/", "ui.json", "provenance.json", "LICENSES/", "README.md", "CREDITS.md", "presentation/", "RELEASE_NOTES.md", "release-origin.json"]
