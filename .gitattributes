@@ -3,3 +3,6 @@
 upstream/** -text
 LICENSES/** -text
 registry/*.ui.json -text
+
+# 正式 Cart 源树保留原始字节和原始上游空白，确保重打包摘要一致。
+carts/** -text -whitespace
