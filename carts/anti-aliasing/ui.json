@@ -1,8 +1,8 @@
 {
   "default_locale": "en",
   "description": {
-    "en": "Smooths jagged edges in 3D games with FXAA or SMAA.",
-    "zh-CN": "使用 FXAA 或 SMAA 平滑三维游戏的锯齿边缘。"
+    "en": "Smooths jagged edges in 3D game images using SMAA.",
+    "zh-CN": "通过 SMAA 边缘识别与混合，平滑三维游戏画面的锯齿。"
   },
   "groups": {
     "basic": {
@@ -17,8 +17,8 @@
     }
   },
   "label": {
-    "en": "Anti-aliasing",
-    "zh-CN": "三维边缘平滑"
+    "en": "SMAA",
+    "zh-CN": "SMAA 边缘平滑"
   },
   "languages": [
     "en",

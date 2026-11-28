@@ -1,6 +1,6 @@
 # 署名与来源
 
-NVIDIA; SMAA contributors; Hans-Kristian Arntzen; source notices preserved verbatim.
+SMAA contributors; Hans-Kristian Arntzen; Continue; source notices preserved verbatim.
 
 本包只提供SMAA。SMAA算法、头文件与预计算纹理采用原项目MIT，Slang pass采用Unlicense；通用直通pass为Continue自有MIT。FXAA未包含。
 

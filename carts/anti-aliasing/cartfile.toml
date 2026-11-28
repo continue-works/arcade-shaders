@@ -1,8 +1,8 @@
 schema = "continue.cartfile.v2"
 id = "org.continue.shaders.anti-aliasing"
 default_locale = "zh-CN"
-version = "0.1.0"
-author = "NVIDIA; SMAA contributors; Hans-Kristian Arntzen"
+version = "0.1.1"
+author = "SMAA contributors; Hans-Kristian Arntzen; Continue"
 publisher = "Continue"
 description = "通过边缘识别和多阶段混合，平滑三维游戏画面中的锯齿。"
 tags = ["shader", "anti-aliasing", "slang"]

@@ -5,8 +5,8 @@
   "family": "anti-aliasing",
   "files": {
     "CREDITS.md": {
-      "sha256": "92d8794a5232001f56680ca76b2d50edd212a7a003a4c9a09ddb250e6bdbf4c0",
-      "size": 908
+      "sha256": "08fe5b71ae65c283f9164e395e9b0692c0996defab7b418b1c6cf363c9a36260",
+      "size": 910
     },
     "LICENSES/Continue-MIT.txt": {
       "sha256": "43aa4f78cdbee98c8c7ddd1c515d98936804a0d0a6947ac6a1f38a4aab8fb6ab",
@@ -33,8 +33,8 @@
       "size": 459
     },
     "RELEASE_NOTES.md": {
-      "sha256": "319cfafb3d28e792d261f9ecd4f3555c47aec17dcb16d0d2027451c236115aed",
-      "size": 310
+      "sha256": "cd91d96b280b3559897429a00f6f3fc2865e583bf0bfde34f3d7972ffdd8d52d",
+      "size": 182
     },
     "anti-aliasing/shaders/smaa/AreaTex.png": {
       "sha256": "0044e6b420a8d98a9dc6a60bedbd43f75cd15ac6052fdedfb2f2f55d3077beed",
@@ -65,12 +65,12 @@
       "size": 830
     },
     "cartfile.toml": {
-      "sha256": "d4dd28667b21186d8c1d6de9e8d3ffbbfcc154009395c3b44744cf80d8c18616",
-      "size": 1277
+      "sha256": "607035808c1c650682616c89b09eff84e5758c47322991cdf89648465f15732c",
+      "size": 1279
     },
     "continue.toml": {
-      "sha256": "89651294f72d915c0e13efffb2fea406d00225027745ce9c58391887f5747742",
-      "size": 524
+      "sha256": "e00aacbc72560d2bd4bf6ff4af3843373117e8548dd71df2bfe35311620cdfd5",
+      "size": 526
     },
     "parameters/family.json": {
       "sha256": "98333f379efee093281fd1caa6ec69cd3abe9237f8e6817ab4f09b4172257e12",
@@ -117,16 +117,16 @@
       "size": 30392
     },
     "release-origin.json": {
-      "sha256": "9ce38b2974dd9b58e0530c9047cc55965f54fe13f27c8015d9bd9e701e9ac924",
-      "size": 1579
+      "sha256": "849caa528a53e7ea7e8b32be9fb13316aa5976c2a428be3194df2eec9e1a2bd2",
+      "size": 1666
     },
     "stock.slang": {
       "sha256": "01a8b7f343ad4cf5a4efd8b4f881c60e29097e4f8d0fb82bf93f235c0ef33895",
       "size": 746
     },
     "ui.json": {
-      "sha256": "bed3505bb0ff9668f178d922f376b6550ded1090c627af6ea487180deddeacaf",
-      "size": 2888
+      "sha256": "5c23a0bdf361e710540b605d968ac138ddc76ac67e4802ce274a836252a73714",
+      "size": 2892
     }
   },
   "inventory_scope": "All packaged files except provenance.json itself; the complete archive SHA-256 is in the external build report.",
@@ -203,5 +203,6 @@
     "preset_parse": true,
     "gpu_render_scope": "Selected default preset; static Metal preview; no temporal, HDR, performance or cross-platform claim"
   },
-  "packaging_release_version": "0.1.0"
+  "packaging_release_version": "0.1.1",
+  "publication_correction": "SMAA-only family copy and attribution corrected in 0.1.1; no shader algorithm changes"
 }

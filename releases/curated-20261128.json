@@ -8,16 +8,16 @@
     {
       "family": "anti-aliasing",
       "cart_id": "org.continue.shaders.anti-aliasing",
-      "version": "0.1.0",
-      "tag": "anti-aliasing/v0.1.0",
+      "version": "0.1.1",
+      "tag": "anti-aliasing/v0.1.1",
       "source": "carts/anti-aliasing",
       "media": "media/releases/0.1.0/anti-aliasing",
       "variants": [
         "smaa"
       ],
-      "artifact": "anti-aliasing-0.1.0.cart",
-      "sha256": "07b76f03d1f2009b9883e81c41652c3b86bf6bee3b926505cf21dbf259ca384d",
-      "byte_size": 260001,
+      "artifact": "smaa-0.1.1.cart",
+      "sha256": "f00042bdb10c23159f0371831a617dda897a5e7a114bc78b76849ddd8ffe6f38",
+      "byte_size": 260006,
       "license": "MIT AND Unlicense",
       "appearance": {
         "shell_resource": "org.continue.content.cart-shells",

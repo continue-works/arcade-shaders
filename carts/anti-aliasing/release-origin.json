@@ -3,7 +3,7 @@
   "source_commit": "2b0530bac0e8083d9d643c194929dc0a6b69bd35",
   "source_candidate_version": "0.1.0-preview.1",
   "source_candidate_sha256": "sha256:58947a30f39f1ddafc21c0232eb6b12295837ba521320d84c2b065307028c83e",
-  "release_version": "0.1.0",
+  "release_version": "0.1.1",
   "render": {
     "renderer": "Continue Dash Metal static preview",
     "family": "anti-aliasing",
@@ -26,6 +26,9 @@
   "variants": [
     "smaa"
   ],
-  "excluded_variants": [],
-  "excluded_reason": null
+  "excluded_variants": [
+    "fxaa"
+  ],
+  "excluded_reason": "FXAA is not part of the licensed SMAA-only release",
+  "supersedes": "0.1.0"
 }
